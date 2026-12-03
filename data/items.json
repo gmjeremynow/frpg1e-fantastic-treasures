@@ -381,12 +381,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT p.11",
+"source": "FT p.10",
 "xp": "",
 "gpValue": "8,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Linked to Aegir, the Norse giant of calm seas.</em></p><ul><li>A small cauldron. Fill it with water from Aegir&#x27;s palace under the sea and speak the words on its bottom (&quot;Naga rithbar Samu&quot;).</li><li>Any storm within 10 kilometers (about 6 miles) stops, as long as the cauldron is at sea or its bearer can see the sea.</li></ul><p><strong>Appearance.</strong> Quart-sized, silver chased with gold, decorated with pictures of Aegir and his palace.</p><p><strong>Value.</strong> 8,000 gp. Water from Aegir&#x27;s palace is worth 100 gp a quart.</p><p class=\"item-ref\">Sale value 8,000 gp · Fantastic Treasures p.11</p>",
+"description": "<p><em>Linked to Aegir, the Norse giant of calm seas.</em></p><ul><li>A small cauldron. Fill it with water from Aegir&#x27;s palace under the sea and speak the words on its bottom (&quot;Naga rithbar Samu&quot;).</li><li>Any storm within 10 kilometers (about 6 miles) stops, as long as the cauldron is at sea or its bearer can see the sea.</li></ul><p><strong>Appearance.</strong> Quart-sized, silver chased with gold, decorated with pictures of Aegir and his palace.</p><p><strong>Value.</strong> 8,000 gp. Water from Aegir&#x27;s palace is worth 100 gp a quart.</p><p class=\"item-ref\">Sale value 8,000 gp · Fantastic Treasures p.10</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -395,7 +395,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 11,
+"page": 10,
 "cat": "misc",
 "kind": "misc"
 }
@@ -412,7 +412,7 @@
 "gpValue": "1,000,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>The aegis of Athena (sometimes Zeus): a goatskin, not a shield or breastplate.</em></p><ul><li>Worn as a cloak, it protects like +10 armor over the whole body (10 places better armor class) and guards against every kind of attack, psionic attacks included.</li><li>Twice a day it can be shaken. Every enemy within 20 kilometers (about 12 miles), on any plane, known or not, looking or not, flees until too tired to go on. A save vs. fear (the book&#x27;s term) at -5 lets an enemy stand fast.</li><li>If Medusa&#x27;s head has been added (the DM decides), anyone looking at it must also save vs. petrification or turn to stone.</li></ul><p><strong>Appearance.</strong> Usually a large goat&#x27;s fleece. Some say it has gold tassels, others a fringe of snakes. Athena wears it over her left arm.</p><p><strong>Value.</strong> 1,000,000 gp with Medusa&#x27;s head; 500,000 gp without it.</p><p class=\"item-ref\">Sale value 1,000,000 gp · Fantastic Treasures p.11</p>",
+"description": "<p><em>The aegis of Athena (sometimes Zeus): a goatskin, not a shield or breastplate.</em></p><ul><li>Worn, it protects like +10 armor over the whole body (10 places better armor class) and guards against every kind of attack, psionic attacks included.</li><li>Twice a day it can be shaken. Every enemy within 20 kilometers (about 12 miles), on any plane, known or not, looking or not, flees until too tired to go on. A save vs. fear (the book&#x27;s term) at -5 lets an enemy stand fast.</li><li>If Medusa&#x27;s head has been added (the DM decides), anyone looking at it must also save vs. petrification or turn to stone.</li></ul><p><strong>Appearance.</strong> Usually a large goat&#x27;s fleece. Some say it has gold tassels, others a fringe of snakes. Athena wears it over her left arm.</p><p><strong>Value.</strong> 1,000,000 gp with Medusa&#x27;s head; 500,000 gp without it.</p><p class=\"item-ref\">Sale value 1,000,000 gp · Fantastic Treasures p.11</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -510,12 +510,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT p.12",
+"source": "FT p.11",
 "xp": "",
 "gpValue": "10",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Touchwood, a fungus that grows on birch trees.</em></p><ul><li>Starts a fire in under a minute (flint and steel often takes 10 minutes or more). It even lights wet wood, though less easily.</li><li>One gram kindles 10 fires.</li></ul><p><strong>Appearance.</strong> Sold in bags of white and tan shavings. Only a character who knows nature can find and identify it in the wild.</p><p><strong>Value.</strong> 10 gp a gram where it grows. Temples prize it, so it can cost much more where it does not.</p><p class=\"item-ref\">Sale value 10 gp · Fantastic Treasures p.12</p>",
+"description": "<p><em>Touchwood, a fungus that grows on birch trees.</em></p><ul><li>Starts a fire in under a minute (flint and steel often takes 10 minutes or more). It even lights wet wood, though less easily.</li><li>One gram kindles 10 fires.</li></ul><p><strong>Appearance.</strong> Sold in bags of white and tan shavings. Only a character who knows nature can find and identify it in the wild.</p><p><strong>Value.</strong> 10 gp a gram where it grows. Temples prize it, so it can cost much more where it does not.</p><p class=\"item-ref\">Sale value 10 gp · Fantastic Treasures p.11</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -524,7 +524,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 12,
+"page": 11,
 "cat": "misc",
 "kind": "misc"
 }
@@ -2537,12 +2537,12 @@
 "type": "magic",
 "img": "icons/svg/target.svg",
 "system": {
-"source": "FT p.21",
+"source": "FT p.20",
 "xp": "",
 "gpValue": "5,000",
 "category": "ammunition",
 "usable": "",
-"description": "<p><em>From Hawaiian legends of an arrow that speaks to reveal its hiding place.</em></p><ul><li>A +1 arrow. It tells the person holding it whenever he passes within 20 feet of a secret door, passage or other hiding place.</li></ul><p><strong>Appearance.</strong> A mouth is drawn on the feathers; the others carry signs for hidden and secret things.</p><p class=\"item-ref\">Sale value 5,000 gp · Fantastic Treasures p.21</p>",
+"description": "<p><em>From Hawaiian legends of an arrow that speaks to reveal its hiding place.</em></p><ul><li>A +1 arrow. It tells the person holding it whenever he passes within 20 feet of a secret door, passage or other hiding place.</li></ul><p><strong>Appearance.</strong> A mouth is drawn on the feathers; the others carry signs for hidden and secret things.</p><p class=\"item-ref\">Sale value 5,000 gp · Fantastic Treasures p.20</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 2,
@@ -2557,7 +2557,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 21,
+"page": 20,
 "cat": "ammunition",
 "kind": "weapon"
 }
@@ -2569,12 +2569,12 @@
 "type": "magic",
 "img": "icons/svg/target.svg",
 "system": {
-"source": "FT p.21",
+"source": "FT p.20",
 "xp": "",
 "gpValue": "3,000",
 "category": "ammunition",
 "usable": "",
-"description": "<p><em>The arrow of the Buriat thunder god.</em></p><ul><li>A +3 arrow. It slays any evil spirit it hits: undead and any evil ghostly or ethereal being.</li><li>It glows a cold red and bursts into flame when shot. It is used up after one shot, hit or miss.</li></ul><p><strong>Appearance.</strong> A picture of Ten Geris is drawn on the shaft.</p><p class=\"item-ref\">Sale value 3,000 gp · Fantastic Treasures p.21</p>",
+"description": "<p><em>The arrow of the Buriat thunder god.</em></p><ul><li>A +3 arrow. It slays any evil spirit it hits: undead and any evil ghostly or ethereal being.</li><li>It glows a cold red and bursts into flame when shot. It is used up after one shot, hit or miss.</li></ul><p><strong>Appearance.</strong> A picture of Ten Geris is drawn on the shaft.</p><p class=\"item-ref\">Sale value 3,000 gp · Fantastic Treasures p.20</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 2,
@@ -2589,7 +2589,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 21,
+"page": 20,
 "cat": "ammunition",
 "kind": "weapon"
 }
@@ -2601,12 +2601,12 @@
 "type": "magic",
 "img": "icons/svg/target.svg",
 "system": {
-"source": "FT p.21",
+"source": "FT p.20",
 "xp": "",
 "gpValue": "1,000",
 "category": "ammunition",
 "usable": "",
-"description": "<p><em>Used by the Japanese god Susano-wo, and in old China to start birds and frighten enemies.</em></p><ul><li>A +1 arrow. Creatures that hear it must save vs. spells (fear) or cry out in surprise and lose initiative that round.</li><li>Reusable until it breaks: 50% chance each use.</li></ul><p><strong>Appearance.</strong> Short tubes are fixed near the feathers.</p><p class=\"item-ref\">Sale value 1,000 gp · Fantastic Treasures p.21</p>",
+"description": "<p><em>Used by the Japanese god Susano-wo, and in old China to start birds and frighten enemies.</em></p><ul><li>A +1 arrow. Creatures that hear it must save vs. spells (fear) or cry out in surprise and lose initiative that round.</li><li>Reusable until it breaks: 50% chance each use.</li></ul><p><strong>Appearance.</strong> Short tubes are fixed near the feathers.</p><p class=\"item-ref\">Sale value 1,000 gp · Fantastic Treasures p.20</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 2,
@@ -2621,7 +2621,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 21,
+"page": 20,
 "cat": "ammunition",
 "kind": "weapon"
 }
@@ -2633,12 +2633,12 @@
 "type": "magic",
 "img": "icons/svg/target.svg",
 "system": {
-"source": "FT p.21",
+"source": "FT p.20",
 "xp": "",
 "gpValue": "15,000",
 "category": "ammunition",
 "usable": "",
-"description": "<p><em>From Koryak and Alaskan tales.</em></p><ul><li>A +3 arrow. When the owner points at a target it leaps from the quiver and flies there with no bow. Range is as far as the owner can see.</li><li>It does not come back, but if found it can be used again until it breaks (30% chance each use).</li></ul><p><strong>Appearance.</strong> Eyes are painted on the feathers.</p><p class=\"item-ref\">Sale value 15,000 gp · Fantastic Treasures p.21</p>",
+"description": "<p><em>From Koryak and Alaskan tales.</em></p><ul><li>A +3 arrow. When the owner points at a target it leaps from the quiver and flies there with no bow. Range is as far as the owner can see.</li><li>It does not come back, but if found it can be used again until it breaks (30% chance each use).</li></ul><p><strong>Appearance.</strong> Eyes are painted on the feathers.</p><p class=\"item-ref\">Sale value 15,000 gp · Fantastic Treasures p.20</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 2,
@@ -2653,7 +2653,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 21,
+"page": 20,
 "cat": "ammunition",
 "kind": "weapon"
 }
@@ -3181,7 +3181,7 @@
 "gpValue": "8,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Known in European legend for centuries. The Pied Piper of Hamelin really played bagpipes (or just the chanter).</em></p><ul><li>Played for at least one minute without a break, every creature in earshot must save vs. spells (charm) or stop what it is doing and obey the piper.</li><li>If a bard plays, the save is at -4.</li><li>Charmed creatures obey until the piper stops. He can play for up to 5 minutes per point of constitution (as long as he doesn&#x27;t run or exert himself).</li><li>Counts as +1 pipes.</li></ul><p><strong>Appearance.</strong> Ordinary-looking bagpipes.</p><p class=\"item-ref\">Sale value 8,000 gp · Fantastic Treasures p.24</p>",
+"description": "<p><em>Known in European legend for centuries. The Pied Piper of Hamelin really played bagpipes (or just the chanter).</em></p><ul><li>Played for at least one minute without a break, every creature in earshot must save vs. spells (charm) or stop what it is doing and obey the piper.</li><li>If a bard plays, the save is at -4.</li><li>Charmed creatures obey until the piper stops. He can play for up to 5 minutes per point of constitution (as long as he doesn&#x27;t run or exert himself). The book&#x27;s example says constitution 18 gives 40 minutes, which does not match its own rule (5 x 18 = 90).</li><li>Counts as +1 pipes.</li></ul><p><strong>Appearance.</strong> Ordinary-looking bagpipes.</p><p class=\"item-ref\">Sale value 8,000 gp · Fantastic Treasures p.24</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -3847,12 +3847,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT p.50",
+"source": "FT p.49",
 "xp": "",
 "gpValue": "7,000",
 "category": "reference",
 "usable": "",
-"description": "<p><em>Freyr&#x27;s horse.</em></p><ul><li>Fire does not harm him and magic does not affect him.</li><li>He swims fast (20&quot;) and sees in the dark. Fear never affects him.</li></ul><p><strong>Statistics.</strong> Blodug-hofi: AC 2, 10 hit dice (10d8 hp), move 24&quot;, lawful neutral, low intelligence, 3 attacks (hoof, hoof, bite) for 1d10 each, to-hit AC 0: 10. Immune to fire and magic. Magic resistance total.</p><p><strong>Appearance.</strong> A big white stallion, 18 hands high.</p><p class=\"item-ref\">Sale value 7,000 gp · Fantastic Treasures p.50</p>",
+"description": "<p><em>Freyr&#x27;s horse.</em></p><ul><li>Fire does not harm him and magic does not affect him.</li><li>He swims fast (20&quot;) and sees in the dark. Fear never affects him.</li></ul><p><strong>Statistics.</strong> Blodug-hofi: AC 2, 10 hit dice (10d8 hp), move 24&quot;, lawful neutral, low intelligence, 3 attacks (hoof, hoof, bite) for 1d10 each, to-hit AC 0: 10. Immune to fire and magic. Magic resistance total.</p><p><strong>Appearance.</strong> A big white stallion, 18 hands high.</p><p class=\"item-ref\">Sale value 7,000 gp · Fantastic Treasures p.49</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -3861,7 +3861,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 50,
+"page": 49,
 "cat": "reference",
 "kind": "misc"
 }
@@ -3995,12 +3995,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT p.46",
+"source": "FT p.47",
 "xp": "",
 "gpValue": "50,000",
 "category": "scroll",
 "usable": "",
-"description": "<p><em>Spells of Johann Faust (1480-1538), the most notorious charlatan magician of the Middle Ages, said to have sold his soul to the devil for 24 years.</em></p><ul><li>Teleport food (2nd level magic-user): up to 2 kilograms of food a day, by picturing exactly where some food is and wishing it here (grapes from a vineyard once visited, if grapes are growing there now).</li><li>Magic ride (2nd level magic-user): an object up to the size and weight of a haystack, such as a barrel, floats just high enough to ride and moves at 9&quot; for up to an hour, once a day. It can cross short stretches of water, pits or chasms.</li><li>Invisibility (2nd level magic-user): twice a day, on the caster or others.</li><li>Consult the dead (5th level cleric, 6th level magic-user): once a week, call up any dead person&#x27;s spirit for 5 rounds and ask it questions. It answers truly within what it knows, unless it is of the opposite moral alignment (good vs. evil) and that becomes clear, when it may mislead.</li></ul><p><strong>Appearance.</strong> Handsomely bound in red leather with one large illuminated F on the cover. Opened, it smells faintly of brimstone.</p><p class=\"item-ref\">Sale value 50,000 gp · Fantastic Treasures p.46</p>",
+"description": "<p><em>Spells of Johann Faust (1480-1538), the most notorious charlatan magician of the Middle Ages, said to have sold his soul to the devil for 24 years.</em></p><ul><li>Teleport food (2nd level magic-user): up to 2 kilograms of food a day, by picturing exactly where some food is and wishing it here (grapes from a vineyard once visited, if grapes are growing there now).</li><li>Magic ride (2nd level magic-user): an object up to the size and weight of a haystack, such as a barrel, floats just high enough to ride and moves at 9&quot; for up to an hour, once a day. It can cross short stretches of water, pits or chasms.</li><li>Invisibility (2nd level magic-user): twice a day, on the caster or others.</li><li>Consult the dead (5th level cleric, 6th level magic-user): once a week, call up any dead person&#x27;s spirit for 5 rounds and ask it questions. It answers truly within what it knows, unless it is of the opposite moral alignment (good vs. evil) and that becomes clear, when it may mislead.</li></ul><p><strong>Appearance.</strong> Handsomely bound in red leather with one large illuminated F on the cover. Opened, it smells faintly of brimstone.</p><p class=\"item-ref\">Sale value 50,000 gp · Fantastic Treasures p.47</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -4009,7 +4009,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 46,
+"page": 47,
 "cat": "scroll",
 "kind": "scroll"
 }
@@ -5129,12 +5129,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT p.90",
+"source": "FT p.89",
 "xp": "",
 "gpValue": "5,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>A silver piece enchanted by a leprechaun.</em></p><ul><li>Kept in a red silk purse, at midnight each night it makes more coins: roll d10 on the table.</li></ul><p><strong>Appearance.</strong> The red silk purse is finely made. The shilling looks like a normal silver piece but glows faint green under a full moon.</p><p class=\"item-ref\">Sale value 5,000 gp · Fantastic Treasures p.90</p>",
+"description": "<p><em>A silver piece enchanted by a leprechaun.</em></p><ul><li>Kept in a red silk purse, at midnight each night it makes more coins: roll d10 on the table.</li></ul><p><strong>Appearance.</strong> The red silk purse is finely made. The shilling looks like a normal silver piece but glows faint green under a full moon.</p><p class=\"item-ref\">Sale value 5,000 gp · Fantastic Treasures p.89</p>",
 "rolls": [
 {
 "label": "Coins made at midnight",
@@ -5197,7 +5197,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 90,
+"page": 89,
 "cat": "misc",
 "kind": "misc"
 }
@@ -5832,12 +5832,12 @@
 "type": "magic",
 "img": "icons/svg/eye.svg",
 "system": {
-"source": "FT p.36",
+"source": "FT p.37",
 "xp": "",
 "gpValue": "",
 "category": "artifact",
 "usable": "",
-"description": "<p><em>Daikoku-ten is a Japanese Buddhist god of happiness and wealth; early texts make him a war god as strong as Siva.</em></p><ul><li>Anything it strikes turns to gold. There is no saving throw.</li></ul><p><strong>Appearance.</strong> An ordinary mallet with Japanese characters for plenty, wealth and happiness burned into the handle.</p><p><strong>Value.</strong> Priceless.</p><p class=\"item-ref\">Fantastic Treasures p.36</p>",
+"description": "<p><em>Daikoku-ten is a Japanese Buddhist god of happiness and wealth; early texts make him a war god as strong as Siva.</em></p><ul><li>Anything it strikes turns to gold. There is no saving throw.</li></ul><p><strong>Appearance.</strong> An ordinary mallet with Japanese characters for plenty, wealth and happiness burned into the handle.</p><p><strong>Value.</strong> Priceless.</p><p class=\"item-ref\">Fantastic Treasures p.37</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -5846,7 +5846,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 36,
+"page": 37,
 "cat": "artifact",
 "kind": "misc"
 }
@@ -5866,9 +5866,9 @@
 "weight": 450,
 "baseMove": 6,
 "equipped": false,
-"source": "FT p.36",
+"source": "FT p.37",
 "thiefArmor": "platemail",
-"description": "<p><em>From David, king of Israel.</em></p><ul><li>A +1 cuirass; the book counts it as +1 plate armor.</li></ul><p class=\"item-ref\">Sale value 5,000 gp · Fantastic Treasures p.36</p>",
+"description": "<p><em>From David, king of Israel.</em></p><ul><li>A +1 cuirass; the book counts it as +1 plate armor.</li></ul><p class=\"item-ref\">Sale value 5,000 gp · Fantastic Treasures p.37</p>",
 "gpValue": "5,000",
 "xp": "",
 "rolls": []
@@ -5876,7 +5876,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 36,
+"page": 37,
 "cat": "armor",
 "kind": "armor"
 }
@@ -5888,12 +5888,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT p.36",
+"source": "FT p.37",
 "xp": "",
 "gpValue": "11,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>From David, king of Israel.</em></p><ul><li>The wearer can speak and understand any language of man or beast.</li></ul><p class=\"item-ref\">Sale value 11,000 gp · Fantastic Treasures p.36</p>",
+"description": "<p><em>From David, king of Israel.</em></p><ul><li>The wearer can speak and understand any language of man or beast.</li></ul><p class=\"item-ref\">Sale value 11,000 gp · Fantastic Treasures p.37</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -5902,7 +5902,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 36,
+"page": 37,
 "cat": "misc",
 "kind": "misc"
 }
@@ -5922,8 +5922,8 @@
 "weight": 50,
 "baseMove": 0,
 "equipped": false,
-"source": "FT p.36",
-"description": "<p><em>From David, king of Israel.</em></p><ul><li>A +1 shield. The book does not give its size; the system uses a small shield.</li></ul><p class=\"item-ref\">Sale value 3,000 gp · Fantastic Treasures p.36</p>",
+"source": "FT p.37",
+"description": "<p><em>From David, king of Israel.</em></p><ul><li>A +1 shield. The book does not give its size; the system uses a small shield.</li></ul><p class=\"item-ref\">Sale value 3,000 gp · Fantastic Treasures p.37</p>",
 "gpValue": "3,000",
 "xp": "",
 "rolls": []
@@ -5931,7 +5931,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 36,
+"page": 37,
 "cat": "armor",
 "kind": "armor"
 }
@@ -5985,13 +5985,13 @@
 },
 "weight": 5,
 "weightText": "5",
-"source": "FT p.36",
+"source": "FT p.37",
 "ammo": "Sling Stone",
 "weightSource": "derived",
 "weightRef": "OSRIC 3 PG p.78: sling 0.5 lb",
 "proficient": true,
 "equipped": false,
-"description": "<p><em>The sling with which David felled Goliath.</em></p><ul><li>A +5 sling.</li><li>Anyone it hits must save vs. death magic or die at once.</li></ul><p class=\"item-ref\">Sale value 40,000 gp · Fantastic Treasures p.36</p>",
+"description": "<p><em>The sling with which David felled Goliath.</em></p><ul><li>A +5 sling.</li><li>Anyone it hits must save vs. death magic or die at once.</li></ul><p class=\"item-ref\">Sale value 40,000 gp · Fantastic Treasures p.37</p>",
 "gpValue": "40,000",
 "xp": "",
 "rolls": [],
@@ -6004,7 +6004,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 36,
+"page": 37,
 "cat": "weapon",
 "kind": "weapon"
 }
@@ -6016,12 +6016,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT p.81",
+"source": "FT p.80",
 "xp": "",
 "gpValue": "7,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>One of the treasures of the King of Ireland&#x27;s Son.</em></p><ul><li>Makes the wearer invisible, but only by day; at sunset he becomes visible.</li><li>He stays invisible while attacking.</li></ul><p><strong>Appearance.</strong> A soft green felt cap tapered front and back like a ship&#x27;s hull, often with a bright feather from a bird no one can name.</p><p class=\"item-ref\">Sale value 7,000 gp · Fantastic Treasures p.81</p>",
+"description": "<p><em>One of the treasures of the King of Ireland&#x27;s Son.</em></p><ul><li>Makes the wearer invisible, but only by day; at sunset he becomes visible.</li><li>He stays invisible while attacking.</li></ul><p><strong>Appearance.</strong> A soft green felt cap tapered front and back like a ship&#x27;s hull, often with a bright feather from a bird no one can name.</p><p class=\"item-ref\">Sale value 7,000 gp · Fantastic Treasures p.80</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -6030,7 +6030,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 81,
+"page": 80,
 "cat": "misc",
 "kind": "misc"
 }
@@ -6631,8 +6631,8 @@
 "source": "FT2 p.52",
 "proficient": true,
 "equipped": false,
-"description": "<p><em>Roland&#x27;s sword, which he drove deep into the ground as he died so no enemy could use it; it was buried with him.</em></p><ul><li>A +2 long sword.</li><li>On an unmodified 20 it cuts off a part of the foe: roll d6 (1-2 head, 3 right arm, 4 left arm, 5 right leg, 6 left leg). Adapt for non-humanoids.</li></ul><p><strong>Appearance.</strong> A long sword with a wider blade than usual, an ornate hilt in the style of Charlemagne&#x27;s nobles, and &quot;Durendal&quot; engraved small near the hilt.</p><p class=\"item-ref\">Fantastic Treasures II p.52</p>",
-"gpValue": "",
+"description": "<p><em>Roland&#x27;s sword, which he drove deep into the ground as he died so no enemy could use it; it was buried with him.</em></p><ul><li>A +2 long sword.</li><li>On an unmodified 20 it cuts off a part of the foe: roll d6 (1-2 head, 3 right arm, 4 left arm, 5 right leg, 6 left leg). Adapt for non-humanoids.</li></ul><p><strong>Appearance.</strong> A long sword with a wider blade than usual, an ornate hilt in the style of Charlemagne&#x27;s nobles, and &quot;Durendal&quot; engraved small near the hilt.</p><p class=\"item-ref\">Sale value 30,000 gp · Fantastic Treasures II p.52</p>",
+"gpValue": "30,000",
 "xp": "",
 "rolls": [
 {
@@ -7275,19 +7275,14 @@
 "source": "FT p.43",
 "proficient": true,
 "equipped": false,
-"description": "<p><em>King Arthur&#x27;s sword, also called Caliburnus, surely forged in Faerie or on Avalon. Given to him by Vivian, the Lady of the Lake (some say it was the sword in the stone).</em></p><ul><li>Works only for a paladin. For anyone else it has no bonus to hit or damage, though it saves as +5.</li><li>Whoever grasps it knows at once what it is and its glorious past, and what it could do for a paladin.</li><li>It offers the holder the chance to become a paladin of his present level, whatever his class, alignment or past. All sins are forgiven and his alignment becomes lawful good. Acts against this can cost him paladinhood as usual. He has one minute to choose and never gets the chance again, though anyone else who grasps it does.</li><li>For a paladin it is a +5 holy sword: magic resistance 50% within 5 feet, dispel magic within 5 feet at the paladin&#x27;s level, and +10 damage instead of +5 against chaotic evil.</li><li>It is also a sword of sharpness, using its +5 to see whether a limb is cut off.</li><li>Brandished, it gives the wielder +5 charisma with all who see it and +25% on morale and leadership rolls. Allies in sight can rally; foes can be put to flight.</li></ul><p><strong>Appearance.</strong> An intricately carved gold hilt (plain where the hand grips), an emerald on one side of the pommel and a ruby on the other. The blade gleams like true silver and is etched near the hilt &quot;Rex juris Brittaniae&quot;.</p><p class=\"item-ref\">Sale value 200,000 gp · Fantastic Treasures p.43</p>",
+"description": "<p><em>King Arthur&#x27;s sword, also called Caliburnus, surely forged in Faerie or on Avalon. Given to him by Vivian, the Lady of the Lake (some say it was the sword in the stone).</em></p><ul><li>Works only for a paladin. For anyone else it has no bonus to hit or damage, though it saves as +5.</li><li>Whoever grasps it knows at once what it is and its glorious past, and what it could do for a paladin.</li><li>It offers the holder the chance to become a paladin of his present level, whatever his class, alignment or past. All sins are forgiven and his alignment becomes lawful good. Acts against this can cost him paladinhood as usual. He has one minute to choose and never gets the chance again, though anyone else who grasps it does.</li><li>For a paladin it is a +5 holy sword: magic resistance 50% within 5 feet, dispel magic within 5 feet at the paladin&#x27;s level, and +10 damage (not to hit) instead of +5 against chaotic evil; add the extra +5 by hand.</li><li>It is also a sword of sharpness, using its +5 to see whether a limb is cut off.</li><li>Brandished, it gives the wielder +5 charisma with all who see it and +25% on morale and leadership rolls. Allies in sight can rally; foes can be put to flight.</li></ul><p><strong>Appearance.</strong> An intricately carved gold hilt (plain where the hand grips), an emerald on one side of the pommel and a ruby on the other. The blade gleams like true silver and is etched near the hilt &quot;Rex juris Brittaniae&quot;.</p><p class=\"item-ref\">Sale value 200,000 gp · Fantastic Treasures p.43</p>",
 "gpValue": "200,000",
 "xp": "",
 "rolls": [],
 "magic": {
 "hit": 5,
 "dmg": 5,
-"vs": [
-{
-"bonus": 10,
-"text": "chaotic evil"
-}
-]
+"vs": []
 }
 },
 "flags": {
@@ -7952,10 +7947,10 @@
 },
 "weight": 60.0,
 "weightText": "60",
-"source": "FT p.50",
+"source": "FT p.49",
 "proficient": true,
 "equipped": false,
-"description": "<p><em>Freyr rashly gave it to his servant Skirnir, and so fought weaponless at Ragnarok.</em></p><ul><li>A +4 sword that fights by itself at its owner&#x27;s level, without his strength bonus.</li><li>Unlike other dancing swords it can fight for any length of time, and flies back to its owner&#x27;s scabbard when done.</li></ul><p><strong>Appearance.</strong> The name Freyr is engraved in runes on the blade. The book does not name the kind of sword.</p><p class=\"item-ref\">Sale value 150,000 gp · Fantastic Treasures p.50</p>",
+"description": "<p><em>Freyr rashly gave it to his servant Skirnir, and so fought weaponless at Ragnarok.</em></p><ul><li>A +4 sword that fights by itself at its owner&#x27;s level, without his strength bonus.</li><li>Unlike other dancing swords it can fight for any length of time, and flies back to its owner&#x27;s scabbard when done.</li></ul><p><strong>Appearance.</strong> The name Freyr is engraved in runes on the blade. The book does not name the kind of sword.</p><p class=\"item-ref\">Sale value 150,000 gp · Fantastic Treasures p.49</p>",
 "gpValue": "150,000",
 "xp": "",
 "rolls": [],
@@ -7968,7 +7963,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 50,
+"page": 49,
 "cat": "weapon",
 "kind": "sword"
 }
@@ -8141,10 +8136,10 @@
 },
 "weight": 60.0,
 "weightText": "60",
-"source": "FT p.51",
+"source": "FT p.50",
 "proficient": true,
 "equipped": false,
-"description": "<p><em>Fudo-myoo&#x27;s sword.</em></p><ul><li>A +3 sword that does 1d20 (+3 and strength bonus) subdual damage only. It never deals killing damage.</li><li>On a hit the target saves vs. rods: if he fails, he cannot fight except in defense for 24 hours, and is robbed of greed, anger and folly. He can take no action driven mainly by greed (DM&#x27;s judgment).</li><li>A chaotic target also saves vs. rods or becomes neutral for good; an evil target the same (two saves if chaotic evil). No other alignments are changed.</li></ul><p><em>The book does not name the kind of sword. Use the 1d20 roll for its subdual damage.</em></p><p class=\"item-ref\">Sale value 80,000 gp · Fantastic Treasures p.51</p>",
+"description": "<p><em>Fudo-myoo&#x27;s sword.</em></p><ul><li>A +3 sword that does 1d20 (+3 and strength bonus) subdual damage only. It never deals killing damage.</li><li>On a hit the target saves vs. rods: if he fails, he cannot fight except in defense for 24 hours, and is robbed of greed, anger and folly. He can take no action driven mainly by greed (DM&#x27;s judgment).</li><li>A chaotic target also saves vs. rods or becomes neutral for good; an evil target the same (two saves if chaotic evil). No other alignments are changed.</li></ul><p><em>The book does not name the kind of sword. Use the 1d20 roll for its subdual damage.</em></p><p class=\"item-ref\">Sale value 80,000 gp · Fantastic Treasures p.50</p>",
 "gpValue": "80,000",
 "xp": "",
 "rolls": [
@@ -8175,7 +8170,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 51,
+"page": 50,
 "cat": "weapon",
 "kind": "sword"
 }
@@ -8818,12 +8813,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT p.55",
+"source": "FT p.54",
 "xp": "",
 "gpValue": "5,000",
 "category": "reference",
 "usable": "",
-"description": "<p><em>The wondrous gray cow of Old Irish legend.</em></p><ul><li>Gives endless milk, half a gallon a minute.</li><li>Any pasture she sleeps in (Port na Glaise, harbor of the gray cow) is rich and fertile forever after.</li><li>She stays with whoever finds her (often the poor), giving many calves, until her owner strikes her or milks her into a leaky bucket. Then she leaves and never returns.</li></ul><p><strong>Appearance.</strong> A large gray cow with white loins.</p><p><strong>Value.</strong> 10 gp a day, or 5,000 gp outright.</p><p class=\"item-ref\">Sale value 5,000 gp · Fantastic Treasures p.55</p>",
+"description": "<p><em>The wondrous gray cow of Old Irish legend.</em></p><ul><li>Gives endless milk, half a gallon a minute.</li><li>Any pasture she sleeps in (Port na Glaise, harbor of the gray cow) is rich and fertile forever after.</li><li>She stays with whoever finds her (often the poor), giving many calves, until her owner strikes her or milks her into a leaky bucket. Then she leaves and never returns.</li></ul><p><strong>Appearance.</strong> A large gray cow with white loins.</p><p><strong>Value.</strong> 10 gp a day, or 5,000 gp outright.</p><p class=\"item-ref\">Sale value 5,000 gp · Fantastic Treasures p.54</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -8832,7 +8827,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 55,
+"page": 54,
 "cat": "reference",
 "kind": "misc"
 }
@@ -8931,12 +8926,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT p.81",
+"source": "FT p.80",
 "xp": "",
 "gpValue": "1,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>One of the treasures of the King of Ireland&#x27;s Son.</em></p><ul><li>The wearer breaks, tears out or crumbles 10 cubic feet of stone or masonry a minute with his hands. Slow, but enough to bring down a city wall or tunnel through a mountain in time.</li><li>With an ordinary sledgehammer, he turns 10 cubic feet of stone to powder a minute.</li><li>They add no strength and do not help in combat unless the foe is made of stone.</li></ul><p><strong>Appearance.</strong> Tough, dusty, well-worn leather gloves.</p><p class=\"item-ref\">Sale value 1,000 gp · Fantastic Treasures p.81</p>",
+"description": "<p><em>One of the treasures of the King of Ireland&#x27;s Son.</em></p><ul><li>The wearer breaks, tears out or crumbles 10 cubic feet of stone or masonry a minute with his hands. Slow, but enough to bring down a city wall or tunnel through a mountain in time.</li><li>With an ordinary sledgehammer, he turns 10 cubic feet of stone to powder a minute.</li><li>They add no strength and do not help in combat unless the foe is made of stone.</li></ul><p><strong>Appearance.</strong> Tough, dusty, well-worn leather gloves.</p><p class=\"item-ref\">Sale value 1,000 gp · Fantastic Treasures p.80</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -8945,7 +8940,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 81,
+"page": 80,
 "cat": "misc",
 "kind": "misc"
 }
@@ -9420,12 +9415,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT p.50",
+"source": "FT p.49",
 "xp": "",
 "gpValue": "50,000",
 "category": "reference",
 "usable": "",
-"description": "<p><em>&quot;Gold-bristles&quot;, Freyr&#x27;s boar, a gift of the dwarfs. Freyr is the Norse god of sunshine, peace, plenty and horsemen.</em></p><ul><li>No weapon known to man or god can harm him.</li><li>Big enough to draw a large chariot alone.</li></ul><p><strong>Statistics.</strong> Gullin-bursti: AC -2, 16 hit dice (16d8 hp), move 24&quot;, neutral, low intelligence, 3 attacks (tusk, tusk, bite) for 1d12/1d12/1d10, plus trample for 2d12 if moving 9&quot; or faster, to-hit AC 0: 7. Regenerates 1 hit point a round. Magic resistance 100%.</p><p><strong>Appearance.</strong> A large reddish-gold boar.</p><p class=\"item-ref\">Sale value 50,000 gp · Fantastic Treasures p.50</p>",
+"description": "<p><em>&quot;Gold-bristles&quot;, Freyr&#x27;s boar, a gift of the dwarfs. Freyr is the Norse god of sunshine, peace, plenty and horsemen.</em></p><ul><li>No weapon known to man or god can harm him.</li><li>Big enough to draw a large chariot alone.</li></ul><p><strong>Statistics.</strong> Gullin-bursti: AC -2, 16 hit dice (16d8 hp), move 24&quot;, neutral, low intelligence, 3 attacks (tusk, tusk, bite) for 1d12/1d12/1d10, plus trample for 2d12 if moving 9&quot; or faster, to-hit AC 0: 7. Regenerates 1 hit point a round. Magic resistance 100%.</p><p><strong>Appearance.</strong> A large reddish-gold boar.</p><p class=\"item-ref\">Sale value 50,000 gp · Fantastic Treasures p.49</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -9434,7 +9429,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 50,
+"page": 49,
 "cat": "reference",
 "kind": "misc"
 }
@@ -10684,14 +10679,14 @@
 "kind": "armor",
 "baseAC": 8,
 "shieldBonus": 0,
-"magic": 0,
+"magic": 13,
 "bulk": "non-bulky",
 "weight": 150,
 "baseMove": 12,
 "equipped": false,
-"source": "FT p.66",
+"source": "FT p.65",
 "thiefArmor": "leather",
-"description": "<p><em>Made from the hide of the Nemean Lion, which Herakles slew.</em></p><ul><li>Armor and helm worn together give armor class -5. Set the sheet&#x27;s magic bonus so the total comes to AC -5 for the wearer (it is +13 over leather before dexterity).</li></ul><p><strong>Appearance.</strong> Like leather of golden lionskin, but much tougher. The helm is the lion&#x27;s head opened to fit over a head.</p><p><em>The system records it as leather armor with no bonus; adjust the bonus as above.</em></p><p class=\"item-ref\">Sale value 40,000 gp · Fantastic Treasures p.66</p>",
+"description": "<p><em>Made from the hide of the Nemean Lion, which Herakles slew.</em></p><ul><li>Armor and helm worn together give armor class -5. The system records it as leather armor +13 (AC 8 less 13), before dexterity.</li></ul><p><strong>Appearance.</strong> Like leather of golden lionskin, but much tougher. The helm is the lion&#x27;s head opened to fit over a head.</p><p class=\"item-ref\">Sale value 40,000 gp · Fantastic Treasures p.65</p>",
 "gpValue": "40,000",
 "xp": "",
 "rolls": []
@@ -10699,7 +10694,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 66,
+"page": 65,
 "cat": "armor",
 "kind": "armor"
 }
@@ -10991,12 +10986,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT p.81",
+"source": "FT p.80",
 "xp": "",
 "gpValue": "8,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>One of the treasures of the King of Ireland&#x27;s Son.</em></p><ul><li>The wearer can hear grass grow nearby.</li><li>At a distance he hears selectively, along a line about an inch wide at a set distance, whatever he would hear standing there. He can sweep in a circle or scan out along a line, to 50 miles.</li><li>Nearby sounds are not shut out but added in.</li><li>Very loud noises hurt him as if he were there.</li></ul><p><strong>Appearance.</strong> A loose forest-brown heavy linen hood, not always on a cloak, with a soft point at the back.</p><p class=\"item-ref\">Sale value 8,000 gp · Fantastic Treasures p.81</p>",
+"description": "<p><em>One of the treasures of the King of Ireland&#x27;s Son.</em></p><ul><li>The wearer can hear grass grow nearby.</li><li>At a distance he hears selectively, along a line about an inch wide at a set distance, whatever he would hear standing there. He can sweep in a circle or scan out along a line, to 50 miles.</li><li>Nearby sounds are not shut out but added in.</li><li>Very loud noises hurt him as if he were there.</li></ul><p><strong>Appearance.</strong> A loose forest-brown heavy linen hood, not always on a cloak, with a soft point at the back.</p><p class=\"item-ref\">Sale value 8,000 gp · Fantastic Treasures p.80</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -11005,7 +11000,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 81,
+"page": 80,
 "cat": "misc",
 "kind": "misc"
 }
@@ -11043,12 +11038,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT p.81",
+"source": "FT p.80",
 "xp": "",
 "gpValue": "15,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>One of the treasures of the King of Ireland&#x27;s Son; legend says the wearer kept one leg tied up so he would not go too fast.</em></p><ul><li>The wearer moves (runs, walks, swims) up to four times his normal speed. Fighting and other actions are not hastened.</li></ul><p><strong>Appearance.</strong> Forest-green hose covering feet, legs and waist, tied to a doublet with points; like tights but neither stretchy nor sheer.</p><p class=\"item-ref\">Sale value 15,000 gp · Fantastic Treasures p.81</p>",
+"description": "<p><em>One of the treasures of the King of Ireland&#x27;s Son; legend says the wearer kept one leg tied up so he would not go too fast.</em></p><ul><li>The wearer moves (runs, walks, swims) up to four times his normal speed. Fighting and other actions are not hastened.</li></ul><p><strong>Appearance.</strong> Forest-green hose covering feet, legs and waist, tied to a doublet with points; like tights but neither stretchy nor sheer.</p><p class=\"item-ref\">Sale value 15,000 gp · Fantastic Treasures p.80</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -11057,7 +11052,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 81,
+"page": 80,
 "cat": "misc",
 "kind": "misc"
 }
@@ -11095,12 +11090,12 @@
 "type": "magic",
 "img": "icons/svg/acid.svg",
 "system": {
-"source": "FT p.66",
+"source": "FT p.65",
 "xp": "",
 "gpValue": "5,000",
 "category": "potion",
 "usable": "",
-"description": "<p><em>Herakles gathered vials of it when the hydra died and dips his arrows in it.</em></p><ul><li>A victim must save vs. poison at -5 or take 1d100 damage a round for the next five rounds.</li><li>Each diamond vial (one of the few things it cannot eat through) holds 1d10 doses. The vial is +3 on saving throws.</li></ul><p><strong>Appearance.</strong> Vile bright green, hot and bubbling.</p><p><strong>Value.</strong> 5,000 gp a dose; the vial 10,000 gp.</p><p class=\"item-ref\">Sale value 5,000 gp · Fantastic Treasures p.66</p>",
+"description": "<p><em>Herakles gathered vials of it when the hydra died and dips his arrows in it.</em></p><ul><li>A victim must save vs. poison at -5 or take 1d100 damage a round for the next five rounds.</li><li>Each diamond vial (one of the few things it cannot eat through) holds 1d10 doses. The vial is +3 on saving throws.</li></ul><p><strong>Appearance.</strong> Vile bright green, hot and bubbling.</p><p><strong>Value.</strong> 5,000 gp a dose; the vial 10,000 gp.</p><p class=\"item-ref\">Sale value 5,000 gp · Fantastic Treasures p.65</p>",
 "rolls": [
 {
 "label": "Poison damage each round (5 rounds)",
@@ -11144,7 +11139,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 66,
+"page": 65,
 "cat": "potion",
 "kind": "potion"
 }
@@ -11208,12 +11203,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT2 p.68",
+"source": "FT2 p.67",
 "xp": "",
 "gpValue": "10,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Thor&#x27;s iron glove for catching his hammer, a gift of the giantess Grid, who helped him against Loki and the giant Geirrod.</em></p><ul><li>The wearer can handle anything hot or cold, even magic or dragon fire, without harm to glove or hand.</li></ul><p><strong>Appearance.</strong> A gauntlet of flexible iron mail with layers of tiny rings, which never rusts.</p><p class=\"item-ref\">Sale value 10,000 gp · Fantastic Treasures II p.68</p>",
+"description": "<p><em>Thor&#x27;s iron glove for catching his hammer, a gift of the giantess Grid, who helped him against Loki and the giant Geirrod.</em></p><ul><li>The wearer can handle anything hot or cold, even magic or dragon fire, without harm to glove or hand.</li></ul><p><strong>Appearance.</strong> A gauntlet of flexible iron mail with layers of tiny rings, which never rusts.</p><p class=\"item-ref\">Sale value 10,000 gp · Fantastic Treasures II p.67</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -11222,7 +11217,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 68,
+"page": 67,
 "cat": "misc",
 "kind": "misc"
 }
@@ -11443,12 +11438,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT p.70",
+"source": "FT p.71",
 "xp": "",
 "gpValue": "30,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>A rare flawless red zircon long held to be mystic.</em></p><ul><li>As an amulet it makes the wearer immune to disease.</li><li>Each attack or other source of damage does 1 point less (two arrow hits of 2 and 4 and a 5-point fall do 8, not 11).</li><li>+5 on saves against lightning, natural or magic.</li><li>+5% on reaction rolls.</li></ul><p><strong>Appearance.</strong> A small clear red zircon set in a gold or silver disc 3 to 5 inches across.</p><p class=\"item-ref\">Sale value 30,000 gp · Fantastic Treasures p.70</p>",
+"description": "<p><em>A rare flawless red zircon long held to be mystic.</em></p><ul><li>As an amulet it makes the wearer immune to disease.</li><li>Each attack or other source of damage does 1 point less (two arrow hits of 2 and 4 and a 5-point fall do 8, not 11).</li><li>+5 on saves against lightning, natural or magic.</li><li>+5% on reaction rolls.</li></ul><p><strong>Appearance.</strong> A small clear red zircon set in a gold or silver disc 3 to 5 inches across.</p><p class=\"item-ref\">Sale value 30,000 gp · Fantastic Treasures p.71</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -11457,7 +11452,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 70,
+"page": 71,
 "cat": "misc",
 "kind": "misc"
 }
@@ -12136,12 +12131,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT p.76",
+"source": "FT p.77",
 "xp": "",
 "gpValue": "40,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Made by the great Finnish hero Vainamoinen from the jaws of a huge pike.</em></p><ul><li>Played by someone with no musical skill: 25% chance that everyone within 100 feet grows peaceful for 30 minutes, sheathing weapons and resting or moving on, even mid-battle.</li><li>Played by a musician who is not a bard: only enemies are calmed; 50% chance, for one hour.</li><li>Played by a bard: 75% chance, for three hours. Aimed at one target it works as a full charm with suggestion. It reaches all life (even races immune to charm), elementals, and in a small way the elements themselves (a storm or a raging river) at half the chance.</li><li>A calmed enemy who is attacked turns hostile at once.</li><li>One try per target area a day. If it fails, those there are immune for 24 hours.</li></ul><p><strong>Appearance.</strong> Like a zither with five strings, made from a great pike&#x27;s jaws.</p><p class=\"item-ref\">Sale value 40,000 gp · Fantastic Treasures p.76</p>",
+"description": "<p><em>Made by the great Finnish hero Vainamoinen from the jaws of a huge pike.</em></p><ul><li>Played by someone with no musical skill: 25% chance that everyone within 100 feet grows peaceful for 30 minutes, sheathing weapons and resting or moving on, even mid-battle.</li><li>Played by a musician who is not a bard: only enemies are calmed; 50% chance, for one hour.</li><li>Played by a bard: 75% chance, for three hours. Aimed at one target it works as a full charm with suggestion. It reaches all life (even races immune to charm), elementals, and in a small way the elements themselves (a storm or a raging river) at half the chance.</li><li>A calmed enemy who is attacked turns hostile at once.</li><li>One try per target area a day. If it fails, those there are immune for 24 hours.</li></ul><p><strong>Appearance.</strong> Like a zither with five strings, made from a great pike&#x27;s jaws.</p><p class=\"item-ref\">Sale value 40,000 gp · Fantastic Treasures p.77</p>",
 "rolls": [
 {
 "label": "Calming (25% / 50% musician / 75% bard)",
@@ -12168,7 +12163,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 76,
+"page": 77,
 "cat": "misc",
 "kind": "misc"
 }
@@ -12430,12 +12425,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT2 p.42",
+"source": "FT2 p.41",
 "xp": "",
 "gpValue": "30,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Perseus got this bag from the nymphs and carried Medusa&#x27;s head in it.</em></p><ul><li>It holds up to a cubic yard though it looks to hold less than two cubic feet.</li><li>Everything inside weighs nothing and is perfectly preserved: no time passes in it. Ideal for food or very dangerous things.</li></ul><p><strong>Appearance.</strong> A worn leather traveling bag with a shoulder strap. Open, a close look shows nothing at all inside.</p><p class=\"item-ref\">Sale value 30,000 gp · Fantastic Treasures II p.42</p>",
+"description": "<p><em>Perseus got this bag from the nymphs and carried Medusa&#x27;s head in it.</em></p><ul><li>It holds up to a cubic yard though it looks to hold less than two cubic feet.</li><li>Everything inside weighs nothing and is perfectly preserved: no time passes in it. Ideal for food or very dangerous things.</li></ul><p><strong>Appearance.</strong> A worn leather traveling bag with a shoulder strap. Open, a close look shows nothing at all inside.</p><p class=\"item-ref\">Sale value 30,000 gp · Fantastic Treasures II p.41</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -12444,7 +12439,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 42,
+"page": 41,
 "cat": "misc",
 "kind": "misc"
 }
@@ -12841,12 +12836,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT p.84",
+"source": "FT p.85",
 "xp": "",
 "gpValue": "7,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>A kotwal is an Indian law officer charged with driving out evil spirits and evil men.</em></p><ul><li>+2 to armor class against attacks by evil monsters or any evil being.</li><li>+2 on saving throws against anything evil beings do.</li></ul><p><strong>Appearance.</strong> A silver medallion engraved with a broad-bladed trident.</p><p class=\"item-ref\">Sale value 7,000 gp · Fantastic Treasures p.84</p>",
+"description": "<p><em>A kotwal is an Indian law officer charged with driving out evil spirits and evil men.</em></p><ul><li>+2 to armor class against attacks by evil monsters or any evil being.</li><li>+2 on saving throws against anything evil beings do.</li></ul><p><strong>Appearance.</strong> A silver medallion engraved with a broad-bladed trident.</p><p class=\"item-ref\">Sale value 7,000 gp · Fantastic Treasures p.85</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -12855,7 +12850,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 84,
+"page": 85,
 "cat": "misc",
 "kind": "misc"
 }
@@ -13303,12 +13298,12 @@
 "type": "magic",
 "img": "icons/svg/lightning.svg",
 "system": {
-"source": "FT p.90",
+"source": "FT p.89",
 "xp": "",
 "gpValue": "5,000",
 "category": "staff",
 "usable": "",
-"description": "<p><em>A leprechaun&#x27;s shillelagh.</em></p><ul><li>One touch cures a crippled limb, usually a leg, and even regrows a lost limb, however long ago or even from birth.</li><li>Only leprechauns and halflings can use it. +2 on its own saving throw.</li></ul><p><strong>Appearance.</strong> A gnarled wooden shillelagh 5 inches long.</p><p><strong>Value.</strong> 5,000 gp a use.</p><p class=\"item-ref\">Sale value 5,000 gp · Fantastic Treasures p.90</p>",
+"description": "<p><em>A leprechaun&#x27;s shillelagh.</em></p><ul><li>One touch cures a crippled limb, usually a leg, and even regrows a lost limb, however long ago or even from birth.</li><li>Only leprechauns and halflings can use it. +2 on its own saving throw.</li></ul><p><strong>Appearance.</strong> A gnarled wooden shillelagh 5 inches long.</p><p><strong>Value.</strong> 5,000 gp a use.</p><p class=\"item-ref\">Sale value 5,000 gp · Fantastic Treasures p.89</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -13317,7 +13312,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 90,
+"page": 89,
 "cat": "staff",
 "kind": "rod"
 }
@@ -13329,12 +13324,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT p.90",
+"source": "FT p.89",
 "xp": "",
 "gpValue": "14,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Sometimes lent to humans in desperate need.</em></p><ul><li>Hold it in both hands and say the destination aloud. If the destination is vague, the DM makes trouble (the wrong side of the city, a jail, a harem).</li><li>Once every two hours. One companion touching the user comes along.</li><li>Each use the DM secretly rolls d100 for the most miles it can go that day. If the place is farther, the user lands that far along the way.</li></ul><p><strong>Appearance.</strong> About the size of a gold piece, engraved with winged feet.</p><p class=\"item-ref\">Sale value 14,000 gp · Fantastic Treasures p.90</p>",
+"description": "<p><em>Sometimes lent to humans in desperate need.</em></p><ul><li>Hold it in both hands and say the destination aloud. If the destination is vague, the DM makes trouble (the wrong side of the city, a jail, a harem).</li><li>Once every two hours. One companion touching the user comes along.</li><li>Each use the DM secretly rolls d100 for the most miles it can go that day. If the place is farther, the user lands that far along the way.</li></ul><p><strong>Appearance.</strong> About the size of a gold piece, engraved with winged feet.</p><p class=\"item-ref\">Sale value 14,000 gp · Fantastic Treasures p.89</p>",
 "rolls": [
 {
 "label": "Range today (miles, DM secret)",
@@ -13361,7 +13356,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 90,
+"page": 89,
 "cat": "misc",
 "kind": "misc"
 }
@@ -13373,12 +13368,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT p.90",
+"source": "FT p.89",
 "xp": "",
 "gpValue": "",
 "category": "reference",
 "usable": "",
-"description": "<p><em>10% of leprechauns can grant three wishes, which they offer instead of showing their crock.</em></p><ul><li>All three wishes must be made within one minute of the offer, without taking eyes off the leprechaun, who will try to distract or delay.</li><li>If more than three are made (even by chance, any sentence with &quot;I wish&quot; or &quot;I want&quot;), or the minute runs out, or the captor looks away, all are void and he vanishes. Wishing for more wishes counts as more than three.</li><li>The DM grants small wishes and twists big or greedy ones.</li></ul><p class=\"item-ref\">Fantastic Treasures p.90</p>",
+"description": "<p><em>10% of leprechauns can grant three wishes, which they offer instead of showing their crock.</em></p><ul><li>All three wishes must be made within one minute of the offer, without taking eyes off the leprechaun, who will try to distract or delay.</li><li>If more than three are made (even by chance, any sentence with &quot;I wish&quot; or &quot;I want&quot;), or the minute runs out, or the captor looks away, all are void and he vanishes. Wishing for more wishes counts as more than three.</li><li>The DM grants small wishes and twists big or greedy ones.</li></ul><p class=\"item-ref\">Fantastic Treasures p.89</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -13387,7 +13382,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 90,
+"page": 89,
 "cat": "reference",
 "kind": "misc"
 }
@@ -14112,12 +14107,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT p.95",
+"source": "FT p.94",
 "xp": "",
 "gpValue": "500",
 "category": "misc",
 "usable": "",
-"description": "<p><em>A glowing stone; the historian Lucian said one lit a whole temple.</em></p><ul><li>Each 6-inch cube lights a sphere 50 feet across as bright as day, with no heat.</li><li>Only a heavy, tightly woven black cloth keeps all its light in.</li></ul><p><strong>Appearance.</strong> Glassy, smooth volcanic stone, too bright to look at for more than a moment, its light a mix of cool pale green and stronger yellow-orange. About 10 pounds a cube.</p><p><strong>Value.</strong> 500 gp a 6-inch cube.</p><p class=\"item-ref\">Sale value 500 gp · Fantastic Treasures p.95</p>",
+"description": "<p><em>A glowing stone; the historian Lucian said one lit a whole temple.</em></p><ul><li>Each 6-inch cube lights a sphere 50 feet across as bright as day, with no heat.</li><li>Only a heavy, tightly woven black cloth keeps all its light in.</li></ul><p><strong>Appearance.</strong> Glassy, smooth volcanic stone, too bright to look at for more than a moment, its light a mix of cool pale green and stronger yellow-orange. About 10 pounds a cube.</p><p><strong>Value.</strong> 500 gp a 6-inch cube.</p><p class=\"item-ref\">Sale value 500 gp · Fantastic Treasures p.94</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -14126,7 +14121,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 95,
+"page": 94,
 "cat": "misc",
 "kind": "misc"
 }
@@ -14435,12 +14430,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT2 p.14",
+"source": "FT2 p.15",
 "xp": "",
 "gpValue": "7,000",
 "category": "reference",
 "usable": "",
-"description": "<p><em>A magic jar of jungle belief that can talk in a low voice, jump, run and vanish. It hates being caught and held.</em></p><ul><li>Treat it well and feed it three platinum pieces or a gem a day, and it tags along behind its feeder.</li><li>Every 6 hours it answers one question about something within 100 yards: 15% chance of being right (or, at the DM&#x27;s choice, an answer 75% accurate). Only someone within 2 feet can hear it.</li><li>When hungry or displeased it mutters louder and makes mischief. It wanders ahead and behind its feeder.</li><li>Running, it sprouts tiny bird legs and moves at 12&quot;. Standing still, it can pass as a normal jar or turn invisible.</li></ul><p><strong>Appearance.</strong> An ordinary one-quart terra cotta jar. Its echoing voice is hard to place, like talk in a far corridor.</p><p class=\"item-ref\">Sale value 7,000 gp · Fantastic Treasures II p.14</p>",
+"description": "<p><em>A magic jar of jungle belief that can talk in a low voice, jump, run and vanish. It hates being caught and held.</em></p><ul><li>Treat it well and feed it three platinum pieces or a gem a day, and it tags along behind its feeder.</li><li>Every 6 hours it answers one question about something within 100 yards: 15% chance of being right (or, at the DM&#x27;s choice, an answer 75% accurate). Only someone within 2 feet can hear it.</li><li>When hungry or displeased it mutters louder and makes mischief. It wanders ahead and behind its feeder.</li><li>Running, it sprouts tiny bird legs and moves at 12&quot;. Standing still, it can pass as a normal jar or turn invisible.</li></ul><p><strong>Appearance.</strong> An ordinary one-quart terra cotta jar. Its echoing voice is hard to place, like talk in a far corridor.</p><p class=\"item-ref\">Sale value 7,000 gp · Fantastic Treasures II p.15</p>",
 "rolls": [
 {
 "label": "Answer is right (15%)",
@@ -14467,7 +14462,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 14,
+"page": 15,
 "cat": "reference",
 "kind": "misc"
 }
@@ -14479,12 +14474,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT2 p.14",
+"source": "FT2 p.15",
 "xp": "",
 "gpValue": "2,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Manannan mac Lir is the Old Irish sea god, the finest sailor in Europe, for whom the Isle of Man is named. He is also a god of good harvests, a cobbler, and he gave Cormac his cup of truth.</em></p><ul><li>A +2 awl that goes through any leather or hide without effort.</li><li>Against it, anyone in leather armor, even magic leather, counts as armor class 9.</li></ul><p><strong>Appearance.</strong> Nearly as big as a dagger, of an unknown, bright, silvery and very hard metal.</p><p class=\"item-ref\">Sale value 2,000 gp · Fantastic Treasures II p.14</p>",
+"description": "<p><em>Manannan mac Lir is the Old Irish sea god, the finest sailor in Europe, for whom the Isle of Man is named. He is also a god of good harvests, a cobbler, and he gave Cormac his cup of truth.</em></p><ul><li>A +2 awl that goes through any leather or hide without effort.</li><li>Against it, anyone in leather armor, even magic leather, counts as armor class 9.</li></ul><p><strong>Appearance.</strong> Nearly as big as a dagger, of an unknown, bright, silvery and very hard metal.</p><p class=\"item-ref\">Sale value 2,000 gp · Fantastic Treasures II p.15</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -14493,7 +14488,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 14,
+"page": 15,
 "cat": "misc",
 "kind": "misc"
 }
@@ -14505,12 +14500,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT2 p.14",
+"source": "FT2 p.15",
 "xp": "",
 "gpValue": "50,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Manannan&#x27;s sea chariot.</em></p><ul><li>It travels over water as easily as land, and its horses can run on water too.</li><li>Waves are no more than gusts of wind to it; it rides smoothly over the stormiest sea.</li></ul><p><strong>Appearance.</strong> Made from a giant clam shell, shining like mother-of-pearl. Holds the driver and three passengers.</p><p class=\"item-ref\">Sale value 50,000 gp · Fantastic Treasures II p.14</p>",
+"description": "<p><em>Manannan&#x27;s sea chariot.</em></p><ul><li>It travels over water as easily as land, and its horses can run on water too.</li><li>Waves are no more than gusts of wind to it; it rides smoothly over the stormiest sea.</li></ul><p><strong>Appearance.</strong> Made from a giant clam shell, shining like mother-of-pearl. Holds the driver and three passengers.</p><p class=\"item-ref\">Sale value 50,000 gp · Fantastic Treasures II p.15</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -14519,7 +14514,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 14,
+"page": 15,
 "cat": "misc",
 "kind": "misc"
 }
@@ -14531,12 +14526,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT2 p.14",
+"source": "FT2 p.15",
 "xp": "",
 "gpValue": "4,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Manannan&#x27;s traveling cloak.</em></p><ul><li>Hung on a twig, cloak and twig grow into a weathertight tent that sleeps five (or holds ten sitting or standing).</li></ul><p><strong>Appearance.</strong> A shoulder cape of forest-green wool, enchanted to be waterproof and warm.</p><p class=\"item-ref\">Sale value 4,000 gp · Fantastic Treasures II p.14</p>",
+"description": "<p><em>Manannan&#x27;s traveling cloak.</em></p><ul><li>Hung on a twig, cloak and twig grow into a weathertight tent that sleeps five (or holds ten sitting or standing).</li></ul><p><strong>Appearance.</strong> A shoulder cape of forest-green wool, enchanted to be waterproof and warm.</p><p class=\"item-ref\">Sale value 4,000 gp · Fantastic Treasures II p.15</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -14545,7 +14540,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 14,
+"page": 15,
 "cat": "misc",
 "kind": "misc"
 }
@@ -14583,12 +14578,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT2 p.16",
+"source": "FT2 p.15",
 "xp": "",
 "gpValue": "400,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Manannan loved to impersonate people.</em></p><ul><li>Once a week, for 8 hours, the wearer takes on another person&#x27;s look and voice perfectly.</li><li>Close friends or kin have a 20% chance each hour of contact to notice (5% if the wearer is an assassin). Casual acquaintances never notice.</li><li>The mantle turns into whatever the copied person is wearing. If that person&#x27;s garment is ever separated from him, both return to normal and the mantle cannot be used for a week.</li></ul><p><strong>Appearance.</strong> A loose, sleeveless, light sea-blue linen cloak.</p><p class=\"item-ref\">Sale value 400,000 gp · Fantastic Treasures II p.16</p>",
+"description": "<p><em>Manannan loved to impersonate people.</em></p><ul><li>Once a week, for 8 hours, the wearer takes on another person&#x27;s look and voice perfectly.</li><li>Close friends or kin have a 20% chance each hour of contact to notice (5% if the wearer is an assassin). Casual acquaintances never notice.</li><li>The mantle turns into whatever the copied person is wearing. If that person&#x27;s garment is ever separated from him, both return to normal and the mantle cannot be used for a week.</li></ul><p><strong>Appearance.</strong> A loose, sleeveless, light sea-blue linen cloak.</p><p class=\"item-ref\">Sale value 400,000 gp · Fantastic Treasures II p.15</p>",
 "rolls": [
 {
 "label": "Noticed by a close friend this hour (20%; assassin 5%)",
@@ -14615,7 +14610,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 16,
+"page": 15,
 "cat": "misc",
 "kind": "misc"
 }
@@ -14627,12 +14622,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT2 p.16",
+"source": "FT2 p.15",
 "xp": "",
 "gpValue": "75,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Manannan never lacked bread for his feasts.</em></p><ul><li>At command it fills with flour or with wheat (about 5 cups). To switch, a few handfuls must be taken out first.</li></ul><p><strong>Appearance.</strong> Leather with a drawstring.</p><p class=\"item-ref\">Sale value 75,000 gp · Fantastic Treasures II p.16</p>",
+"description": "<p><em>Manannan never lacked bread for his feasts.</em></p><ul><li>At command it fills with flour or with wheat (about 5 cups). To switch, a few handfuls must be taken out first.</li></ul><p><strong>Appearance.</strong> Leather with a drawstring.</p><p class=\"item-ref\">Sale value 75,000 gp · Fantastic Treasures II p.15</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -14641,7 +14636,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 16,
+"page": 15,
 "cat": "misc",
 "kind": "misc"
 }
@@ -14697,12 +14692,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT2 p.17",
+"source": "FT2 p.16",
 "xp": "",
 "gpValue": "150,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>The magic jewel the gods won at the Churning of the Ocean in the Hindu epics.</em></p><ul><li>Worn as an amulet: +1 on any defense against evil (saving throws included) and on any attack on an evil being.</li><li>Uncovered, it lights a 200-yard sphere like day (as continual light).</li><li>It can be hidden only by covering it completely in cow dung. It cannot be carried in a leather pouch.</li><li>It burns any evil being that touches it: 1d4 damage each segment of contact.</li></ul><p><strong>Appearance.</strong> A fist-sized clear beryl with 8 facets, always shining unless covered as above.</p><p class=\"item-ref\">Sale value 150,000 gp · Fantastic Treasures II p.17</p>",
+"description": "<p><em>The magic jewel the gods won at the Churning of the Ocean in the Hindu epics.</em></p><ul><li>Worn as an amulet: +1 on any defense against evil (saving throws included) and on any attack on an evil being.</li><li>Uncovered, it lights a 200-yard sphere like day (as continual light).</li><li>It can be hidden only by covering it completely in cow dung. It cannot be carried in a leather pouch.</li><li>It burns any evil being that touches it: 1d4 damage each segment of contact.</li></ul><p><strong>Appearance.</strong> A fist-sized clear beryl with 8 facets, always shining unless covered as above.</p><p class=\"item-ref\">Sale value 150,000 gp · Fantastic Treasures II p.16</p>",
 "rolls": [
 {
 "label": "Burns an evil holder (each segment)",
@@ -14729,7 +14724,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 17,
+"page": 16,
 "cat": "misc",
 "kind": "misc"
 }
@@ -15143,12 +15138,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT2 p.68",
+"source": "FT2 p.67",
 "xp": "",
 "gpValue": "10,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Thor&#x27;s belt of strength, a gift of the giantess Grid.</em></p><ul><li>Doubles the wearer&#x27;s strength. The scale is not even: strength 8 to 17 becomes 18 (or 18 with percentage), and 19 becomes 23, enough to wield Mjolnir.</li></ul><p><strong>Appearance.</strong> A broad golden belt that gleams like the sun.</p><p class=\"item-ref\">Sale value 10,000 gp · Fantastic Treasures II p.68</p>",
+"description": "<p><em>Thor&#x27;s belt of strength, a gift of the giantess Grid.</em></p><ul><li>Doubles the wearer&#x27;s strength. The scale is not even: strength 8 to 17 becomes 18 (or 18 with percentage), and 19 becomes 23, enough to wield Mjolnir.</li></ul><p><strong>Appearance.</strong> A broad golden belt that gleams like the sun.</p><p class=\"item-ref\">Sale value 10,000 gp · Fantastic Treasures II p.67</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -15157,7 +15152,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 68,
+"page": 67,
 "cat": "misc",
 "kind": "misc"
 }
@@ -15247,12 +15242,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT2 p.20",
+"source": "FT2 p.21",
 "xp": "",
 "gpValue": "25,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>When the sons of Mil invaded Ireland, the Tuatha De Danann raised a druidic storm that sank most of their fleet; three sons (Eber, Eremon and Amergin) had these amulets, which saved their ships and some near them.</em></p><ul><li>No vessel carrying a passenger who has the amulet can sink, however fierce the storm or great the damage.</li></ul><p><strong>Appearance.</strong> True silver, glowing more as the moon waxes full, with a ship cutting a calm sea in the center and the name of one of the three sons and other Old Irish words on the rim.</p><p class=\"item-ref\">Sale value 25,000 gp · Fantastic Treasures II p.20</p>",
+"description": "<p><em>When the sons of Mil invaded Ireland, the Tuatha De Danann raised a druidic storm that sank most of their fleet; three sons (Eber, Eremon and Amergin) had these amulets, which saved their ships and some near them.</em></p><ul><li>No vessel carrying a passenger who has the amulet can sink, however fierce the storm or great the damage.</li></ul><p><strong>Appearance.</strong> True silver, glowing more as the moon waxes full, with a ship cutting a calm sea in the center and the name of one of the three sons and other Old Irish words on the rim.</p><p class=\"item-ref\">Sale value 25,000 gp · Fantastic Treasures II p.21</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -15261,7 +15256,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 20,
+"page": 21,
 "cat": "misc",
 "kind": "misc"
 }
@@ -15299,12 +15294,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT2 p.21",
+"source": "FT2 p.22",
 "xp": "",
 "gpValue": "60,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>The Yellow Emperor of Chinese myth used these against his enemies. At least 12 are said to exist.</em></p><ul><li>Any living being that sees itself in one saves as against petrification or is trapped inside, looking out, in a timeless limbo where only thought is possible. Nothing a trapped mortal does affects the mirror.</li><li>A successful save protects for one round only. Each later look at it, or attack on it, needs another save.</li><li>Nothing harms the mirror except a mallet of solid glass. Shattered, it releases everyone inside: roll d10 for how many beings come out (the DM picks what they are), then d% for each one&#x27;s state (not for player characters).</li></ul><p><strong>Appearance.</strong> Full-length rectangles about 18 inches wide and 5 feet high, framed in gilded wood set with pearls and white jade.</p><p><strong>Value.</strong> 60,000 gp each.</p><p class=\"item-ref\">Sale value 60,000 gp · Fantastic Treasures II p.21</p>",
+"description": "<p><em>The Yellow Emperor of Chinese myth used these against his enemies. At least 12 are said to exist.</em></p><ul><li>Any living being that sees itself in one saves as against petrification or is trapped inside, looking out, in a timeless limbo where only thought is possible. Nothing a trapped mortal does affects the mirror.</li><li>A successful save protects for one round only. Each later look at it, or attack on it, needs another save.</li><li>Nothing harms the mirror except a mallet of solid glass. Shattered, it releases everyone inside: roll d10 for how many beings come out (the DM picks what they are), then d% for each one&#x27;s state (not for player characters).</li></ul><p><strong>Appearance.</strong> Full-length rectangles about 18 inches wide and 5 feet high, framed in gilded wood set with pearls and white jade.</p><p><strong>Value.</strong> 60,000 gp each.</p><p class=\"item-ref\">Sale value 60,000 gp · Fantastic Treasures II p.22</p>",
 "rolls": [
 {
 "label": "Beings released",
@@ -15384,7 +15379,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 21,
+"page": 22,
 "cat": "misc",
 "kind": "misc"
 }
@@ -15396,12 +15391,12 @@
 "type": "magic",
 "img": "icons/svg/acid.svg",
 "system": {
-"source": "FT2 p.22",
+"source": "FT2 p.23",
 "xp": "",
 "gpValue": "50",
 "category": "potion",
 "usable": "",
-"description": "<p><em>The most magical of plants, sacred to the druids. Loki made a mistletoe dart and guided blind Hod&#x27;s throw that killed Balder. To the Romans it was the Golden Bough that kept Aeneas safe in the underworld.</em></p><ul><li>Made into a dart, it can attack a god as if he were AC 10, whatever his real armor class. A hit does 1d2 damage and the god saves vs. poison at +4. A &quot;poisoned&quot; god just goes home to heal. It will not seriously hurt a god, but it will get his attention.</li><li>Gathered as the plant withers and the berries turn gold (traditionally on Midsummer&#x27;s Eve), one large branch carried by a character makes him immune to every attack and influence of the undead: charm, hypnosis, disease, curses and the like.</li><li>A golden branch lasts at most two weeks. Druids and clerics using growth spells and hothouses can make golden mistletoe out of season, at much higher cost.</li></ul><p><strong>Appearance.</strong> An evergreen shrub with white sticky berries that turn gold as it withers, growing on oaks and other leafy trees. Druids, rangers and nature-wise characters can pick out good plants.</p><p><strong>Value.</strong> 50 gp a branch in season; 400 gp out of season.</p><p class=\"item-ref\">Sale value 50 gp · Fantastic Treasures II p.22</p>",
+"description": "<p><em>The most magical of plants, sacred to the druids. Loki made a mistletoe dart and guided blind Hod&#x27;s throw that killed Balder. To the Romans it was the Golden Bough that kept Aeneas safe in the underworld.</em></p><ul><li>Made into a dart, it can attack a god as if he were AC 10, whatever his real armor class. A hit does 1d2 damage and the god saves vs. poison at +4. A &quot;poisoned&quot; god just goes home to heal. It will not seriously hurt a god, but it will get his attention.</li><li>Gathered as the plant withers and the berries turn gold (traditionally on Midsummer&#x27;s Eve), one large branch carried by a character makes him immune to every attack and influence of the undead: charm, hypnosis, disease, curses and the like.</li><li>A golden branch lasts at most two weeks. Druids and clerics using growth spells and hothouses can make golden mistletoe out of season, at much higher cost.</li></ul><p><strong>Appearance.</strong> An evergreen shrub with white sticky berries that turn gold as it withers, growing on oaks and other leafy trees. Druids, rangers and nature-wise characters can pick out good plants.</p><p><strong>Value.</strong> 50 gp a branch in season; 400 gp out of season.</p><p class=\"item-ref\">Sale value 50 gp · Fantastic Treasures II p.23</p>",
 "rolls": [
 {
 "label": "Mistletoe dart",
@@ -15428,7 +15423,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 22,
+"page": 23,
 "cat": "potion",
 "kind": "potion"
 }
@@ -15510,12 +15505,12 @@
 "type": "magic",
 "img": "icons/svg/acid.svg",
 "system": {
-"source": "FT2 p.22",
+"source": "FT2 p.23",
 "xp": "",
 "gpValue": "1,000",
 "category": "potion",
 "usable": "",
-"description": "<p><em>The herb Hermes gave Odysseus to resist Circe&#x27;s sorcery. No known plant matches it.</em></p><ul><li>Root and flower (not stalk), ground and steeped, make a fragrant tea. For 24 hours the drinker gets +5 against all spells and spell-like powers of every kind. It helps only the drinker.</li><li>One plant makes one dose, which loses all power if split.</li></ul><p><strong>Appearance.</strong> White or yellow flowers and a fleshy black or white root. Only an herbalist can identify it.</p><p><strong>Value.</strong> 1,000 gp a plant (dose).</p><p class=\"item-ref\">Sale value 1,000 gp · Fantastic Treasures II p.22</p>",
+"description": "<p><em>The herb Hermes gave Odysseus to resist Circe&#x27;s sorcery. No known plant matches it.</em></p><ul><li>Root and flower (not stalk), ground and steeped, make a fragrant tea. For 24 hours the drinker gets +5 against all spells and spell-like powers of every kind. It helps only the drinker.</li><li>One plant makes one dose, which loses all power if split.</li></ul><p><strong>Appearance.</strong> White or yellow flowers and a fleshy black or white root. Only an herbalist can identify it.</p><p><strong>Value.</strong> 1,000 gp a plant (dose).</p><p class=\"item-ref\">Sale value 1,000 gp · Fantastic Treasures II p.23</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -15524,7 +15519,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 22,
+"page": 23,
 "cat": "potion",
 "kind": "potion"
 }
@@ -15614,12 +15609,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT2 p.25",
+"source": "FT2 p.24",
 "xp": "",
 "gpValue": "50,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>It hid Morgan&#x27;s palace.</em></p><ul><li>Makes a whole building and everything in it invisible until commanded otherwise.</li><li>Those inside can see the building and its contents, but anyone coming in from outside cannot see those already inside.</li><li>Its operator is immune: he can leave and still see the building from outside.</li></ul><p><strong>Appearance.</strong> The size of a small bowling ball. Clear, but its inner reflections make it impossible to see through.</p><p class=\"item-ref\">Sale value 50,000 gp · Fantastic Treasures II p.25</p>",
+"description": "<p><em>It hid Morgan&#x27;s palace.</em></p><ul><li>Makes a whole building and everything in it invisible until commanded otherwise.</li><li>Those inside can see the building and its contents, but anyone coming in from outside cannot see those already inside.</li><li>Its operator is immune: he can leave and still see the building from outside.</li></ul><p><strong>Appearance.</strong> The size of a small bowling ball. Clear, but its inner reflections make it impossible to see through.</p><p class=\"item-ref\">Sale value 50,000 gp · Fantastic Treasures II p.24</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -15628,7 +15623,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 25,
+"page": 24,
 "cat": "misc",
 "kind": "misc"
 }
@@ -15640,12 +15635,12 @@
 "type": "magic",
 "img": "icons/svg/circle.svg",
 "system": {
-"source": "FT2 p.25",
+"source": "FT2 p.24",
 "xp": "",
 "gpValue": "30,000",
 "category": "ring",
 "usable": "",
-"description": "<p><em>Morgan le Fay began in Arthurian tales as a healing enchantress of Avalon and later became a scheming sorceress. She lived in an invisible castle in an enchanted forest.</em></p><ul><li>By a thought the wearer turns invisible or visible again almost at once.</li><li>Any attack while invisible ends the invisibility for the next 4 minutes. (Morgan never attacked while invisible; she spied.)</li><li>The wearer can take any human or near-human form at will (elf, dwarf, fairy and so on). The disguise is perfect 95% of the time, unless magic interferes.</li></ul><p><strong>Appearance.</strong> A thin, delicate gold band.</p><p class=\"item-ref\">Sale value 30,000 gp · Fantastic Treasures II p.25</p>",
+"description": "<p><em>Morgan le Fay began in Arthurian tales as a healing enchantress of Avalon and later became a scheming sorceress. She lived in an invisible castle in an enchanted forest.</em></p><ul><li>By a thought the wearer turns invisible or visible again almost at once.</li><li>Any attack while invisible ends the invisibility for the next 4 minutes. (Morgan never attacked while invisible; she spied.)</li><li>The wearer can take any human or near-human form at will (elf, dwarf, fairy and so on). The disguise is perfect 95% of the time, unless magic interferes.</li></ul><p><strong>Appearance.</strong> A thin, delicate gold band.</p><p class=\"item-ref\">Sale value 30,000 gp · Fantastic Treasures II p.24</p>",
 "rolls": [
 {
 "label": "Disguise holds (95%)",
@@ -15672,7 +15667,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 25,
+"page": 24,
 "cat": "ring",
 "kind": "ring"
 }
@@ -15826,10 +15821,10 @@
 "system": {
 "source": "FT2 p.28",
 "xp": "",
-"gpValue": "",
+"gpValue": "10,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>The nag-pa&#x27;s mirrored breastplate.</em></p><ul><li>A magic-user may wear it.</li><li>It does nothing against anything but demons: other attacks pass through it as if it were not there, leaving it unharmed.</li><li>Against demons only: +5 to hit, armor class 5 better and +5 on saves against anything a demon causes. Worn with the hat the protection doubles to +10.</li><li>+1 on its own saving throws against non-demons.</li></ul><p><strong>Appearance.</strong> Magic steel, brightly silvered outside.</p><p class=\"item-ref\">Fantastic Treasures II p.28</p>",
+"description": "<p><em>The nag-pa&#x27;s mirrored breastplate.</em></p><ul><li>A magic-user may wear it.</li><li>It does nothing against anything but demons: other attacks pass through it as if it were not there, leaving it unharmed.</li><li>Against demons only: +5 to hit, armor class 5 better and +5 on saves against anything a demon causes. Worn with the hat the protection doubles to +10.</li><li>+1 on its own saving throws against non-demons.</li></ul><p><strong>Appearance.</strong> Magic steel, brightly silvered outside.</p><p class=\"item-ref\">Sale value 10,000 gp · Fantastic Treasures II p.28</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -16700,12 +16695,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT2 p.35",
+"source": "FT2 p.34",
 "xp": "",
 "gpValue": "",
 "category": "scroll",
 "usable": "",
-"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>For 20 rounds, any enemy who enters a 100-foot sphere around the caster does only 1 damage (plus strength bonus) per hit with his weapons, even magic ones. Leaving the sphere does not help him until the 20 rounds end.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.35</p>",
+"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>For 20 rounds, any enemy who enters a 100-foot sphere around the caster does only 1 damage (plus strength bonus) per hit with his weapons, even magic ones. Leaving the sphere does not help him until the 20 rounds end.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.34</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -16714,7 +16709,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 35,
+"page": 34,
 "cat": "scroll",
 "kind": "scroll"
 }
@@ -16726,12 +16721,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT2 p.35",
+"source": "FT2 p.34",
 "xp": "",
 "gpValue": "",
 "category": "scroll",
 "usable": "",
-"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>Every fire within 100 feet goes out at once, even magic fire. New fires can start if conditions allow.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.35</p>",
+"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>Every fire within 100 feet goes out at once, even magic fire. New fires can start if conditions allow.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.34</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -16740,7 +16735,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 35,
+"page": 34,
 "cat": "scroll",
 "kind": "scroll"
 }
@@ -16752,12 +16747,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT2 p.35",
+"source": "FT2 p.34",
 "xp": "",
 "gpValue": "",
 "category": "scroll",
 "usable": "",
-"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>The one it is cast on cannot betray the caster in any way for 24 hours.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.35</p>",
+"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>The one it is cast on cannot betray the caster in any way for 24 hours.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.34</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -16766,7 +16761,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 35,
+"page": 34,
 "cat": "scroll",
 "kind": "scroll"
 }
@@ -16778,12 +16773,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT2 p.35",
+"source": "FT2 p.34",
 "xp": "",
 "gpValue": "",
 "category": "scroll",
 "usable": "",
-"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>For the round after it is sung, the caster learns whether anyone within 100 yards has evil intent or plans something mischievous or shady in the next 24 hours, against anyone. He learns who, but not what or when.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.35</p>",
+"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>For the round after it is sung, the caster learns whether anyone within 100 yards has evil intent or plans something mischievous or shady in the next 24 hours, against anyone. He learns who, but not what or when.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.34</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -16792,7 +16787,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 35,
+"page": 34,
 "cat": "scroll",
 "kind": "scroll"
 }
@@ -16804,12 +16799,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT2 p.35",
+"source": "FT2 p.34",
 "xp": "",
 "gpValue": "",
 "category": "scroll",
 "usable": "",
-"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>Chains and manacles break and locks open within 30 feet of the caster, at the moment it is spoken only. The caster can leave out anything he chooses. (Odin was a patron of prisoners, above all the unjustly held.)</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.35</p>",
+"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>Chains and manacles break and locks open within 30 feet of the caster, at the moment it is spoken only. The caster can leave out anything he chooses. (Odin was a patron of prisoners, above all the unjustly held.)</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.34</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -16818,7 +16813,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 35,
+"page": 34,
 "cat": "scroll",
 "kind": "scroll"
 }
@@ -16830,12 +16825,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT2 p.35",
+"source": "FT2 p.34",
 "xp": "",
 "gpValue": "",
 "category": "scroll",
 "usable": "",
-"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>By touch, heals 2d6 damage.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.35</p>",
+"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>By touch, heals 2d6 damage.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.34</p>",
 "rolls": [
 {
 "label": "Healing",
@@ -16862,7 +16857,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 35,
+"page": 34,
 "cat": "scroll",
 "kind": "scroll"
 }
@@ -16874,12 +16869,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT2 p.35",
+"source": "FT2 p.34",
 "xp": "",
 "gpValue": "",
 "category": "scroll",
 "usable": "",
-"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>All friendly beings within 100 yards are immune to metal weapons and fire for 30 rounds.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.35</p>",
+"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>All friendly beings within 100 yards are immune to metal weapons and fire for 30 rounds.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.34</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -16888,7 +16883,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 35,
+"page": 34,
 "cat": "scroll",
 "kind": "scroll"
 }
@@ -16900,12 +16895,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT2 p.35",
+"source": "FT2 p.34",
 "xp": "",
 "gpValue": "",
 "category": "scroll",
 "usable": "",
-"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>Every enemy spellcaster within 100 feet (including users of these charms or of items with spell-like powers) saves vs. spells or spins helplessly for 2d6 rounds, doing nothing; even his words come out as gibberish. Afterward, one of constitution 11 or less is unsteady and less effective for another round.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.35</p>",
+"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>Every enemy spellcaster within 100 feet (including users of these charms or of items with spell-like powers) saves vs. spells or spins helplessly for 2d6 rounds, doing nothing; even his words come out as gibberish. Afterward, one of constitution 11 or less is unsteady and less effective for another round.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.34</p>",
 "rolls": [
 {
 "label": "Rounds spinning",
@@ -16932,7 +16927,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 35,
+"page": 34,
 "cat": "scroll",
 "kind": "scroll"
 }
@@ -16944,12 +16939,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT2 p.35",
+"source": "FT2 p.34",
 "xp": "",
 "gpValue": "",
 "category": "scroll",
 "usable": "",
-"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>A spell whose area, path or target point is within 50 feet of the user turns back: its caster becomes the target point or center. Range is ignored. The spell need not be harmful.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.35</p>",
+"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>A spell whose area, path or target point is within 50 feet of the user turns back: its caster becomes the target point or center. Range is ignored. The spell need not be harmful.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.34</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -16958,7 +16953,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 35,
+"page": 34,
 "cat": "scroll",
 "kind": "scroll"
 }
@@ -16970,12 +16965,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT2 p.35",
+"source": "FT2 p.34",
 "xp": "",
 "gpValue": "",
 "category": "scroll",
 "usable": "",
-"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>Against non-player characters only: 75% chance (-5% per level of the subject above 15) that the subject is strongly drawn to the caster and will do anything for him that does not risk his life. The DM decides what follows, with discretion.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.35</p>",
+"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>Against non-player characters only: 75% chance (-5% per level of the subject above 15) that the subject is strongly drawn to the caster and will do anything for him that does not risk his life. The DM decides what follows, with discretion.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.34</p>",
 "rolls": [
 {
 "label": "Seduction (75%)",
@@ -17002,7 +16997,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 35,
+"page": 34,
 "cat": "scroll",
 "kind": "scroll"
 }
@@ -17014,12 +17009,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT2 p.35",
+"source": "FT2 p.34",
 "xp": "",
 "gpValue": "",
 "category": "scroll",
 "usable": "",
-"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>The caster talks for up to 5 minutes with the spirit of any dead being he knew in life, or of any being if he is within 10 feet of its remains or monument. The spirit need not cooperate, and someone present must speak a language it knew.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.35</p>",
+"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>The caster talks for up to 5 minutes with the spirit of any dead being he knew in life, or of any being if he is within 10 feet of its remains or monument. The spirit need not cooperate, and someone present must speak a language it knew.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.34</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -17028,7 +17023,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 35,
+"page": 34,
 "cat": "scroll",
 "kind": "scroll"
 }
@@ -17040,12 +17035,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT2 p.35",
+"source": "FT2 p.34",
 "xp": "",
 "gpValue": "",
 "category": "scroll",
 "usable": "",
-"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>Once learned it needs only a glance, no words. The caster looks at any missile within 100 yards and wills it to stop: it halts and drops straight down, even mid-flight. It is not harmed or made harmless; a boulder stopped 30 feet up still lands on those below.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.35</p>",
+"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>Once learned it needs only a glance, no words. The caster looks at any missile within 100 yards and wills it to stop: it halts and drops straight down, even mid-flight. It is not harmed or made harmless; a boulder stopped 30 feet up still lands on those below.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.34</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -17054,7 +17049,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 35,
+"page": 34,
 "cat": "scroll",
 "kind": "scroll"
 }
@@ -17066,12 +17061,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT2 p.35",
+"source": "FT2 p.34",
 "xp": "",
 "gpValue": "",
 "category": "scroll",
 "usable": "",
-"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>At sea only: calms the most furious storm, or turns a calm sea into a tempest, in 1d10 rounds.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.35</p>",
+"description": "<p><em>Odin, the Norse all-father, won his runes by wounding himself with his own spear and hanging upside down from the World Ash. His charms are short poems (the DM may write the verses). Any class can learn them, but no mortal can teach them. They are found one or two at a time, for instance as a rune on a strange blue rock that teaches the charm to whoever touches it and then teleports 1d100 miles away.</em></p><ul><li>At sea only: calms the most furious storm, or turns a calm sea into a tempest, in 1d10 rounds.</li><li>Each charm can be used once a day and takes about 2 segments (12 seconds) to speak. Dispel magic may counter it, at the caster&#x27;s level. The DM may leave out charms too strong for the campaign.</li></ul><p><strong>Value.</strong> Charms have no money value.</p><p class=\"item-ref\">Fantastic Treasures II p.34</p>",
 "rolls": [
 {
 "label": "Rounds",
@@ -17098,7 +17093,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 35,
+"page": 34,
 "cat": "scroll",
 "kind": "scroll"
 }
@@ -17554,10 +17549,10 @@
 },
 "weight": 75.0,
 "weightText": "75",
-"source": "FT2 p.39",
+"source": "FT2 p.40",
 "proficient": true,
 "equipped": false,
-"description": "<p><em>Parasurama, &quot;Rama with the axe&quot;, sixth avatar of Vishnu. The blade was a gift of Siva. His first act was to slay a goddess, later restored.</em></p><ul><li>Needs strength 18 or more to lift.</li><li>A +3 axe.</li><li>It treats gods as mortals with armor class 6.</li></ul><p><strong>Appearance.</strong> Forged from one piece of black steel, the haft wrapped in fiber or cloth for grip.</p><p><em>The book does not say what kind of axe; the system uses a battle axe.</em></p><p class=\"item-ref\">Sale value 60,000 gp · Fantastic Treasures II p.39</p>",
+"description": "<p><em>Parasurama, &quot;Rama with the axe&quot;, sixth avatar of Vishnu. The blade was a gift of Siva. His first act was to slay a goddess, later restored.</em></p><ul><li>Needs strength 18 or more to lift.</li><li>A +3 axe.</li><li>It treats gods as mortals with armor class 6.</li></ul><p><strong>Appearance.</strong> Forged from one piece of black steel, the haft wrapped in fiber or cloth for grip.</p><p><em>The book does not say what kind of axe; the system uses a battle axe.</em></p><p class=\"item-ref\">Sale value 60,000 gp · Fantastic Treasures II p.40</p>",
 "gpValue": "60,000",
 "xp": "",
 "rolls": [],
@@ -17570,7 +17565,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 39,
+"page": 40,
 "cat": "weapon",
 "kind": "weapon"
 }
@@ -17582,12 +17577,12 @@
 "type": "magic",
 "img": "icons/svg/book.svg",
 "system": {
-"source": "FT2 p.39",
+"source": "FT2 p.40",
 "xp": "",
 "gpValue": "",
 "category": "reference",
 "usable": "",
-"description": "<p><em>The coral tree of Indra&#x27;s heaven, Svarga, in Hindu myth, on a higher plane that bold adventurers might just reach.</em></p><ul><li>A being who meditates within 10 yards of it for a full week may ask it for one object, once a week per being.</li><li>It works like a limited wish, but only for material, non-living things, usually no bigger than the wisher.</li><li>The greedier the wish, the likelier it goes wrong, as the DM decides (wish to keep all the party&#x27;s treasure and you end up with nothing next time).</li></ul><p><strong>Appearance.</strong> A great tree of glittering many-colored coral whose shimmering aura soothes everyone within 100 yards.</p><p><strong>Value.</strong> Priceless.</p><p class=\"item-ref\">Fantastic Treasures II p.39</p>",
+"description": "<p><em>The coral tree of Indra&#x27;s heaven, Svarga, in Hindu myth, on a higher plane that bold adventurers might just reach.</em></p><ul><li>A being who meditates within 10 yards of it for a full week may ask it for one object, once a week per being.</li><li>It works like a limited wish, but only for material, non-living things, usually no bigger than the wisher.</li><li>The greedier the wish, the likelier it goes wrong, as the DM decides (wish to keep all the party&#x27;s treasure and you end up with nothing next time).</li></ul><p><strong>Appearance.</strong> A great tree of glittering many-colored coral whose shimmering aura soothes everyone within 100 yards.</p><p><strong>Value.</strong> Priceless.</p><p class=\"item-ref\">Fantastic Treasures II p.40</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -17596,7 +17591,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 39,
+"page": 40,
 "cat": "reference",
 "kind": "misc"
 }
@@ -17721,12 +17716,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT2 p.40",
+"source": "FT2 p.41",
 "xp": "",
 "gpValue": "5,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Periclymenus, son of King Neleus of Pylos, was a famous shapechanger. He held off Heracles until he became an eagle, and Heracles killed him with one blow.</em></p><ul><li>The wearer can change into any living form, as often as he likes.</li><li>He gains only its physical abilities (flight, water breathing and so on), not its magic (spells, magic resistance and so on).</li></ul><p><strong>Appearance.</strong> A broad band of small gold-plated metal scales that fits any waist.</p><p class=\"item-ref\">Sale value 5,000 gp · Fantastic Treasures II p.40</p>",
+"description": "<p><em>Periclymenus, son of King Neleus of Pylos, was a famous shapechanger. He held off Heracles until he became an eagle, and Heracles killed him with one blow.</em></p><ul><li>The wearer can change into any living form, as often as he likes.</li><li>He gains only its physical abilities (flight, water breathing and so on), not its magic (spells, magic resistance and so on).</li></ul><p><strong>Appearance.</strong> A broad band of small gold-plated metal scales that fits any waist.</p><p class=\"item-ref\">Sale value 5,000 gp · Fantastic Treasures II p.41</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -17735,7 +17730,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 40,
+"page": 41,
 "cat": "misc",
 "kind": "misc"
 }
@@ -17747,12 +17742,12 @@
 "type": "magic",
 "img": "icons/svg/target.svg",
 "system": {
-"source": "FT2 p.40",
+"source": "FT2 p.41",
 "xp": "",
 "gpValue": "800",
 "category": "ammunition",
 "usable": "",
-"description": "<p><em>Perkunas, thunder god of the Lithuanians and untiring foe of the devil, rewarded those who secretly helped him. His bullets were known even in the gunpowder age; in a campaign with firearms, they come in the right calibers.</em></p><ul><li>Always hits. Damage 1d4 plus 3.</li><li>After each use (after hit and damage), 50% chance its magic is gone.</li></ul><p><strong>Appearance.</strong> Ordinary round sling bullets of a very hard, unknown metal. A clap of thunder sounds when one strikes.</p><p><strong>Value.</strong> 800 gp a bullet.</p><p class=\"item-ref\">Sale value 800 gp · Fantastic Treasures II p.40</p>",
+"description": "<p><em>Perkunas, thunder god of the Lithuanians and untiring foe of the devil, rewarded those who secretly helped him. His bullets were known even in the gunpowder age; in a campaign with firearms, they come in the right calibers.</em></p><ul><li>Always hits. Damage 1d4 plus 3.</li><li>After each use (after hit and damage), 50% chance its magic is gone.</li></ul><p><strong>Appearance.</strong> Ordinary round sling bullets of a very hard, unknown metal. A clap of thunder sounds when one strikes.</p><p><strong>Value.</strong> 800 gp a bullet.</p><p class=\"item-ref\">Sale value 800 gp · Fantastic Treasures II p.41</p>",
 "rolls": [
 {
 "label": "Bullet damage",
@@ -17802,7 +17797,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 40,
+"page": 41,
 "cat": "ammunition",
 "kind": "weapon"
 }
@@ -17941,12 +17936,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT p.82",
+"source": "FT p.80",
 "xp": "",
 "gpValue": "14,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>One of the treasures of the King of Ireland&#x27;s Son.</em></p><ul><li>Used like a poison attack, but no poison passes; the pin&#x27;s power does it.</li><li>If the target knows a weapon is used, the user must hit. The target then saves vs. poison or sleeps 8 hours, and nothing, not even attacks, wakes him. Creatures normally immune to sleep are affected.</li><li>If the target does not know (a pin in a ring and a handshake), no hit is needed. If he saves, 50% chance he realizes he was attacked.</li><li>Against an unmoving or helpless target it always works.</li></ul><p><strong>Appearance.</strong> Under an inch long, very thin, silvery steel, almost invisible. Most often set in a ring or hidden in a pillow.</p><p class=\"item-ref\">Sale value 14,000 gp · Fantastic Treasures p.82</p>",
+"description": "<p><em>One of the treasures of the King of Ireland&#x27;s Son.</em></p><ul><li>Used like a poison attack, but no poison passes; the pin&#x27;s power does it.</li><li>If the target knows a weapon is used, the user must hit. The target then saves vs. poison or sleeps 8 hours, and nothing, not even attacks, wakes him. Creatures normally immune to sleep are affected.</li><li>If the target does not know (a pin in a ring and a handshake), no hit is needed. If he saves, 50% chance he realizes he was attacked.</li><li>Against an unmoving or helpless target it always works.</li></ul><p><strong>Appearance.</strong> Under an inch long, very thin, silvery steel, almost invisible. Most often set in a ring or hidden in a pillow.</p><p class=\"item-ref\">Sale value 14,000 gp · Fantastic Treasures p.80</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -17955,7 +17950,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 82,
+"page": 80,
 "cat": "misc",
 "kind": "misc"
 }
@@ -18576,12 +18571,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT2 p.48",
+"source": "FT2 p.49",
 "xp": "",
 "gpValue": "1,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Ran, Norse goddess of storms and the drowned, Aegir&#x27;s wife, drags sailors down with her net to her halls, where those who bring gold are feasted. The net always belongs to Ran, whoever throws it.</em></p><ul><li>Looks like any casting net. When thrown, the thrower and everyone within 100 feet must save vs. death magic (a ship must save too). There is no safe way to throw it except perhaps teleporting away.</li><li>Those who fail are wrapped in the net as seawater closes around them. Each has 10 rounds to make 5 cuts and escape; no one can use another&#x27;s hole. Breathers of water and those who need no air have all the time they need.</li><li>The net is AC 0. Daggers +4, short swords and hand axes +2, broadswords +0, long swords and battle axes -2, bastard swords and pole arms -4. Weapons at the front, belt and legs can be swapped in; slung or back-carried ones cannot.</li><li>Others can cut from outside and their cuts count, but each hit also does normal damage to the person inside. A magic missile counts as one automatic cut; stronger spells cannot be cast through its cling. No strength can tear it without a weapon.</li><li>Anyone who fails to escape drowns: within 5 segments at constitution under 15, 10 at 15-16, 15 at 17-18. The body vanishes to Ran&#x27;s halls.</li></ul><p><strong>Appearance.</strong> An ordinary net about 10 feet square of rope with half-foot mesh. It shows as magic.</p><p class=\"item-ref\">Sale value 1,000 gp · Fantastic Treasures II p.48</p>",
+"description": "<p><em>Ran, Norse goddess of storms and the drowned, Aegir&#x27;s wife, drags sailors down with her net to her halls, where those who bring gold are feasted. The net always belongs to Ran, whoever throws it.</em></p><ul><li>Looks like any casting net. When thrown, the thrower and everyone within 100 feet must save vs. death magic (a ship must save too). There is no safe way to throw it except perhaps teleporting away.</li><li>Those who fail are wrapped in the net as seawater closes around them. Each has 10 rounds to make 5 cuts and escape; no one can use another&#x27;s hole. Breathers of water and those who need no air have all the time they need.</li><li>The net is AC 0. Daggers +4, short swords and hand axes +2, broadswords +0, long swords and battle axes -2, bastard swords and pole arms -4. Weapons at the front, belt and legs can be swapped in; slung or back-carried ones cannot.</li><li>Others can cut from outside and their cuts count, but each hit also does normal damage to the person inside. A magic missile counts as one automatic cut; stronger spells cannot be cast through its cling. No strength can tear it without a weapon.</li><li>Anyone who fails to escape drowns: within 5 segments at constitution under 15, 10 at 15-16, 15 at 17-18. The body vanishes to Ran&#x27;s halls.</li></ul><p><strong>Appearance.</strong> An ordinary net about 10 feet square of rope with half-foot mesh. It shows as magic.</p><p class=\"item-ref\">Sale value 1,000 gp · Fantastic Treasures II p.49</p>",
 "rolls": [
 {
 "label": "Cut the net",
@@ -18608,7 +18603,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 48,
+"page": 49,
 "cat": "misc",
 "kind": "misc"
 }
@@ -18964,12 +18959,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT2 p.52",
+"source": "FT2 p.51",
 "xp": "",
 "gpValue": "20,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>It helped Robin and his band vanish among the trees of Sherwood.</em></p><ul><li>Perfect camouflage outdoors 95% of the time.</li></ul><p><strong>Appearance.</strong> Hooded, drab forest green, fastened with a dull bronze crescent-moon brooch, the sign of Herne the Hunter.</p><p class=\"item-ref\">Sale value 20,000 gp · Fantastic Treasures II p.52</p>",
+"description": "<p><em>It helped Robin and his band vanish among the trees of Sherwood.</em></p><ul><li>Perfect camouflage outdoors 95% of the time.</li></ul><p><strong>Appearance.</strong> Hooded, drab forest green, fastened with a dull bronze crescent-moon brooch, the sign of Herne the Hunter.</p><p class=\"item-ref\">Sale value 20,000 gp · Fantastic Treasures II p.51</p>",
 "rolls": [
 {
 "label": "Unseen outdoors (95%)",
@@ -18996,7 +18991,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 52,
+"page": 51,
 "cat": "misc",
 "kind": "misc"
 }
@@ -19158,10 +19153,10 @@
 "system": {
 "source": "FT2 p.52",
 "xp": "",
-"gpValue": "",
+"gpValue": "7,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Roland, a legendary soldier of Charlemagne, stepson of Ganelon. His dying horn blast brought Charlemagne&#x27;s army to win the battle.</em></p><ul><li>It sounds no louder than a normal horn, but every ally within 1,000 miles hears it as a distant call. Others out of normal earshot hear nothing.</li></ul><p class=\"item-ref\">Fantastic Treasures II p.52</p>",
+"description": "<p><em>Roland, a legendary soldier of Charlemagne, stepson of Ganelon. His dying horn blast brought Charlemagne&#x27;s army to win the battle.</em></p><ul><li>It sounds no louder than a normal horn, but every ally within 1,000 miles hears it as a distant call. Others out of normal earshot hear nothing.</li></ul><p class=\"item-ref\">Sale value 7,000 gp · Fantastic Treasures II p.52</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -19226,12 +19221,12 @@
 "type": "magic",
 "img": "icons/svg/acid.svg",
 "system": {
-"source": "FT2 p.52",
+"source": "FT2 p.53",
 "xp": "",
 "gpValue": "50",
 "category": "potion",
 "usable": "",
-"description": "<p><em>A fragrant herb of southern Europe and Asia Minor. Greek students wore it to aid memory; elves are said to love it.</em></p><ul><li>The drinker remembers for good everything he sees or hears for the next 24 hours: books he actually reads, conversations, details. Scholars and spies love it.</li><li>It does not fix spells in memory, and the memories can still be lost in normal ways (amnesia, mental or psionic attacks, disease).</li><li>The tea loses its power an hour after brewing.</li></ul><p><strong>Appearance.</strong> Nature-wise characters know the plant. The tea is fragrant and aromatic.</p><p class=\"item-ref\">Sale value 50 gp · Fantastic Treasures II p.52</p>",
+"description": "<p><em>A fragrant herb of southern Europe and Asia Minor. Greek students wore it to aid memory; elves are said to love it.</em></p><ul><li>The drinker remembers for good everything he sees or hears for the next 24 hours: books he actually reads, conversations, details. Scholars and spies love it.</li><li>It does not fix spells in memory, and the memories can still be lost in normal ways (amnesia, mental or psionic attacks, disease).</li><li>The tea loses its power an hour after brewing.</li></ul><p><strong>Appearance.</strong> Nature-wise characters know the plant. The tea is fragrant and aromatic.</p><p class=\"item-ref\">Sale value 50 gp · Fantastic Treasures II p.53</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -19240,7 +19235,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 52,
+"page": 53,
 "cat": "potion",
 "kind": "potion"
 }
@@ -19499,12 +19494,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT2 p.55",
+"source": "FT2 p.56",
 "xp": "",
 "gpValue": "25,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Saint Nicholas of Lycia, 4th-century bishop, patron of Russia, sailors, thieves and children. In a famine he took grain from passing ships and their holds were full again when they arrived.</em></p><ul><li>Always bulging with grain. Taken out by handfuls, it is never less than half full.</li><li>Poured out until completely empty, 50% chance it never refills again.</li><li>A cake baked from its wheat and carried on a ship gives +5 on any roll about misfortune to the ship, for 6 months (3,000 gp a cake).</li></ul><p><strong>Appearance.</strong> A brown leather sack holding a little over a quart, with a looped drawstring to wear on the belt.</p><p><strong>Value.</strong> 25,000 gp; each cake 3,000 gp.</p><p class=\"item-ref\">Sale value 25,000 gp · Fantastic Treasures II p.55</p>",
+"description": "<p><em>Saint Nicholas of Lycia, 4th-century bishop, patron of Russia, sailors, thieves and children. In a famine he took grain from passing ships and their holds were full again when they arrived.</em></p><ul><li>Always bulging with grain. Taken out by handfuls, it is never less than half full.</li><li>Poured out until completely empty, 50% chance it never refills again.</li><li>A cake baked from its wheat and carried on a ship gives +5 on any roll about misfortune to the ship, for 6 months (3,000 gp a cake).</li></ul><p><strong>Appearance.</strong> A brown leather sack holding a little over a quart, with a looped drawstring to wear on the belt.</p><p><strong>Value.</strong> 25,000 gp; each cake 3,000 gp.</p><p class=\"item-ref\">Sale value 25,000 gp · Fantastic Treasures II p.56</p>",
 "rolls": [
 {
 "label": "Never refills after emptying (50%)",
@@ -19531,7 +19526,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 55,
+"page": 56,
 "cat": "misc",
 "kind": "misc"
 }
@@ -19595,12 +19590,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT p.44",
+"source": "FT p.43",
 "xp": "",
 "gpValue": "100,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Often overlooked, but a wonder in its own right.</em></p><ul><li>While a paladin wears it and has Excalibur drawn, he cannot be slain. Damage below 0 hit points is counted, but he keeps going as if he had 1 hit point. (This is how Arthur lived long enough to reach Avalon.)</li><li>It does not work while Excalibur is sheathed.</li><li>All the hit points below 0 must be healed before he regains any above 0.</li></ul><p><strong>Appearance.</strong> Brown, weather-beaten leather: plain but sturdy.</p><p class=\"item-ref\">Sale value 100,000 gp · Fantastic Treasures p.44</p>",
+"description": "<p><em>Often overlooked, but a wonder in its own right.</em></p><ul><li>While a paladin wears it and has Excalibur drawn, he cannot be slain. Damage below 0 hit points is counted, but he keeps going as if he had 1 hit point. (This is how Arthur lived long enough to reach Avalon.)</li><li>It does not work while Excalibur is sheathed.</li><li>All the hit points below 0 must be healed before he regains any above 0.</li></ul><p><strong>Appearance.</strong> Brown, weather-beaten leather: plain but sturdy.</p><p class=\"item-ref\">Sale value 100,000 gp · Fantastic Treasures p.43</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -19609,7 +19604,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 44,
+"page": 43,
 "cat": "misc",
 "kind": "misc"
 }
@@ -19897,12 +19892,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT2 p.58",
+"source": "FT2 p.59",
 "xp": "",
 "gpValue": "20,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>The centaur Nessus, dying from Herakles&#x27; poisoned arrow, told Deianira his blood would win back Herakles&#x27; love. When Herakles fell for Iole she sent the shirt; it clung and burned him to death.</em></p><ul><li>Nothing seems wrong until it is fully on. Then it tightens, cannot be removed by any means, and bursts into flame: 10d10 damage to the wearer (a quarter if he saves vs. spells).</li><li>Others within 10 feet take half the rolled damage (a quarter if they save).</li><li>It burns up after one use.</li></ul><p><strong>Appearance.</strong> Fine linen, a deep reddish brown like dried blood, looking dyed rather than stained. It shows as magic.</p><p class=\"item-ref\">Sale value 20,000 gp · Fantastic Treasures II p.58</p>",
+"description": "<p><em>The centaur Nessus, dying from Herakles&#x27; poisoned arrow, told Deianira his blood would win back Herakles&#x27; love. When Herakles fell for Iole she sent the shirt; it clung and burned him to death.</em></p><ul><li>Nothing seems wrong until it is fully on. Then it tightens, cannot be removed by any means, and bursts into flame: 10d10 damage to the wearer (a quarter if he saves vs. spells).</li><li>Others within 10 feet take half the rolled damage (a quarter if they save).</li><li>It burns up after one use.</li></ul><p><strong>Appearance.</strong> Fine linen, a deep reddish brown like dried blood, looking dyed rather than stained. It shows as magic.</p><p class=\"item-ref\">Sale value 20,000 gp · Fantastic Treasures II p.59</p>",
 "rolls": [
 {
 "label": "Burning",
@@ -19929,7 +19924,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 58,
+"page": 59,
 "cat": "misc",
 "kind": "misc"
 }
@@ -19941,12 +19936,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT p.81",
+"source": "FT p.80",
 "xp": "",
 "gpValue": "10,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>One of the treasures of the King of Ireland&#x27;s Son.</em></p><ul><li>The wearer teleports anywhere within 1,000 yards.</li><li>Teleporting blind by stating direction and distance is allowed but can be dangerous. A known place in range is safe even unseen (through a castle wall and up three floors to one&#x27;s own room).</li></ul><p><strong>Appearance.</strong> Soft, supple, natural tan leather. They fit any feet.</p><p class=\"item-ref\">Sale value 10,000 gp · Fantastic Treasures p.81</p>",
+"description": "<p><em>One of the treasures of the King of Ireland&#x27;s Son.</em></p><ul><li>The wearer teleports anywhere within 1,000 yards.</li><li>Teleporting blind by stating direction and distance is allowed but can be dangerous. A known place in range is safe even unseen (through a castle wall and up three floors to one&#x27;s own room).</li></ul><p><strong>Appearance.</strong> Soft, supple, natural tan leather. They fit any feet.</p><p class=\"item-ref\">Sale value 10,000 gp · Fantastic Treasures p.80</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -19955,7 +19950,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 81,
+"page": 80,
 "cat": "misc",
 "kind": "misc"
 }
@@ -20061,10 +20056,10 @@
 },
 "weight": 75.0,
 "weightText": "75",
-"source": "FT2 p.40",
+"source": "FT2 p.41",
 "proficient": true,
 "equipped": false,
-"description": "<p><em>Perseus, son of Zeus and Danae, killed Medusa and saved Andromeda with gifts from Athena and Hermes. Hermes gave him this sickle of adamantine.</em></p><ul><li>+3 to hit and damage; +5 against opponents with petrifying attacks (Medusa, gorgons).</li></ul><p><strong>Appearance.</strong> Adamantine, a super-metal thought forged by Hephaestus, gleaming bright steel that never tarnishes.</p><p><em>The system has no sickle; it uses the khopesh (a sickle-sword). Change it as you like.</em></p><p class=\"item-ref\">Sale value 9,000 gp · Fantastic Treasures II p.40</p>",
+"description": "<p><em>Perseus, son of Zeus and Danae, killed Medusa and saved Andromeda with gifts from Athena and Hermes. Hermes gave him this sickle of adamantine.</em></p><ul><li>+3 to hit and damage; +5 against opponents with petrifying attacks (Medusa, gorgons).</li></ul><p><strong>Appearance.</strong> Adamantine, a super-metal thought forged by Hephaestus, gleaming bright steel that never tarnishes.</p><p><em>The system has no sickle; it uses the khopesh (a sickle-sword). Change it as you like.</em></p><p class=\"item-ref\">Sale value 9,000 gp · Fantastic Treasures II p.41</p>",
 "gpValue": "9,000",
 "xp": "",
 "rolls": [],
@@ -20082,7 +20077,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 40,
+"page": 41,
 "cat": "weapon",
 "kind": "sword"
 }
@@ -20480,12 +20475,12 @@
 "type": "magic",
 "img": "icons/svg/eye.svg",
 "system": {
-"source": "FT p.50",
+"source": "FT p.49",
 "xp": "",
 "gpValue": "400,000",
 "category": "artifact",
 "usable": "",
-"description": "<p><em>Freyr&#x27;s ship, a gift of the dwarfs.</em></p><ul><li>Holds any number of men, horses and supplies.</li><li>Travels through the air and over land as easily as by sea, and can travel between planes.</li><li>After a journey it folds up small enough to fit in a pocket.</li></ul><p><strong>Appearance.</strong> Gleaming white, as if made of cloud.</p><p class=\"item-ref\">Sale value 400,000 gp · Fantastic Treasures p.50</p>",
+"description": "<p><em>Freyr&#x27;s ship, a gift of the dwarfs.</em></p><ul><li>Holds any number of men, horses and supplies.</li><li>Travels through the air and over land as easily as by sea, and can travel between planes.</li><li>After a journey it folds up small enough to fit in a pocket.</li></ul><p><strong>Appearance.</strong> Gleaming white, as if made of cloud.</p><p class=\"item-ref\">Sale value 400,000 gp · Fantastic Treasures p.49</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -20494,7 +20489,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 50,
+"page": 49,
 "cat": "artifact",
 "kind": "misc"
 }
@@ -21081,10 +21076,10 @@
 },
 "weight": 100.0,
 "weightText": "100",
-"source": "FT p.82",
+"source": "FT p.80",
 "proficient": true,
 "equipped": false,
-"description": "<p><em>One of the treasures of the King of Ireland&#x27;s Son.</em></p><ul><li>A +1 sword.</li><li>If the d20 roll plus all bonuses is 20 or more, it makes an extraordinary cut: against a living foe it cuts off a random part (head, arm, tentacle).</li><li>An extraordinary cut also slices up to 6 feet of stone or steel, as deep as the blade (3½ feet). Normal blows do nothing to such things. He can thrust through instead, if he says so before rolling. Cutting stone or steel needs both hands.</li></ul><p><strong>Appearance.</strong> A 3-inch-wide blade of gleaming metal that never tarnishes, with a hilt long enough for two hands.</p><p><em>The book does not name the kind of sword; with a long two-hand grip, the system uses a bastard sword.</em></p><p class=\"item-ref\">Sale value 40,000 gp · Fantastic Treasures p.82</p>",
+"description": "<p><em>One of the treasures of the King of Ireland&#x27;s Son.</em></p><ul><li>A +1 sword.</li><li>If the d20 roll plus all bonuses is 20 or more, it makes an extraordinary cut: against a living foe it cuts off a random part (head, arm, tentacle).</li><li>An extraordinary cut also slices up to 6 feet of stone or steel, as deep as the blade (3½ feet). Normal blows do nothing to such things. He can thrust through instead, if he says so before rolling. Cutting stone or steel needs both hands.</li></ul><p><strong>Appearance.</strong> A 3-inch-wide blade of gleaming metal that never tarnishes, with a hilt long enough for two hands.</p><p><em>The book does not name the kind of sword; with a long two-hand grip, the system uses a bastard sword.</em></p><p class=\"item-ref\">Sale value 40,000 gp · Fantastic Treasures p.80</p>",
 "gpValue": "40,000",
 "xp": "",
 "rolls": [],
@@ -21097,7 +21092,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 82,
+"page": 80,
 "cat": "weapon",
 "kind": "sword"
 }
@@ -21254,10 +21249,10 @@
 },
 "weight": 60.0,
 "weightText": "60",
-"source": "FT2 p.64",
+"source": "FT2 p.65",
 "proficient": true,
 "equipped": false,
-"description": "<p><em>From the Irish tale of Prince Cart at the Well of D&#x27;yerree-in-Dowan; its light kept off the evil shades there.</em></p><ul><li>Drawn, it sheds daylight 100 feet around, or a narrow beam like a lantern if pointed.</li></ul><p><strong>Appearance.</strong> A long sword with the Gaelic word for light burned into its wooden handle; the blade looks like true silver.</p><p class=\"item-ref\">Sale value 1,000 gp · Fantastic Treasures II p.64</p>",
+"description": "<p><em>From the Irish tale of Prince Cart at the Well of D&#x27;yerree-in-Dowan; its light kept off the evil shades there.</em></p><ul><li>Drawn, it sheds daylight 100 feet around, or a narrow beam like a lantern if pointed.</li></ul><p><strong>Appearance.</strong> A long sword with the Gaelic word for light burned into its wooden handle; the blade looks like true silver.</p><p class=\"item-ref\">Sale value 1,000 gp · Fantastic Treasures II p.65</p>",
 "gpValue": "1,000",
 "xp": "",
 "rolls": [],
@@ -21270,7 +21265,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 64,
+"page": 65,
 "cat": "weapon",
 "kind": "sword"
 }
@@ -21324,10 +21319,10 @@
 },
 "weight": 60.0,
 "weightText": "60",
-"source": "FT2 p.64",
+"source": "FT2 p.65",
 "proficient": true,
 "equipped": false,
-"description": "<p><em>From Arthurian legend: Sir Balin was given a sword that could slay enchantresses, broke his promise to return it, and was cursed to kill his best friend with it.</em></p><ul><li>+2 to hit and damage, and it can strike any magical foe (those with protective spells or needing +1 weapons to hit).</li><li>When someone gets it, the DM secretly rolls 3d100: after that many days a beautiful lady comes and asks for it back, reciting all its deeds (his included) as proof.</li><li>If he gives it, 50% chance (the DM adjusts) she leaves something of equal worth in its place. If he refuses, she vanishes warning &quot;you, as well as those close to you, will suffer.&quot;</li><li>Then whenever he is beside his best friend (or another party member), it leaps into his hand and makes him attack, at +10 to hit and damage. When one of them dies the curse is done and the sword vanishes. If the fight is stopped, it waits for another chance.</li><li>The only escape is to leave it in a lawful good holy place; no spell, however strong, removes the curse.</li></ul><p><strong>Appearance.</strong> A sturdy long sword of plain steel, the grip wrapped tight in fine chain, with &quot;Juris&quot; roughly engraved near the crosspiece.</p><p class=\"item-ref\">Sale value 6,500 gp · Fantastic Treasures II p.64</p>",
+"description": "<p><em>From Arthurian legend: Sir Balin was given a sword that could slay enchantresses, broke his promise to return it, and was cursed to kill his best friend with it.</em></p><ul><li>+2 to hit and damage, and it can strike any magical foe (those with protective spells or needing +1 weapons to hit).</li><li>When someone gets it, the DM secretly rolls 3d100: after that many days a beautiful lady comes and asks for it back, reciting all its deeds (his included) as proof.</li><li>If he gives it, 50% chance (the DM adjusts) she leaves something of equal worth in its place. If he refuses, she vanishes warning &quot;you, as well as those close to you, will suffer.&quot;</li><li>Then whenever he is beside his best friend (or another party member), it leaps into his hand and makes him attack, at +10 to hit and damage. When one of them dies the curse is done and the sword vanishes. If the fight is stopped, it waits for another chance.</li><li>The only escape is to leave it in a lawful good holy place; no spell, however strong, removes the curse.</li></ul><p><strong>Appearance.</strong> A sturdy long sword of plain steel, the grip wrapped tight in fine chain, with &quot;Juris&quot; roughly engraved near the crosspiece.</p><p class=\"item-ref\">Sale value 6,500 gp · Fantastic Treasures II p.65</p>",
 "gpValue": "6,500",
 "xp": "",
 "rolls": [
@@ -21375,7 +21370,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 64,
+"page": 65,
 "cat": "weapon",
 "kind": "sword"
 }
@@ -21433,10 +21428,10 @@
 "system": {
 "source": "FT2 p.66",
 "xp": "",
-"gpValue": "",
+"gpValue": "14,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>From Chinese myth: a divine gift to a surveyor and mapmaker.</em></p><ul><li>The wearer can draw a perfect, draftsman-quality map to scale of any ground he has covered, while he stays still to draw it.</li><li>It does not show secret doors or passages his group has not found.</li></ul><p><strong>Appearance.</strong> A platinum brooch engraved with a ring of laurel around a compass and a quill.</p><p class=\"item-ref\">Fantastic Treasures II p.66</p>",
+"description": "<p><em>From Chinese myth: a divine gift to a surveyor and mapmaker.</em></p><ul><li>The wearer can draw a perfect, draftsman-quality map to scale of any ground he has covered, while he stays still to draw it.</li><li>It does not show secret doors or passages his group has not found.</li></ul><p><strong>Appearance.</strong> A platinum brooch engraved with a ring of laurel around a compass and a quill.</p><p class=\"item-ref\">Sale value 14,000 gp · Fantastic Treasures II p.66</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -21459,10 +21454,10 @@
 "system": {
 "source": "FT2 p.66",
 "xp": "",
-"gpValue": "",
+"gpValue": "100,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>The much rarer kind, which belonged to a god. Kings and generals prize it.</em></p><ul><li>Draw a correct map of the ground within 100 yards of the mapper and touch the talisman to it. For 60 seconds, any change he makes on the map happens to the land: hills leveled, rivers turned.</li><li>One 60-second period per map; more changes need a new map.</li></ul><p><strong>Appearance.</strong> A platinum brooch like Type 1 but a little larger and more ornate.</p><p class=\"item-ref\">Fantastic Treasures II p.66</p>",
+"description": "<p><em>The much rarer kind, which belonged to a god. Kings and generals prize it.</em></p><ul><li>Draw a correct map of the ground within 100 yards of the mapper and touch the talisman to it. For 60 seconds, any change he makes on the map happens to the land: hills leveled, rivers turned.</li><li>One 60-second period per map; more changes need a new map.</li></ul><p><strong>Appearance.</strong> A platinum brooch like Type 1 but a little larger and more ornate.</p><p class=\"item-ref\">Sale value 100,000 gp · Fantastic Treasures II p.66</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -21631,12 +21626,12 @@
 "type": "magic",
 "img": "icons/svg/eye.svg",
 "system": {
-"source": "FT2 p.52",
+"source": "FT2 p.53",
 "xp": "",
 "gpValue": "10,000",
 "category": "artifact",
 "usable": "",
-"description": "<p><em>King Arthur&#x27;s table, perhaps from the Irish custom of seating 12 honored warriors round the royal couch, made round so none could quarrel over precedence.</em></p><ul><li>It grows to seat as many as needed.</li><li>In some tales a knight&#x27;s name appears by magic to mark his place when he is made a Knight of the Round Table.</li></ul><p><strong>Appearance.</strong> Usually said to be oak, with legs carved as dragon&#x27;s or lion&#x27;s legs and claws.</p><p class=\"item-ref\">Sale value 10,000 gp · Fantastic Treasures II p.52</p>",
+"description": "<p><em>King Arthur&#x27;s table, perhaps from the Irish custom of seating 12 honored warriors round the royal couch, made round so none could quarrel over precedence.</em></p><ul><li>It grows to seat as many as needed.</li><li>In some tales a knight&#x27;s name appears by magic to mark his place when he is made a Knight of the Round Table.</li></ul><p><strong>Appearance.</strong> Usually said to be oak, with legs carved as dragon&#x27;s or lion&#x27;s legs and claws.</p><p class=\"item-ref\">Sale value 10,000 gp · Fantastic Treasures II p.53</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -21645,7 +21640,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 52,
+"page": 53,
 "cat": "artifact",
 "kind": "misc"
 }
@@ -21709,12 +21704,12 @@
 "type": "magic",
 "img": "icons/svg/lightning.svg",
 "system": {
-"source": "FT2 p.68",
+"source": "FT2 p.67",
 "xp": "",
 "gpValue": "500",
 "category": "staff",
 "usable": "",
-"description": "<p><em>Cut from the World Tree; a gift of the giantess Grid.</em></p><ul><li>An unbreakable wooden staff.</li></ul><p><strong>Appearance.</strong> Seven feet long and four inches thick, shod with iron at both ends, apparently ash.</p><p class=\"item-ref\">Sale value 500 gp · Fantastic Treasures II p.68</p>",
+"description": "<p><em>Cut from the World Tree; a gift of the giantess Grid.</em></p><ul><li>An unbreakable wooden staff.</li></ul><p><strong>Appearance.</strong> Seven feet long and four inches thick, shod with iron at both ends, apparently ash.</p><p class=\"item-ref\">Sale value 500 gp · Fantastic Treasures II p.67</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -21723,7 +21718,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 68,
+"page": 67,
 "cat": "staff",
 "kind": "rod"
 }
@@ -22049,12 +22044,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT p.81",
+"source": "FT p.80",
 "xp": "",
 "gpValue": "10,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>One of the treasures of the King of Ireland&#x27;s Son; its first owner kept a finger on one nostril so his normal breath would not blow out windows.</em></p><ul><li>The wearer gets 500 units of wind a day, counted as miles an hour times minutes: one 500 mph gust for a minute, a 100 mph gale for five minutes, ten one-minute 50 mph gusts, or any mix.</li><li>Winds of 20 mph or more hamper movement; 60 mph stops it. Stronger winds can blow people backward, uproot trees and damage buildings.</li><li>The blast fills a cylinder 10 yards across, out to 2,000 feet in front of him.</li></ul><p><strong>Appearance.</strong> Sky blue, with leather drawstrings under the ribs that must be pulled tight and tied before it works.</p><p class=\"item-ref\">Sale value 10,000 gp · Fantastic Treasures p.81</p>",
+"description": "<p><em>One of the treasures of the King of Ireland&#x27;s Son; its first owner kept a finger on one nostril so his normal breath would not blow out windows.</em></p><ul><li>The wearer gets 500 units of wind a day, counted as miles an hour times minutes: one 500 mph gust for a minute, a 100 mph gale for five minutes, ten one-minute 50 mph gusts, or any mix.</li><li>Winds of 20 mph or more hamper movement; 60 mph stops it. Stronger winds can blow people backward, uproot trees and damage buildings.</li><li>The blast fills a cylinder 10 yards across, out to 2,000 feet in front of him.</li></ul><p><strong>Appearance.</strong> Sky blue, with leather drawstrings under the ribs that must be pulled tight and tied before it works.</p><p class=\"item-ref\">Sale value 10,000 gp · Fantastic Treasures p.80</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -22063,7 +22058,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 1,
-"page": 81,
+"page": 80,
 "cat": "misc",
 "kind": "misc"
 }
@@ -22237,8 +22232,8 @@
 "weightRef": "DMG p.225 (Appendix O)",
 "proficient": true,
 "equipped": false,
-"description": "<p><em>Ull, the Norse god of archery and skiing.</em></p><ul><li>A +7 long bow, even for mortals.</li><li>Though it is a large long bow, the archer gets two shots a round.</li></ul><p><strong>Appearance.</strong> A large ash long bow with a tree carved on the grip.</p><p class=\"item-ref\">Fantastic Treasures II p.71</p>",
-"gpValue": "",
+"description": "<p><em>Ull, the Norse god of archery and skiing.</em></p><ul><li>A +7 long bow, even for mortals.</li><li>Though it is a large long bow, the archer gets two shots a round.</li></ul><p><strong>Appearance.</strong> A large ash long bow with a tree carved on the grip.</p><p class=\"item-ref\">Sale value 35,000 gp · Fantastic Treasures II p.71</p>",
+"gpValue": "35,000",
 "xp": "",
 "rolls": [],
 "magic": {
@@ -22264,10 +22259,10 @@
 "system": {
 "source": "FT2 p.71",
 "xp": "",
-"gpValue": "",
+"gpValue": "10,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Ull&#x27;s skis.</em></p><ul><li>They carry the wearer at 18&quot; over level ground and even uphill, obeying his thoughts for direction and stopping.</li><li>He never falls while on them.</li></ul><p><strong>Appearance.</strong> Broad, thick skis of the old style with leather straps.</p><p class=\"item-ref\">Fantastic Treasures II p.71</p>",
+"description": "<p><em>Ull&#x27;s skis.</em></p><ul><li>They carry the wearer at 18&quot; over level ground and even uphill, obeying his thoughts for direction and stopping.</li><li>He never falls while on them.</li></ul><p><strong>Appearance.</strong> Broad, thick skis of the old style with leather straps.</p><p class=\"item-ref\">Sale value 10,000 gp · Fantastic Treasures II p.71</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -22723,12 +22718,12 @@
 "type": "magic",
 "img": "icons/svg/acid.svg",
 "system": {
-"source": "FT2 p.74",
+"source": "FT2 p.75",
 "xp": "",
 "gpValue": "250",
 "category": "potion",
 "usable": "",
-"description": "<p><em>Used by evil sorcerers in European folktales.</em></p><ul><li>Rubbed on the skin (willingly or not), the character becomes the most common or fiercest were-creature of his region for 6 hours, and remembers everything afterward.</li><li>Using it pulls his alignment toward evil.</li></ul><p><strong>Appearance.</strong> A pungent ointment of obscure herbs. A ranger may know it by smell (5% per level).</p><p><strong>Value.</strong> 250 gp an application.</p><p class=\"item-ref\">Sale value 250 gp · Fantastic Treasures II p.74</p>",
+"description": "<p><em>Used by evil sorcerers in European folktales.</em></p><ul><li>Rubbed on the skin (willingly or not), the character becomes the most common or fiercest were-creature of his region for 6 hours, and remembers everything afterward.</li><li>Using it pulls his alignment toward evil.</li></ul><p><strong>Appearance.</strong> A pungent ointment of obscure herbs. A ranger may know it by smell (5% per level).</p><p><strong>Value.</strong> 250 gp an application.</p><p class=\"item-ref\">Sale value 250 gp · Fantastic Treasures II p.75</p>",
 "rolls": [
 {
 "label": "Ranger knows the smell (5% per level)",
@@ -22755,7 +22750,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 74,
+"page": 75,
 "cat": "potion",
 "kind": "potion"
 }
@@ -23287,12 +23282,12 @@
 "type": "magic",
 "img": "icons/svg/acid.svg",
 "system": {
-"source": "FT2 p.79",
+"source": "FT2 p.80",
 "xp": "",
 "gpValue": "500",
 "category": "potion",
 "usable": "",
-"description": "<p><em>Milfoil, Achillea millefolium, said to have been found by Achilles to heal battle wounds; &quot;soldiers&#x27; woundwort&quot; in the Middle Ages and &quot;life medicine&quot; to the Navaho.</em></p><ul><li>Heals all damage from edged or pointed weapons and things, prevents infection and disease in the wounds, and draws poison from needles or spikes.</li><li>It does not heal blunt-weapon damage or other causes.</li><li>One dose covers all one person&#x27;s wounds and cannot be shared.</li></ul><p><strong>Appearance.</strong> Grown in every European monastery and known to any alchemist, naturalist or healer: a strong-smelling plant with small white flowers.</p><p class=\"item-ref\">Sale value 500 gp · Fantastic Treasures II p.79</p>",
+"description": "<p><em>Milfoil, Achillea millefolium, said to have been found by Achilles to heal battle wounds; &quot;soldiers&#x27; woundwort&quot; in the Middle Ages and &quot;life medicine&quot; to the Navaho.</em></p><ul><li>Heals all damage from edged or pointed weapons and things, prevents infection and disease in the wounds, and draws poison from needles or spikes.</li><li>It does not heal blunt-weapon damage or other causes.</li><li>One dose covers all one person&#x27;s wounds and cannot be shared.</li></ul><p><strong>Appearance.</strong> Grown in every European monastery and known to any alchemist, naturalist or healer: a strong-smelling plant with small white flowers.</p><p class=\"item-ref\">Sale value 500 gp · Fantastic Treasures II p.80</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -23301,7 +23296,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 79,
+"page": 80,
 "cat": "potion",
 "kind": "potion"
 }
@@ -23313,12 +23308,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT2 p.79",
+"source": "FT2 p.80",
 "xp": "",
 "gpValue": "25,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>The yech is a joking demon of American Indian folklore, a small dark cat-sized animal in a white cap that leads travelers astray. Seize its cap and put it under a millstone (it cannot lift one without pinching its fingers), and the cap is yours; the yech leaves or offers to serve you.</em></p><ul><li>Three powers, one at a time: invisibility; changing into any form human-sized or smaller; or +3 strength, even beyond 18 (18 becomes 21, 20 becomes 23).</li></ul><p><strong>Statistics.</strong> Yech: AC 2, 3 hit dice (3d8 hp), move 12&quot;, chaotic neutral, average intelligence, 1 attack for 1d6, to-hit AC 0: 19, size S. Infravision, darkness 10&#x27;, teleports, 30% chance to gate in one type I demon.</p><p><strong>Appearance.</strong> A white shell-shaped cap that fits any head. Unless invisible, its odd look may spoil disguises or draw laughs.</p><p class=\"item-ref\">Sale value 25,000 gp · Fantastic Treasures II p.79</p>",
+"description": "<p><em>The yech is a joking demon of American Indian folklore, a small dark cat-sized animal in a white cap that leads travelers astray. Seize its cap and put it under a millstone (it cannot lift one without pinching its fingers), and the cap is yours; the yech leaves or offers to serve you.</em></p><ul><li>Three powers, one at a time: invisibility; changing into any form human-sized or smaller; or +3 strength, even beyond 18 (18 becomes 21, 20 becomes 23).</li></ul><p><strong>Statistics.</strong> Yech: AC 2, 3 hit dice (3d8 hp), move 12&quot;, chaotic neutral, average intelligence, 1 attack for 1d6, to-hit AC 0: 19, size S. Infravision, darkness 10&#x27;, teleports, 30% chance to gate in one type I demon.</p><p><strong>Appearance.</strong> A white shell-shaped cap that fits any head. Unless invisible, its odd look may spoil disguises or draw laughs.</p><p class=\"item-ref\">Sale value 25,000 gp · Fantastic Treasures II p.80</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -23327,7 +23322,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 79,
+"page": 80,
 "cat": "misc",
 "kind": "misc"
 }
@@ -23339,12 +23334,12 @@
 "type": "magic",
 "img": "icons/svg/aura.svg",
 "system": {
-"source": "FT2 p.79",
+"source": "FT2 p.80",
 "xp": "",
-"gpValue": "",
+"gpValue": "35,000",
 "category": "misc",
 "usable": "",
-"description": "<p><em>Yima&#x27;s golden cattle goad.</em></p><ul><li>As Yima&#x27;s Ring: no disease and no harm from bad weather.</li><li>Owning both, the owner stops aging and cannot die of natural causes.</li></ul><p><strong>Appearance.</strong> A 3-foot pointed rod of a very hard alloy of almost pure gold.</p><p class=\"item-ref\">Fantastic Treasures II p.79</p>",
+"description": "<p><em>Yima&#x27;s golden cattle goad.</em></p><ul><li>As Yima&#x27;s Ring: no disease and no harm from bad weather.</li><li>Owning both, the owner stops aging and cannot die of natural causes.</li></ul><p><strong>Appearance.</strong> A 3-foot pointed rod of a very hard alloy of almost pure gold.</p><p><strong>Value.</strong> 35,000 gp; 100,000 gp for the ring and goad together.</p><p class=\"item-ref\">Sale value 35,000 gp · Fantastic Treasures II p.80</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -23353,7 +23348,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 79,
+"page": 80,
 "cat": "misc",
 "kind": "misc"
 }
@@ -23365,12 +23360,12 @@
 "type": "magic",
 "img": "icons/svg/circle.svg",
 "system": {
-"source": "FT2 p.79",
+"source": "FT2 p.80",
 "xp": "",
 "gpValue": "30,000",
 "category": "ring",
 "usable": "",
-"description": "<p><em>Yima, king of men in the Persian Golden Age and later ruler of the dead.</em></p><ul><li>The owner never catches or suffers from disease.</li><li>Bad weather never harms him (DM&#x27;s interpretation): in a drought his lands get rain; in a storm he is never struck by lightning or swept away by flood.</li><li>Owning both the ring and the goad, he stops aging and cannot die of natural causes.</li></ul><p><strong>Appearance.</strong> A very hard alloy of almost pure gold.</p><p class=\"item-ref\">Sale value 30,000 gp · Fantastic Treasures II p.79</p>",
+"description": "<p><em>Yima, king of men in the Persian Golden Age and later ruler of the dead.</em></p><ul><li>The owner never catches or suffers from disease.</li><li>Bad weather never harms him (DM&#x27;s interpretation): in a drought his lands get rain; in a storm he is never struck by lightning or swept away by flood.</li><li>Owning both the ring and the goad, he stops aging and cannot die of natural causes.</li></ul><p><strong>Appearance.</strong> A very hard alloy of almost pure gold.</p><p><strong>Value.</strong> 30,000 gp; 100,000 gp for the ring and goad together.</p><p class=\"item-ref\">Sale value 30,000 gp · Fantastic Treasures II p.80</p>",
 "rolls": [],
 "quantity": 1,
 "weight": 0,
@@ -23379,7 +23374,7 @@
 "flags": {
 "frpg1e-fantastic-treasures": {
 "book": 2,
-"page": 79,
+"page": 80,
 "cat": "ring",
 "kind": "ring"
 }

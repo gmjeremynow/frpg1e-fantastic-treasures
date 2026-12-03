@@ -66,7 +66,19 @@ def describe(it, bk):
     return "".join(p)
 
 
+import sys as _sys
+_sys.path.insert(0, f"{ROOT}/src")
+from pages import P1, P2
+
+
+def start_page(it, bk):
+    P = P1 if bk == 1 else P2
+    ks = [k for k in P if it["n"].startswith(k)]
+    return P[max(ks, key=len)] if ks else it["pg"]
+
+
 def build(it, bk):
+    it = {**it, "pg": start_page(it, bk)}
     t = it.get("t", "m")
     desc = describe(it, bk)
     src = f"{'FT' if bk == 1 else 'FT2'} p.{it['pg']}"
