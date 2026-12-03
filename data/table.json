@@ -1,0 +1,4761 @@
+{
+"rows": [
+{
+"lo": 1,
+"hi": 1,
+"label": "Aaron's Rod",
+"items": [
+"Aaron's Rod"
+],
+"all": false
+},
+{
+"lo": 2,
+"hi": 3,
+"label": "Aarvak's Shoe",
+"items": [
+"Aarvak's Shoe"
+],
+"all": false
+},
+{
+"lo": 4,
+"hi": 6,
+"label": "Abracadabra Amulet",
+"items": [
+"Abracadabra Amulet"
+],
+"all": false
+},
+{
+"lo": 7,
+"hi": 22,
+"label": "Achilles to Aeolus (not printed)",
+"items": [
+"Achilles' Shield",
+"Achilles' Spear",
+"Aconite",
+"Adam Bell's Bow",
+"Aegir's Charm",
+"Aegis",
+"Aeolus' Bag of the Winds"
+],
+"all": false
+},
+{
+"lo": 23,
+"hi": 25,
+"label": "Agaric",
+"items": [
+"Agaric"
+],
+"all": false
+},
+{
+"lo": 26,
+"hi": 27,
+"label": "Agni's Javelin of Flame",
+"items": [
+"Agni's Javelin of Flame"
+],
+"all": false
+},
+{
+"lo": 28,
+"hi": 30,
+"label": "Ahayuta Achis' Staves",
+"items": [
+"Ahayuta achi's Staff of Weather"
+],
+"all": false
+},
+{
+"lo": 31,
+"hi": 33,
+"label": "Ailric's Longbow",
+"items": [
+"Ailric's Longbow"
+],
+"all": false
+},
+{
+"lo": 34,
+"hi": 36,
+"label": "Aine's Magical Peas",
+"items": [
+"Aine's Magical Peas"
+],
+"all": false
+},
+{
+"lo": 37,
+"hi": 39,
+"label": "Airi's Hidden Treasure Map",
+"items": [
+"Airi's Hidden Treasure Map"
+],
+"all": false
+},
+{
+"lo": 40,
+"hi": 41,
+"label": "Aitvaras",
+"items": [
+"Aitvaras"
+],
+"all": false
+},
+{
+"lo": 42,
+"hi": 43,
+"label": "Akonda",
+"items": [
+"Akonda"
+],
+"all": false
+},
+{
+"lo": 44,
+"hi": 45,
+"label": "Akpou",
+"items": [
+"Akpou"
+],
+"all": false
+},
+{
+"lo": 46,
+"hi": 47,
+"label": "Al's Scissors of Blinding",
+"items": [
+"Al's Scissors of Blinding"
+],
+"all": false
+},
+{
+"lo": 48,
+"hi": 50,
+"label": "Aladdin's Flying Carpet",
+"items": [
+"Aladdin's Flying Carpet"
+],
+"all": false
+},
+{
+"lo": 51,
+"hi": 52,
+"label": "Aladdin's Jewel Trees",
+"items": [
+"Aladdin's Jewel Tree"
+],
+"all": false
+},
+{
+"lo": 53,
+"hi": 54,
+"label": "Aladdin's Lamp",
+"items": [
+"Aladdin's Lamp"
+],
+"all": false
+},
+{
+"lo": 55,
+"hi": 56,
+"label": "Aladdin's Ring",
+"items": [
+"Aladdin's Ring"
+],
+"all": false
+},
+{
+"lo": 57,
+"hi": 58,
+"label": "Alberich's Belt",
+"items": [
+"Alberich's Belt of Strength"
+],
+"all": false
+},
+{
+"lo": 59,
+"hi": 60,
+"label": "Alberich's Sword",
+"items": [
+"Alberich's Sword of Invincibility"
+],
+"all": false
+},
+{
+"lo": 61,
+"hi": 62,
+"label": "Tarnkappe",
+"items": [
+"Tarnkappe (Alberich's Cloak of Invisibility)"
+],
+"all": false
+},
+{
+"lo": 63,
+"hi": 63,
+"label": "Alexander's Cup",
+"items": [
+"Alexander's Cup"
+],
+"all": false
+},
+{
+"lo": 64,
+"hi": 65,
+"label": "Ali Baba's Charm",
+"items": [
+"Ali Baba's Charm"
+],
+"all": false
+},
+{
+"lo": 66,
+"hi": 68,
+"label": "Alicanto",
+"items": [
+"Alicanto"
+],
+"all": false
+},
+{
+"lo": 69,
+"hi": 70,
+"label": "Alimagba Charm",
+"items": [
+"Alimagba Charm"
+],
+"all": false
+},
+{
+"lo": 71,
+"hi": 74,
+"label": "Allheal",
+"items": [
+"Allheal"
+],
+"all": false
+},
+{
+"lo": 75,
+"hi": 76,
+"label": "Alligator Teeth",
+"items": [
+"Alligator Teeth Necklace"
+],
+"all": false
+},
+{
+"lo": 77,
+"hi": 78,
+"label": "Allison Gross's Wand",
+"items": [
+"Allison Gross's Wand"
+],
+"all": false
+},
+{
+"lo": 79,
+"hi": 81,
+"label": "Alraun's Good Luck Charm",
+"items": [
+"Alraun (Good Luck Charm)"
+],
+"all": false
+},
+{
+"lo": 82,
+"hi": 83,
+"label": "Ama-tsu-mara's Mirror",
+"items": [
+"Ama-tsu-mara's Mirror"
+],
+"all": false
+},
+{
+"lo": 84,
+"hi": 84,
+"label": "Ambrosia",
+"items": [
+"Ambrosia"
+],
+"all": false
+},
+{
+"lo": 85,
+"hi": 87,
+"label": "Amethyst",
+"items": [
+"Amethyst of Sobriety"
+],
+"all": false
+},
+{
+"lo": 88,
+"hi": 89,
+"label": "Anapel",
+"items": [
+"Anapel"
+],
+"all": false
+},
+{
+"lo": 90,
+"hi": 91,
+"label": "Ankh",
+"items": [
+"Ankh"
+],
+"all": false
+},
+{
+"lo": 92,
+"hi": 93,
+"label": "Inexhaustible Cauldron",
+"items": [
+"Inexhaustible Cauldron of Annwfyn"
+],
+"all": false
+},
+{
+"lo": 94,
+"hi": 95,
+"label": "Well of Sweet Water",
+"items": [
+"Sweet Water of Annwfyn"
+],
+"all": false
+},
+{
+"lo": 96,
+"hi": 98,
+"label": "Antaeus' Boots of Wrestling",
+"items": [
+"Antaeus' Boots of Wrestling"
+],
+"all": false
+},
+{
+"lo": 99,
+"hi": 100,
+"label": "Antero Vipunen's Gift",
+"items": [
+"Antero Vipunen's Gift"
+],
+"all": false
+},
+{
+"lo": 101,
+"hi": 102,
+"label": "Aphrodite's Girdle",
+"items": [
+"Aphrodite's Girdle"
+],
+"all": false
+},
+{
+"lo": 103,
+"hi": 104,
+"label": "Apples of Ate",
+"items": [
+"Apples of Ate"
+],
+"all": false
+},
+{
+"lo": 105,
+"hi": 106,
+"label": "Apple of Conle",
+"items": [
+"Apple of Conle"
+],
+"all": false
+},
+{
+"lo": 107,
+"hi": 108,
+"label": "Apples of the Hesperides",
+"items": [
+"Apples of the Hesperides"
+],
+"all": false
+},
+{
+"lo": 109,
+"hi": 110,
+"label": "Apple of Prince Ahmed",
+"items": [
+"Apple of Prince Ahmed"
+],
+"all": false
+},
+{
+"lo": 111,
+"hi": 112,
+"label": "Aqhat's Bow",
+"items": [
+"Aqhat's Bow"
+],
+"all": false
+},
+{
+"lo": 113,
+"hi": 114,
+"label": "Arachne's Tapestry",
+"items": [
+"Arachne's Tapestry"
+],
+"all": false
+},
+{
+"lo": 115,
+"hi": 116,
+"label": "Argus's Figureheads",
+"items": [
+"Argus' Figurehead"
+],
+"all": false
+},
+{
+"lo": 117,
+"hi": 118,
+"label": "Arjuna's Magic Bow",
+"items": [
+"Arjuna's Magic Bow"
+],
+"all": false
+},
+{
+"lo": 119,
+"hi": 121,
+"label": "Arjuna's Magic Tome",
+"items": [
+"Arjuna's Magical Tome"
+],
+"all": false
+},
+{
+"lo": 122,
+"hi": 122,
+"label": "Ark of the Covenant",
+"items": [
+"Ark of the Covenant"
+],
+"all": false
+},
+{
+"lo": 123,
+"hi": 124,
+"label": "Arrows of Artemis & Apollo",
+"items": [
+"Arrow of Artemis and Apollo"
+],
+"all": false
+},
+{
+"lo": 125,
+"hi": 126,
+"label": "Arrow of Earthquake Creation",
+"items": [
+"Arrow of Earthquake Creation"
+],
+"all": false
+},
+{
+"lo": 127,
+"hi": 128,
+"label": "Arrow of Flying",
+"items": [
+"Arrow of Flying"
+],
+"all": false
+},
+{
+"lo": 129,
+"hi": 130,
+"label": "Arrow of Island Creation",
+"items": [
+"Arrow of Island Creation"
+],
+"all": false
+},
+{
+"lo": 131,
+"hi": 133,
+"label": "Arrow Ladder",
+"items": [
+"Arrow Ladder"
+],
+"all": false
+},
+{
+"lo": 134,
+"hi": 135,
+"label": "Arrow of Loha Penu",
+"items": [
+"Arrow of Loha Penu"
+],
+"all": false
+},
+{
+"lo": 136,
+"hi": 138,
+"label": "Arrow of Passage Detection",
+"items": [
+"Arrow of Passage Detection"
+],
+"all": false
+},
+{
+"lo": 139,
+"hi": 140,
+"label": "Arrow of Ten Geris",
+"items": [
+"Arrow of Ten Geris"
+],
+"all": false
+},
+{
+"lo": 141,
+"hi": 142,
+"label": "Arrow of Whistling",
+"items": [
+"Arrow of Whistling"
+],
+"all": false
+},
+{
+"lo": 143,
+"hi": 144,
+"label": "Arrow Without Bow",
+"items": [
+"Arrow Without Bow"
+],
+"all": false
+},
+{
+"lo": 145,
+"hi": 146,
+"label": "Asklepios's Staff",
+"items": [
+"Asklepios' Staff"
+],
+"all": false
+},
+{
+"lo": 147,
+"hi": 148,
+"label": "Atalanta's Sandals",
+"items": [
+"Atalanta's Sandals"
+],
+"all": false
+},
+{
+"lo": 149,
+"hi": 150,
+"label": "Autolycus's Boots of Silence",
+"items": [
+"Autolycus' Boots of Silence"
+],
+"all": false
+},
+{
+"lo": 151,
+"hi": 151,
+"label": "Avalon",
+"items": [
+"Avalon"
+],
+"all": false
+},
+{
+"lo": 152,
+"hi": 153,
+"label": "Avenger's Sword",
+"items": [
+"Avenger's Sword"
+],
+"all": false
+},
+{
+"lo": 154,
+"hi": 155,
+"label": "Awl Boy's Corn",
+"items": [
+"Awl Boy's Corn"
+],
+"all": false
+},
+{
+"lo": 156,
+"hi": 157,
+"label": "Ax of Paul Bunyan",
+"items": [
+"Ax of Paul Bunyan"
+],
+"all": false
+},
+{
+"lo": 158,
+"hi": 159,
+"label": "Ayar Magic Items",
+"items": [
+"Ayar-Cachi's Ring of Superhuman Strength",
+"Ayar-manco's Rod of Fortress Construction"
+],
+"all": false
+},
+{
+"lo": 160,
+"hi": 160,
+"label": "Baba Yaga's Hut",
+"items": [
+"Baba Yaga's Hut"
+],
+"all": false
+},
+{
+"lo": 161,
+"hi": 161,
+"label": "Baba Yaga's Well",
+"items": [
+"Baba Yaga's Well of Life"
+],
+"all": false
+},
+{
+"lo": 162,
+"hi": 162,
+"label": "Baba Yaga's Iron Kettle",
+"items": [
+"Baba Yaga's Iron Kettle"
+],
+"all": false
+},
+{
+"lo": 163,
+"hi": 165,
+"label": "Bag of Crushing",
+"items": [
+"Bags of Crushing"
+],
+"all": false
+},
+{
+"lo": 166,
+"hi": 168,
+"label": "Bagpipes of Charming",
+"items": [
+"Bagpipes of Charming"
+],
+"all": false
+},
+{
+"lo": 169,
+"hi": 170,
+"label": "Bagpipes of Time Distortion",
+"items": [
+"Bagpipes of Time Distortion"
+],
+"all": false
+},
+{
+"lo": 171,
+"hi": 172,
+"label": "Balmung",
+"items": [
+"Balmung"
+],
+"all": false
+},
+{
+"lo": 173,
+"hi": 173,
+"label": "Balor's Eye",
+"items": [
+"Balor's Eye"
+],
+"all": false
+},
+{
+"lo": 174,
+"hi": 175,
+"label": "Barashnum",
+"items": [
+"Barashnum"
+],
+"all": false
+},
+{
+"lo": 176,
+"hi": 178,
+"label": "Basil",
+"items": [
+"Basil"
+],
+"all": false
+},
+{
+"lo": 179,
+"hi": 180,
+"label": "Beans of Magic",
+"items": [
+"Beans of Magic"
+],
+"all": false
+},
+{
+"lo": 181,
+"hi": 183,
+"label": "Bear's Ears",
+"items": [
+"Bear's Ears"
+],
+"all": false
+},
+{
+"lo": 184,
+"hi": 186,
+"label": "Bell of Driving",
+"items": [
+"Bells of Driving"
+],
+"all": false
+},
+{
+"lo": 187,
+"hi": 188,
+"label": "Bellerophon's Bridle",
+"items": [
+"Bellerophon's Bridle"
+],
+"all": false
+},
+{
+"lo": 189,
+"hi": 191,
+"label": "Beltane Cakes",
+"items": [
+"Beltane Cake"
+],
+"all": false
+},
+{
+"lo": 192,
+"hi": 193,
+"label": "Beowulf's Sword",
+"items": [
+"Beowulf's Sword"
+],
+"all": false
+},
+{
+"lo": 194,
+"hi": 196,
+"label": "Berries of Stamina",
+"items": [
+"Berries of Stamina"
+],
+"all": false
+},
+{
+"lo": 197,
+"hi": 198,
+"label": "Bhumiya's Ring",
+"items": [
+"Bhumiya's Ring"
+],
+"all": false
+},
+{
+"lo": 199,
+"hi": 200,
+"label": "Biersal",
+"items": [
+"Biersal"
+],
+"all": false
+},
+{
+"lo": 201,
+"hi": 202,
+"label": "Bodn",
+"items": [
+"Bodn"
+],
+"all": false
+},
+{
+"lo": 203,
+"hi": 204,
+"label": "Borneo Magic Spells",
+"items": [
+"Borneo Spell: Cure Animal Bites",
+"Borneo Spell: Clot Blood"
+],
+"all": false
+},
+{
+"lo": 205,
+"hi": 206,
+"label": "Boxing Gloves of Polydeuces",
+"items": [
+"Boxing Gloves of Polydeuces"
+],
+"all": false
+},
+{
+"lo": 207,
+"hi": 209,
+"label": "Bracers of Defense",
+"items": [
+"Bracers of Defense (Adamant)"
+],
+"all": false
+},
+{
+"lo": 210,
+"hi": 210,
+"label": "Bragi's Harp of Life",
+"items": [
+"Bragi's Harp of Life"
+],
+"all": false
+},
+{
+"lo": 211,
+"hi": 212,
+"label": "Bran's Boots",
+"items": [
+"Bran's Boots of Water Walking"
+],
+"all": false
+},
+{
+"lo": 213,
+"hi": 213,
+"label": "Bran's Cauldron",
+"items": [
+"Bran's Cauldron of Regeneration"
+],
+"all": false
+},
+{
+"lo": 214,
+"hi": 215,
+"label": "Bran's Silver Staff",
+"items": [
+"Bran's Silver Staff"
+],
+"all": false
+},
+{
+"lo": 216,
+"hi": 216,
+"label": "Brazen Serpent",
+"items": [
+"Brazen Serpent"
+],
+"all": false
+},
+{
+"lo": 217,
+"hi": 217,
+"label": "Brisingamen",
+"items": [
+"Brisingamen"
+],
+"all": false
+},
+{
+"lo": 218,
+"hi": 219,
+"label": "Bucephalus",
+"items": [
+"Bucephalus"
+],
+"all": false
+},
+{
+"lo": 220,
+"hi": 221,
+"label": "al-Buraq",
+"items": [
+"al-Buraq"
+],
+"all": false
+},
+{
+"lo": 222,
+"hi": 224,
+"label": "Caduceus",
+"items": [
+"Caduceus"
+],
+"all": false
+},
+{
+"lo": 225,
+"hi": 226,
+"label": "Caeneus's Spear",
+"items": [
+"Caeneus' Spear"
+],
+"all": false
+},
+{
+"lo": 227,
+"hi": 229,
+"label": "Cap o' Rushes",
+"items": [
+"Cap o' Rushes"
+],
+"all": false
+},
+{
+"lo": 230,
+"hi": 231,
+"label": "Carbuncle of Power",
+"items": [
+"Carbuncle of Power"
+],
+"all": false
+},
+{
+"lo": 232,
+"hi": 233,
+"label": "Cardea's Charm",
+"items": [
+"Cardea's Charm"
+],
+"all": false
+},
+{
+"lo": 234,
+"hi": 235,
+"label": "Cassandra's Crown",
+"items": [
+"Cassandra's Crown"
+],
+"all": false
+},
+{
+"lo": 236,
+"hi": 237,
+"label": "Castle of Floating Granite",
+"items": [
+"Castle of Floating Granite"
+],
+"all": false
+},
+{
+"lo": 238,
+"hi": 239,
+"label": "Caswallan's Sword",
+"items": [
+"Caswallan's Sword"
+],
+"all": false
+},
+{
+"lo": 240,
+"hi": 241,
+"label": "Catseye of Power",
+"items": [
+"Catseye of Power"
+],
+"all": false
+},
+{
+"lo": 242,
+"hi": 243,
+"label": "Cephalus' Perfect Spear",
+"items": [
+"Cephalus' Perfect Spear"
+],
+"all": false
+},
+{
+"lo": 244,
+"hi": 244,
+"label": "Chang Kuo Lao's White Donkey",
+"items": [
+"Chang Kuo Lao's White Donkey"
+],
+"all": false
+},
+{
+"lo": 245,
+"hi": 245,
+"label": "Peach of Immortality",
+"items": [
+"Peach of Immortality"
+],
+"all": false
+},
+{
+"lo": 246,
+"hi": 247,
+"label": "Charm of Death",
+"items": [
+"Charm of Death"
+],
+"all": false
+},
+{
+"lo": 248,
+"hi": 250,
+"label": "Chang Tao-Ling's Spell Book",
+"items": [
+"Chang Tao-ling's Spell Book"
+],
+"all": false
+},
+{
+"lo": 251,
+"hi": 252,
+"label": "Clim of the Clough's Longbow",
+"items": [
+"Clim of the Clough's Longbow"
+],
+"all": false
+},
+{
+"lo": 253,
+"hi": 255,
+"label": "Clover Charm",
+"items": [
+"Clover Charm"
+],
+"all": false
+},
+{
+"lo": 256,
+"hi": 257,
+"label": "Cormac's Cup",
+"items": [
+"Cormac's Cup"
+],
+"all": false
+},
+{
+"lo": 258,
+"hi": 258,
+"label": "Cornucopia",
+"items": [
+"Cornucopia"
+],
+"all": false
+},
+{
+"lo": 259,
+"hi": 260,
+"label": "Cu Roi's Robe of Disguise",
+"items": [
+"Cu Roi's Robe of Disguise"
+],
+"all": false
+},
+{
+"lo": 261,
+"hi": 262,
+"label": "Cuchulain's Spears & Horse",
+"items": [
+"Cuchulain's +1 Spear",
+"Cuchulain's +2 Spear",
+"Gae Bulg",
+"Gray of Macha"
+],
+"all": false
+},
+{
+"lo": 263,
+"hi": 264,
+"label": "Daedalus' Ball of String",
+"items": [
+"Daedalus' Endless Ball of String"
+],
+"all": false
+},
+{
+"lo": 265,
+"hi": 266,
+"label": "Daedalus' Wings of Flying",
+"items": [
+"Daedalus' Wings of Flying"
+],
+"all": false
+},
+{
+"lo": 267,
+"hi": 267,
+"label": "Dagda Mor's Cauldron",
+"items": [
+"Dagda's Everfull Cauldron"
+],
+"all": false
+},
+{
+"lo": 268,
+"hi": 268,
+"label": "Dagda Mor's Pigs",
+"items": [
+"Dagda's Two Magic Pigs"
+],
+"all": false
+},
+{
+"lo": 269,
+"hi": 269,
+"label": "Dagda Mor's Fruit Tree",
+"items": [
+"Dagda's Fruit Tree of Plenty"
+],
+"all": false
+},
+{
+"lo": 270,
+"hi": 270,
+"label": "Dagda Mor's Harp",
+"items": [
+"Dagda's Harp"
+],
+"all": false
+},
+{
+"lo": 271,
+"hi": 271,
+"label": "Dagda Mor's Club",
+"items": [
+"Dagda's Club"
+],
+"all": false
+},
+{
+"lo": 272,
+"hi": 273,
+"label": "Daikoku-ten's Wooden Mallet",
+"items": [
+"Daikoku-ten's Wooden Mallet"
+],
+"all": false
+},
+{
+"lo": 274,
+"hi": 275,
+"label": "David's Cuirass",
+"items": [
+"David's Cuirass"
+],
+"all": false
+},
+{
+"lo": 276,
+"hi": 277,
+"label": "David's Shield",
+"items": [
+"David's Shield"
+],
+"all": false
+},
+{
+"lo": 278,
+"hi": 279,
+"label": "David's Sling",
+"items": [
+"David's Sling of Slaying"
+],
+"all": false
+},
+{
+"lo": 280,
+"hi": 281,
+"label": "David's Helm",
+"items": [
+"David's Helm of Understanding"
+],
+"all": false
+},
+{
+"lo": 282,
+"hi": 283,
+"label": "Diamond King's Sword",
+"items": [
+"Blue Cloud (Sword of Speed)"
+],
+"all": false
+},
+{
+"lo": 284,
+"hi": 284,
+"label": "Diamond King's Parasol",
+"items": [
+"Diamond King's Parasol of Power"
+],
+"all": false
+},
+{
+"lo": 285,
+"hi": 285,
+"label": "Diamond King's Guitar",
+"items": [
+"Diamond King's Guitar"
+],
+"all": false
+},
+{
+"lo": 286,
+"hi": 286,
+"label": "Diamond King's White Rat",
+"items": [
+"Diamond King's White Rat"
+],
+"all": false
+},
+{
+"lo": 287,
+"hi": 287,
+"label": "Diancecht's Spring",
+"items": [
+"Water of Diancecht's Spring"
+],
+"all": false
+},
+{
+"lo": 288,
+"hi": 290,
+"label": "Didi Charm",
+"items": [
+"Didi Charm"
+],
+"all": false
+},
+{
+"lo": 291,
+"hi": 292,
+"label": "Doc Cu'o'c's Axe",
+"items": [
+"Doc Cu'o'c's Battle Axe"
+],
+"all": false
+},
+{
+"lo": 293,
+"hi": 294,
+"label": "Doc Cu'o'c's Charm",
+"items": [
+"Doc Cu'o'c's Charm"
+],
+"all": false
+},
+{
+"lo": 295,
+"hi": 296,
+"label": "Doctor Li's Talisman",
+"items": [
+"Doctor Li's Talisman"
+],
+"all": false
+},
+{
+"lo": 297,
+"hi": 298,
+"label": "Dor-Je",
+"items": [
+"Dor-je"
+],
+"all": false
+},
+{
+"lo": 299,
+"hi": 301,
+"label": "Dracaena",
+"items": [
+"Dracaena"
+],
+"all": false
+},
+{
+"lo": 302,
+"hi": 303,
+"label": "Dragon's Teeth",
+"items": [
+"Dragon's Teeth"
+],
+"all": false
+},
+{
+"lo": 304,
+"hi": 304,
+"label": "Draupnir",
+"items": [
+"Draupnir"
+],
+"all": false
+},
+{
+"lo": 305,
+"hi": 306,
+"label": "Dvalin's Smithy Tools",
+"items": [
+"Dvalin's Smithy Tools"
+],
+"all": false
+},
+{
+"lo": 307,
+"hi": 308,
+"label": "Dvergar's Cap & Cloak",
+"items": [
+"Dvergar's Cap",
+"Dvergar's Cloak"
+],
+"all": false
+},
+{
+"lo": 309,
+"hi": 310,
+"label": "Dwarven Stones",
+"items": [
+"Dwarven Stone of Trapping"
+],
+"all": false
+},
+{
+"lo": 311,
+"hi": 312,
+"label": "Dwarven Iron Rod",
+"items": [
+"Dwarven Iron Rod of Opening"
+],
+"all": false
+},
+{
+"lo": 313,
+"hi": 314,
+"label": "Dwarven Loaves",
+"items": [
+"Dwarven Loaf of Satiation"
+],
+"all": false
+},
+{
+"lo": 315,
+"hi": 316,
+"label": "Eira's Amulet",
+"items": [
+"Eira's Amulet"
+],
+"all": false
+},
+{
+"lo": 317,
+"hi": 317,
+"label": "El Dorado",
+"items": [
+"El Dorado"
+],
+"all": false
+},
+{
+"lo": 318,
+"hi": 319,
+"label": "Eros' Weapons",
+"items": [
+"Eros' Arrow of Desire",
+"Eros' Whip",
+"Eros' Axe"
+],
+"all": false
+},
+{
+"lo": 320,
+"hi": 321,
+"label": "Everfull Bottle",
+"items": [
+"Everfull Bottle"
+],
+"all": false
+},
+{
+"lo": 322,
+"hi": 323,
+"label": "Everfull Horn of Freyja",
+"items": [
+"Everfull Horn of Freyja"
+],
+"all": false
+},
+{
+"lo": 324,
+"hi": 325,
+"label": "Everlasting Loaf",
+"items": [
+"Everlasting Loaf"
+],
+"all": false
+},
+{
+"lo": 326,
+"hi": 326,
+"label": "Excalibur",
+"items": [
+"Excalibur",
+"Scabbard of Excalibur"
+],
+"all": true
+},
+{
+"lo": 327,
+"hi": 329,
+"label": "Fairy Cap & Cloak of Invisibility",
+"items": [
+"Fairy Cap of Invisibility",
+"Fairy Cloak of Invisibility"
+],
+"all": false
+},
+{
+"lo": 330,
+"hi": 331,
+"label": "Fairy Ointment",
+"items": [
+"Fairy Ointment"
+],
+"all": false
+},
+{
+"lo": 332,
+"hi": 332,
+"label": "Fairy Harp of Charming",
+"items": [
+"Fairy Harp of Charming"
+],
+"all": false
+},
+{
+"lo": 333,
+"hi": 333,
+"label": "Fairy Spells",
+"items": [
+"Fairy Book of Spells"
+],
+"all": false
+},
+{
+"lo": 334,
+"hi": 335,
+"label": "Faet Fiada",
+"items": [
+"Faet Fiada"
+],
+"all": false
+},
+{
+"lo": 336,
+"hi": 337,
+"label": "Fakir's Butter Jar",
+"items": [
+"Fakir's Butter Jar"
+],
+"all": false
+},
+{
+"lo": 338,
+"hi": 339,
+"label": "Faustian Spells",
+"items": [
+"Book of Faust"
+],
+"all": false
+},
+{
+"lo": 340,
+"hi": 342,
+"label": "Feathers of Attack",
+"items": [
+"Feathers of Attack"
+],
+"all": false
+},
+{
+"lo": 343,
+"hi": 345,
+"label": "Forgall Manach's Magic Castle",
+"items": [
+"Forgall Manach's Magic Castle"
+],
+"all": false
+},
+{
+"lo": 346,
+"hi": 355,
+"label": "Fenda Maria to Flying Chariots (not printed)",
+"items": [
+"Fenda Maria's Lamp",
+"Fionn MacCumal's Mantle",
+"Firbolg Bag",
+"Thunderstone (Magic Flint)",
+"Flying Chariot"
+],
+"all": false
+},
+{
+"lo": 356,
+"hi": 358,
+"label": "Forseti's Charm",
+"items": [
+"Forseti's Charm"
+],
+"all": false
+},
+{
+"lo": 359,
+"hi": 360,
+"label": "Fountain of Hippocrene",
+"items": [
+"Water of Hippocrene"
+],
+"all": false
+},
+{
+"lo": 361,
+"hi": 361,
+"label": "Fragarach",
+"items": [
+"Fragarach"
+],
+"all": false
+},
+{
+"lo": 362,
+"hi": 362,
+"label": "Freyja's Falcon Skin Cloak",
+"items": [
+"Freyja's Falcon Skin Cloak"
+],
+"all": false
+},
+{
+"lo": 363,
+"hi": 363,
+"label": "Gullin-bursti",
+"items": [
+"Gullin-bursti"
+],
+"all": false
+},
+{
+"lo": 364,
+"hi": 364,
+"label": "Skidbladnir",
+"items": [
+"Skidbladnir"
+],
+"all": false
+},
+{
+"lo": 365,
+"hi": 365,
+"label": "Blodug-hofi",
+"items": [
+"Blodug-hofi"
+],
+"all": false
+},
+{
+"lo": 366,
+"hi": 366,
+"label": "Freyr's Dancing Sword",
+"items": [
+"Freyr's Dancing Sword"
+],
+"all": false
+},
+{
+"lo": 367,
+"hi": 367,
+"label": "Freyr's Charm",
+"items": [
+"Freyr's Charm"
+],
+"all": false
+},
+{
+"lo": 368,
+"hi": 369,
+"label": "Fudo-myoo's Magic Lasso",
+"items": [
+"Fudo-myoo's Magic Lasso"
+],
+"all": false
+},
+{
+"lo": 370,
+"hi": 371,
+"label": "Fudo-myoo's Sword of Mercy",
+"items": [
+"Fudo-myoo's Sword of Mercy"
+],
+"all": false
+},
+{
+"lo": 372,
+"hi": 374,
+"label": "Friar Tuck's Quarterstaff",
+"items": [
+"Friar Tuck's Quarterstaff"
+],
+"all": false
+},
+{
+"lo": 375,
+"hi": 377,
+"label": "Frithiof's Sword",
+"items": [
+"Angurvadel (Frithiof's Sword)"
+],
+"all": false
+},
+{
+"lo": 378,
+"hi": 379,
+"label": "Frodi's Magic Millstones",
+"items": [
+"Grotti (Frodi's Magic Millstones)"
+],
+"all": false
+},
+{
+"lo": 380,
+"hi": 380,
+"label": "Gabriel's Sword",
+"items": [
+"Gabriel's Flaming Sword"
+],
+"all": false
+},
+{
+"lo": 381,
+"hi": 381,
+"label": "Gabriel's Trumpet",
+"items": [
+"Gabriel's Trumpet"
+],
+"all": false
+},
+{
+"lo": 382,
+"hi": 383,
+"label": "Gagates",
+"items": [
+"Gagates"
+],
+"all": false
+},
+{
+"lo": 384,
+"hi": 385,
+"label": "Galahad's Shield",
+"items": [
+"Galahad's Shield"
+],
+"all": false
+},
+{
+"lo": 386,
+"hi": 387,
+"label": "Gandharva Weapons",
+"items": [
+"Gandharva Weapon"
+],
+"all": false
+},
+{
+"lo": 388,
+"hi": 388,
+"label": "Ganymede's Horses",
+"items": [
+"Ganymede's Horse"
+],
+"all": false
+},
+{
+"lo": 389,
+"hi": 390,
+"label": "Garuda's Charm",
+"items": [
+"Garuda's Charm"
+],
+"all": false
+},
+{
+"lo": 391,
+"hi": 392,
+"label": "Gawain's Magic Girdle",
+"items": [
+"Gawain's Magic Girdle"
+],
+"all": false
+},
+{
+"lo": 393,
+"hi": 393,
+"label": "Geush Urvan's Relics",
+"items": [
+"Relic of Geush Urvan"
+],
+"all": false
+},
+{
+"lo": 394,
+"hi": 395,
+"label": "Giant-Slaying Club",
+"items": [
+"Giant-slaying Club"
+],
+"all": false
+},
+{
+"lo": 396,
+"hi": 396,
+"label": "Gigantes' Herb of Invulnerability",
+"items": [
+"Gigantes' Herb of Invulnerability"
+],
+"all": false
+},
+{
+"lo": 397,
+"hi": 397,
+"label": "Gjall",
+"items": [
+"Gjall"
+],
+"all": false
+},
+{
+"lo": 398,
+"hi": 399,
+"label": "Glas Gaibleann",
+"items": [
+"Glas Gaibleann"
+],
+"all": false
+},
+{
+"lo": 400,
+"hi": 401,
+"label": "Glass Mountain",
+"items": [
+"Glass Mountain"
+],
+"all": false
+},
+{
+"lo": 402,
+"hi": 402,
+"label": "Gleipnir",
+"items": [
+"Gleipnir"
+],
+"all": false
+},
+{
+"lo": 403,
+"hi": 403,
+"label": "Golden Fleece",
+"items": [
+"Golden Fleece"
+],
+"all": false
+},
+{
+"lo": 404,
+"hi": 404,
+"label": "Goose of Golden Eggs",
+"items": [
+"Goose of Golden Eggs"
+],
+"all": false
+},
+{
+"lo": 405,
+"hi": 405,
+"label": "The Grail",
+"items": [
+"The Grail"
+],
+"all": false
+},
+{
+"lo": 406,
+"hi": 407,
+"label": "Gran",
+"items": [
+"Gran"
+],
+"all": false
+},
+{
+"lo": 408,
+"hi": 409,
+"label": "Grimhild's Forgetfulness",
+"items": [
+"Grimhild's Potion of Forgetfulness"
+],
+"all": false
+},
+{
+"lo": 410,
+"hi": 414,
+"label": "Grimhild's Sleep",
+"items": [
+"Grimhild's Potion of Sleep"
+],
+"all": false
+},
+{
+"lo": 415,
+"hi": 416,
+"label": "Grimhild's Suggestion",
+"items": [
+"Grimhild's Potion of Suggestion"
+],
+"all": false
+},
+{
+"lo": 417,
+"hi": 418,
+"label": "Grougaldr Spells",
+"items": [
+"Grougaldr"
+],
+"all": false
+},
+{
+"lo": 419,
+"hi": 420,
+"label": "Gullveig's Charm",
+"items": [
+"Gullveig's Charm"
+],
+"all": false
+},
+{
+"lo": 421,
+"hi": 421,
+"label": "Gungnir",
+"items": [
+"Gungnir"
+],
+"all": false
+},
+{
+"lo": 422,
+"hi": 423,
+"label": "Gwydion's Crystal Sphere",
+"items": [
+"Gwydion's Crystal Sphere"
+],
+"all": false
+},
+{
+"lo": 424,
+"hi": 425,
+"label": "Gyges' Ring of Invisibility",
+"items": [
+"Gyges' Ring of Invisibility"
+],
+"all": false
+},
+{
+"lo": 426,
+"hi": 426,
+"label": "Hades's Helm",
+"items": [
+"Hades' Helm"
+],
+"all": false
+},
+{
+"lo": 427,
+"hi": 427,
+"label": "Hag of Beare's Elixir of Regeneration",
+"items": [
+"Hag of Beare's Elixir of Regeneration"
+],
+"all": false
+},
+{
+"lo": 428,
+"hi": 430,
+"label": "Halak's Petrification Powder",
+"items": [
+"Halak's Petrification Powder"
+],
+"all": false
+},
+{
+"lo": 431,
+"hi": 432,
+"label": "Halomancic Salt",
+"items": [
+"Halomancic Salt"
+],
+"all": false
+},
+{
+"lo": 433,
+"hi": 434,
+"label": "Han Hsiang-tzu's Plants",
+"items": [
+"Han Hsiang-tzu's Plant"
+],
+"all": false
+},
+{
+"lo": 435,
+"hi": 435,
+"label": "Harmonia's Necklace",
+"items": [
+"Harmonia's Necklace"
+],
+"all": false
+},
+{
+"lo": 436,
+"hi": 436,
+"label": "Harpalyce's Sandals",
+"items": [
+"Harpalyce's Sandals"
+],
+"all": false
+},
+{
+"lo": 437,
+"hi": 438,
+"label": "Harpoon of Horus",
+"items": [
+"Harpoon of Horus"
+],
+"all": false
+},
+{
+"lo": 439,
+"hi": 439,
+"label": "Harut and Marut",
+"items": [
+"Harut and Marut"
+],
+"all": false
+},
+{
+"lo": 440,
+"hi": 441,
+"label": "Hasan's Bird-Garment",
+"items": [
+"Hasan of Bassorah's Bird-garment"
+],
+"all": false
+},
+{
+"lo": 442,
+"hi": 443,
+"label": "Hasan's Turban",
+"items": [
+"Hasan of Bassorah's Turban of Invisibility"
+],
+"all": false
+},
+{
+"lo": 444,
+"hi": 445,
+"label": "Hasan's Staff",
+"items": [
+"Hasan of Bassorah's Staff of Djinni Summoning"
+],
+"all": false
+},
+{
+"lo": 446,
+"hi": 446,
+"label": "Hatupatu's Sword",
+"items": [
+"Hatupatu's Sword"
+],
+"all": false
+},
+{
+"lo": 447,
+"hi": 449,
+"label": "Hatupatu's Cape",
+"items": [
+"Hatupatu's Sacred Cape"
+],
+"all": false
+},
+{
+"lo": 450,
+"hi": 451,
+"label": "Hecate's Flame",
+"items": [
+"Hecate's Flame"
+],
+"all": false
+},
+{
+"lo": 452,
+"hi": 453,
+"label": "Hedley Kow",
+"items": [
+"Hedley Kow"
+],
+"all": false
+},
+{
+"lo": 454,
+"hi": 455,
+"label": "Helios Lens",
+"items": [
+"Helios Lens"
+],
+"all": false
+},
+{
+"lo": 456,
+"hi": 456,
+"label": "Helm of Heimdall",
+"items": [
+"Helm of Heimdall"
+],
+"all": false
+},
+{
+"lo": 457,
+"hi": 457,
+"label": "Hephaestus' Throne",
+"items": [
+"Hephaestus' Magic Throne"
+],
+"all": false
+},
+{
+"lo": 458,
+"hi": 458,
+"label": "Hephaestus' Net",
+"items": [
+"Hephaestus' Magic Net"
+],
+"all": false
+},
+{
+"lo": 459,
+"hi": 459,
+"label": "Hephaestus' Branding Irons",
+"items": [
+"Hephaestus' Branding Iron"
+],
+"all": false
+},
+{
+"lo": 460,
+"hi": 460,
+"label": "Talos",
+"items": [
+"Talos"
+],
+"all": false
+},
+{
+"lo": 461,
+"hi": 462,
+"label": "Herakles' Club",
+"items": [
+"Herakles' Club"
+],
+"all": false
+},
+{
+"lo": 463,
+"hi": 464,
+"label": "Herakles' Bow",
+"items": [
+"Herakles' Bow"
+],
+"all": false
+},
+{
+"lo": 465,
+"hi": 465,
+"label": "Herakles' Sword",
+"items": [
+"Herakles' Golden Sword"
+],
+"all": false
+},
+{
+"lo": 466,
+"hi": 466,
+"label": "Herakles' Armor & Helm",
+"items": [
+"Herakles' Lionskin Armor and Helm"
+],
+"all": false
+},
+{
+"lo": 467,
+"hi": 467,
+"label": "Hydra's Blood Poison",
+"items": [
+"Hydra's Blood Poison"
+],
+"all": false
+},
+{
+"lo": 468,
+"hi": 468,
+"label": "Hermes' Sandals",
+"items": [
+"Hermes' Winged Sandals"
+],
+"all": false
+},
+{
+"lo": 469,
+"hi": 470,
+"label": "Hermes' Traveler's Pouch",
+"items": [
+"Hermes' Traveler's Pouch"
+],
+"all": false
+},
+{
+"lo": 471,
+"hi": 471,
+"label": "Hermod's Coat & Helm",
+"items": [
+"Hermod's Coat and Helm"
+],
+"all": false
+},
+{
+"lo": 472,
+"hi": 473,
+"label": "Herne the Hunter's Silver Arrow",
+"items": [
+"Herne the Hunter's Silver Arrow"
+],
+"all": false
+},
+{
+"lo": 474,
+"hi": 475,
+"label": "Hiawatha's Moccasins",
+"items": [
+"Hiawatha's Moccasins"
+],
+"all": false
+},
+{
+"lo": 476,
+"hi": 477,
+"label": "Hkaung-beit-set",
+"items": [
+"Hkaung-beit-set"
+],
+"all": false
+},
+{
+"lo": 478,
+"hi": 478,
+"label": "Hlidskajalf",
+"items": [
+"Hlidskjalf"
+],
+"all": false
+},
+{
+"lo": 479,
+"hi": 480,
+"label": "Hodmimer's Forest",
+"items": [
+"Wood of Hodmimer's Forest"
+],
+"all": false
+},
+{
+"lo": 481,
+"hi": 482,
+"label": "Hoo's Baldercake",
+"items": [
+"Baldercake"
+],
+"all": false
+},
+{
+"lo": 483,
+"hi": 483,
+"label": "Hoo's Girdle of Victory",
+"items": [
+"Hoo's Girdle of Victory"
+],
+"all": false
+},
+{
+"lo": 484,
+"hi": 484,
+"label": "Hreidmar's Spells",
+"items": [
+"Hreidmar's Book of Spells"
+],
+"all": false
+},
+{
+"lo": 485,
+"hi": 486,
+"label": "Hylas' Gloves",
+"items": [
+"Hylas' Gloves"
+],
+"all": false
+},
+{
+"lo": 487,
+"hi": 489,
+"label": "Hyperborean Cloak",
+"items": [
+"Hyperborean Cloak"
+],
+"all": false
+},
+{
+"lo": 490,
+"hi": 491,
+"label": "Illa",
+"items": [
+"Illa"
+],
+"all": false
+},
+{
+"lo": 492,
+"hi": 492,
+"label": "Inexhaustible Nut",
+"items": [
+"Inexhaustible Nut"
+],
+"all": false
+},
+{
+"lo": 493,
+"hi": 493,
+"label": "Inexhaustible Purse",
+"items": [
+"Inexhaustible Purse"
+],
+"all": false
+},
+{
+"lo": 494,
+"hi": 494,
+"label": "Izanagi's Sword",
+"items": [
+"Izanagi's Sword"
+],
+"all": false
+},
+{
+"lo": 495,
+"hi": 496,
+"label": "Jacinth of Power",
+"items": [
+"Jacinth of Power"
+],
+"all": false
+},
+{
+"lo": 497,
+"hi": 498,
+"label": "Jack",
+"items": [
+"Jack Charm"
+],
+"all": false
+},
+{
+"lo": 499,
+"hi": 500,
+"label": "Jacob's Ladder",
+"items": [
+"Jacob's Ladder"
+],
+"all": false
+},
+{
+"lo": 501,
+"hi": 503,
+"label": "Jade",
+"items": [
+"Blue Jade",
+"Lavender Jade",
+"White Jade",
+"Black Jade",
+"Vermilion-flecked Jade",
+"Gold-flecked Jade"
+],
+"all": false
+},
+{
+"lo": 504,
+"hi": 505,
+"label": "Jarl's Runes",
+"items": [
+"Jarl's Rune: Heal/Remove Pain",
+"Jarl's Rune: Extinguish Fire",
+"Jarl's Rune: Calm Seas",
+"Jarl's Rune: Speak with Birds"
+],
+"all": false
+},
+{
+"lo": 506,
+"hi": 508,
+"label": "Jasper",
+"items": [
+"Mottled Jasper"
+],
+"all": false
+},
+{
+"lo": 509,
+"hi": 509,
+"label": "Jericho Horn",
+"items": [
+"Jericho Horn"
+],
+"all": false
+},
+{
+"lo": 510,
+"hi": 510,
+"label": "Jewel-Producing Potion",
+"items": [
+"Jewel-producing Potion"
+],
+"all": false
+},
+{
+"lo": 511,
+"hi": 512,
+"label": "Jimsonweed",
+"items": [
+"Jimsonweed"
+],
+"all": false
+},
+{
+"lo": 513,
+"hi": 513,
+"label": "Joe Magarac's Gloves",
+"items": [
+"Joe Magarac's Gloves"
+],
+"all": false
+},
+{
+"lo": 514,
+"hi": 514,
+"label": "John Henry's Hammer",
+"items": [
+"John Henry's Hammer"
+],
+"all": false
+},
+{
+"lo": 515,
+"hi": 515,
+"label": "Jonah's Diamond",
+"items": [
+"Jonah's Diamond"
+],
+"all": false
+},
+{
+"lo": 516,
+"hi": 516,
+"label": "Joseph's Shirt",
+"items": [
+"Joseph's Shirt"
+],
+"all": false
+},
+{
+"lo": 517,
+"hi": 517,
+"label": "Kaaba",
+"items": [
+"Kaaba"
+],
+"all": false
+},
+{
+"lo": 518,
+"hi": 519,
+"label": "Kalevala",
+"items": [
+"Kalevala"
+],
+"all": false
+},
+{
+"lo": 520,
+"hi": 521,
+"label": "Kanaima",
+"items": [
+"Kanaima"
+],
+"all": false
+},
+{
+"lo": 522,
+"hi": 522,
+"label": "Kantele of Vainamoinen",
+"items": [
+"Kantele of Vainamoinen"
+],
+"all": false
+},
+{
+"lo": 523,
+"hi": 524,
+"label": "Karshipta",
+"items": [
+"Karshipta Bird"
+],
+"all": false
+},
+{
+"lo": 525,
+"hi": 525,
+"label": "Kay's Pendant",
+"items": [
+"Kay's Pendant"
+],
+"all": false
+},
+{
+"lo": 526,
+"hi": 527,
+"label": "Keresaspa's Gauntlets",
+"items": [
+"Keresaspa's Gauntlets"
+],
+"all": false
+},
+{
+"lo": 528,
+"hi": 530,
+"label": "Keys",
+"items": [
+"Key of Black Iron"
+],
+"all": false
+},
+{
+"lo": 531,
+"hi": 532,
+"label": "Khidr's Charms",
+"items": [
+"Charm of Khidr"
+],
+"all": false
+},
+{
+"lo": 533,
+"hi": 534,
+"label": "Khvarenanh",
+"items": [
+"Khvarenanh"
+],
+"all": false
+},
+{
+"lo": 535,
+"hi": 536,
+"label": "Killing by Pointing Stone",
+"items": [
+"Killing by Pointing Stone"
+],
+"all": false
+},
+{
+"lo": 537,
+"hi": 538,
+"label": "King of Ireland's Son's Bow",
+"items": [
+"Bow of Marksmanship (King of Ireland's Son)"
+],
+"all": false
+},
+{
+"lo": 539,
+"hi": 540,
+"label": "King of Ireland's Son's Hood",
+"items": [
+"Hood of Hearing"
+],
+"all": false
+},
+{
+"lo": 541,
+"hi": 542,
+"label": "King of Ireland's Son's Hose",
+"items": [
+"Hose of Speed"
+],
+"all": false
+},
+{
+"lo": 543,
+"hi": 544,
+"label": "King of Ireland's Son's Tunic",
+"items": [
+"Tunic of Mighty Lungs"
+],
+"all": false
+},
+{
+"lo": 545,
+"hi": 546,
+"label": "King of Ireland's Son's Gloves",
+"items": [
+"Gloves of Stone-breaking"
+],
+"all": false
+},
+{
+"lo": 547,
+"hi": 548,
+"label": "King of Ireland's Son's Cap",
+"items": [
+"Day Cap of Invisibility"
+],
+"all": false
+},
+{
+"lo": 549,
+"hi": 550,
+"label": "King of Ireland's Son's Shoes",
+"items": [
+"Shoes of Teleportation"
+],
+"all": false
+},
+{
+"lo": 551,
+"hi": 552,
+"label": "King of Ireland's Son's Sword",
+"items": [
+"Sword of Cutting"
+],
+"all": false
+},
+{
+"lo": 553,
+"hi": 554,
+"label": "King of Ireland's Son's Pin",
+"items": [
+"Pin of Sleeping"
+],
+"all": false
+},
+{
+"lo": 555,
+"hi": 556,
+"label": "Kintaro's Ring",
+"items": [
+"Kintaro's Ring"
+],
+"all": false
+},
+{
+"lo": 557,
+"hi": 558,
+"label": "Kipriano Prayer Roll",
+"items": [
+"Kipriano Prayer Roll"
+],
+"all": false
+},
+{
+"lo": 559,
+"hi": 560,
+"label": "Klieng's Breastplate",
+"items": [
+"Klieng's Breastplate"
+],
+"all": false
+},
+{
+"lo": 561,
+"hi": 562,
+"label": "Knife of Death",
+"items": [
+"Knife of Death"
+],
+"all": false
+},
+{
+"lo": 563,
+"hi": 565,
+"label": "Knife of Poison Detection",
+"items": [
+"Knife of Poison Detection"
+],
+"all": false
+},
+{
+"lo": 566,
+"hi": 567,
+"label": "Knots of Sorcery",
+"items": [
+"Knots of Sorcery"
+],
+"all": false
+},
+{
+"lo": 568,
+"hi": 569,
+"label": "Knotted Handkerchief",
+"items": [
+"Knotted Handkerchief"
+],
+"all": false
+},
+{
+"lo": 570,
+"hi": 571,
+"label": "Kokkara",
+"items": [
+"Kokkara"
+],
+"all": false
+},
+{
+"lo": 572,
+"hi": 572,
+"label": "Kor's Flame of Immortality",
+"items": [
+"Kor's Flame of Immortality"
+],
+"all": false
+},
+{
+"lo": 573,
+"hi": 574,
+"label": "Kotwal's Charm",
+"items": [
+"Kotwal's Charm"
+],
+"all": false
+},
+{
+"lo": 575,
+"hi": 576,
+"label": "Kresnik's Ring",
+"items": [
+"Kresnik's Ring"
+],
+"all": false
+},
+{
+"lo": 577,
+"hi": 577,
+"label": "Krishna's Fiery Discus",
+"items": [
+"Chakra (Krishna's Fiery Discus)"
+],
+"all": false
+},
+{
+"lo": 578,
+"hi": 579,
+"label": "Kuan Ti's Talisman",
+"items": [
+"Kuan Ti's Talisman"
+],
+"all": false
+},
+{
+"lo": 580,
+"hi": 581,
+"label": "Kubera's Staff",
+"items": [
+"Kubera's Staff of Treasure Finding"
+],
+"all": false
+},
+{
+"lo": 582,
+"hi": 582,
+"label": "Pushpaka",
+"items": [
+"Pushpaka"
+],
+"all": false
+},
+{
+"lo": 583,
+"hi": 584,
+"label": "Kubera's Honey",
+"items": [
+"Wondrous Honey of Kubera"
+],
+"all": false
+},
+{
+"lo": 585,
+"hi": 586,
+"label": "Kun's Swelling Soil",
+"items": [
+"Kun's Swelling Soil"
+],
+"all": false
+},
+{
+"lo": 587,
+"hi": 589,
+"label": "Kusa Grass",
+"items": [
+"Kusa Grass Seed"
+],
+"all": false
+},
+{
+"lo": 590,
+"hi": 590,
+"label": "Laevateinn",
+"items": [
+"Laevateinn"
+],
+"all": false
+},
+{
+"lo": 591,
+"hi": 592,
+"label": "Lancelot du Lac's Magic Saddle",
+"items": [
+"Lancelot du Lac's Magic Saddle"
+],
+"all": false
+},
+{
+"lo": 593,
+"hi": 594,
+"label": "Leander's Girdle of Swimming",
+"items": [
+"Leander's Girdle of Swimming"
+],
+"all": false
+},
+{
+"lo": 595,
+"hi": 596,
+"label": "Leg Grease",
+"items": [
+"Leg Grease"
+],
+"all": false
+},
+{
+"lo": 597,
+"hi": 598,
+"label": "Leprechaun Magic",
+"items": [
+"Leprechaun's Crock of Treasure",
+"Leprechaun's Three Wishes",
+"Leprechaun's Staff",
+"Charmed Shilling",
+"Leprechaun's Talisman of Teleportation"
+],
+"all": false
+},
+{
+"lo": 599,
+"hi": 600,
+"label": "Lha-K'a's Arrow",
+"items": [
+"Lha-K'a's Arrow"
+],
+"all": false
+},
+{
+"lo": 601,
+"hi": 601,
+"label": "Lia Fail",
+"items": [
+"Lia Fail"
+],
+"all": false
+},
+{
+"lo": 602,
+"hi": 603,
+"label": "Lif's Medallion",
+"items": [
+"Lif's Medallion of Total Protection"
+],
+"all": false
+},
+{
+"lo": 604,
+"hi": 606,
+"label": "Life Token",
+"items": [
+"Life Token"
+],
+"all": false
+},
+{
+"lo": 607,
+"hi": 609,
+"label": "Linden Bark",
+"items": [
+"Linden Bark"
+],
+"all": false
+},
+{
+"lo": 610,
+"hi": 611,
+"label": "Llew Llaw Gyffes' Bracelet",
+"items": [
+"Llew Llaw Gyffes' Truesilver Bracelet"
+],
+"all": false
+},
+{
+"lo": 612,
+"hi": 613,
+"label": "Lodestone of Power",
+"items": [
+"Lodestone of Power"
+],
+"all": false
+},
+{
+"lo": 614,
+"hi": 614,
+"label": "Loki's Shoes",
+"items": [
+"Loki's Shoes of Travel"
+],
+"all": false
+},
+{
+"lo": 615,
+"hi": 615,
+"label": "Loki's Belt",
+"items": [
+"Loki's Belt of Shapeshifting"
+],
+"all": false
+},
+{
+"lo": 616,
+"hi": 617,
+"label": "Lotus of Enchantment",
+"items": [
+"Lotus of Enchantment"
+],
+"all": false
+},
+{
+"lo": 618,
+"hi": 620,
+"label": "Love Potion",
+"items": [
+"Love Potion"
+],
+"all": false
+},
+{
+"lo": 621,
+"hi": 623,
+"label": "Luck Ball",
+"items": [
+"Luck Ball"
+],
+"all": false
+},
+{
+"lo": 624,
+"hi": 625,
+"label": "Lugh's Healing Herbs",
+"items": [
+"Lugh's Healing Herbs"
+],
+"all": false
+},
+{
+"lo": 626,
+"hi": 627,
+"label": "Lugh's Sling",
+"items": [
+"Lugh's Sling"
+],
+"all": false
+},
+{
+"lo": 628,
+"hi": 629,
+"label": "Lukuman's Charms",
+"items": [
+"Lukuman's Charm"
+],
+"all": false
+},
+{
+"lo": 630,
+"hi": 631,
+"label": "Lung Wang's Tokens",
+"items": [
+"Lung Wang's Token"
+],
+"all": false
+},
+{
+"lo": 632,
+"hi": 632,
+"label": "Lu-tsu's Wonderful Sword",
+"items": [
+"Lu-tsu's Wonderful Sword"
+],
+"all": false
+},
+{
+"lo": 633,
+"hi": 635,
+"label": "Lycanthropy Medallion",
+"items": [
+"Lycanthropy Medallion"
+],
+"all": false
+},
+{
+"lo": 636,
+"hi": 637,
+"label": "Lyre of Building",
+"items": [
+"Lyre of Building"
+],
+"all": false
+},
+{
+"lo": 638,
+"hi": 640,
+"label": "Lychnis",
+"items": [
+"Lychnis"
+],
+"all": false
+},
+{
+"lo": 641,
+"hi": 641,
+"label": "Medyr's Gloves",
+"items": [
+"Medyr's Gloves"
+],
+"all": false
+},
+{
+"lo": 642,
+"hi": 642,
+"label": "Drem's Lenses",
+"items": [
+"Drem's Lenses"
+],
+"all": false
+},
+{
+"lo": 643,
+"hi": 643,
+"label": "Sgilti Lightfoot's Boots",
+"items": [
+"Sgilti Lightfoot's Boots"
+],
+"all": false
+},
+{
+"lo": 644,
+"hi": 644,
+"label": "Macha's Talisman of Speed",
+"items": [
+"Macha's Talisman of Speed"
+],
+"all": false
+},
+{
+"lo": 645,
+"hi": 645,
+"label": "Magic Cauldron",
+"items": [
+"Magic Cauldron"
+],
+"all": false
+},
+{
+"lo": 646,
+"hi": 647,
+"label": "Magic Comb",
+"items": [
+"Magic Comb"
+],
+"all": false
+},
+{
+"lo": 648,
+"hi": 648,
+"label": "Magic Ship",
+"items": [
+"Magic Ship"
+],
+"all": false
+},
+{
+"lo": 649,
+"hi": 649,
+"label": "Magsawi",
+"items": [
+"Magsawi"
+],
+"all": false
+},
+{
+"lo": 650,
+"hi": 650,
+"label": "Mannanan's Awl",
+"items": [
+"Manannan's Awl"
+],
+"all": false
+},
+{
+"lo": 651,
+"hi": 652,
+"label": "Mannanan's Cloak",
+"items": [
+"Manannan's Cloak"
+],
+"all": false
+},
+{
+"lo": 653,
+"hi": 653,
+"label": "Mannanan's Chariot",
+"items": [
+"Manannan's Chariot"
+],
+"all": false
+},
+{
+"lo": 654,
+"hi": 654,
+"label": "Mannanan's Helm",
+"items": [
+"Manannan's Helm"
+],
+"all": false
+},
+{
+"lo": 655,
+"hi": 655,
+"label": "Mannanan's Mantle",
+"items": [
+"Manannan's Mantle of Shapeshifting"
+],
+"all": false
+},
+{
+"lo": 656,
+"hi": 657,
+"label": "Mannanan's Pouch",
+"items": [
+"Manannan's Pouch"
+],
+"all": false
+},
+{
+"lo": 658,
+"hi": 659,
+"label": "Mandrake",
+"items": [
+"Mandrake"
+],
+"all": false
+},
+{
+"lo": 660,
+"hi": 661,
+"label": "Mani",
+"items": [
+"Mani"
+],
+"all": false
+},
+{
+"lo": 662,
+"hi": 663,
+"label": "Marsk Stig's Sword",
+"items": [
+"Marsk Stig's Sword"
+],
+"all": false
+},
+{
+"lo": 664,
+"hi": 665,
+"label": "Marsyas' Cursed Aulos",
+"items": [
+"Marsyas' Cursed Aulos"
+],
+"all": false
+},
+{
+"lo": 666,
+"hi": 667,
+"label": "Marut's Spear",
+"items": [
+"Marut's Spear"
+],
+"all": false
+},
+{
+"lo": 668,
+"hi": 669,
+"label": "Marut's Helmet",
+"items": [
+"Marut's Helmet"
+],
+"all": false
+},
+{
+"lo": 670,
+"hi": 672,
+"label": "Marut's Poultice",
+"items": [
+"Marut's Poultice"
+],
+"all": false
+},
+{
+"lo": 673,
+"hi": 674,
+"label": "Maui's Fishing Line",
+"items": [
+"Maui's Fishing Line"
+],
+"all": false
+},
+{
+"lo": 675,
+"hi": 676,
+"label": "Medea's Potion",
+"items": [
+"Medea's Potion"
+],
+"all": false
+},
+{
+"lo": 677,
+"hi": 678,
+"label": "Medea's Robe",
+"items": [
+"Medea's Robe"
+],
+"all": false
+},
+{
+"lo": 679,
+"hi": 680,
+"label": "Melampus' Necklace of Animal Communication",
+"items": [
+"Melampus' Necklace of Animal Communication"
+],
+"all": false
+},
+{
+"lo": 681,
+"hi": 682,
+"label": "Merlin's Spells",
+"items": [
+"Book of Merlin"
+],
+"all": false
+},
+{
+"lo": 683,
+"hi": 685,
+"label": "Mermaid's Cap",
+"items": [
+"Mermaid's Cap"
+],
+"all": false
+},
+{
+"lo": 686,
+"hi": 687,
+"label": "Midas Magic",
+"items": [
+"Midas Magic"
+],
+"all": false
+},
+{
+"lo": 688,
+"hi": 689,
+"label": "Milesian Amulet of Sea Safety",
+"items": [
+"Milesian Amulet of Sea Safety"
+],
+"all": false
+},
+{
+"lo": 690,
+"hi": 690,
+"label": "Mimir's Well",
+"items": [
+"Water of Mimir's Well"
+],
+"all": false
+},
+{
+"lo": 691,
+"hi": 692,
+"label": "Mirror of al-Asnam",
+"items": [
+"Mirror of al-Asnam"
+],
+"all": false
+},
+{
+"lo": 693,
+"hi": 694,
+"label": "Mirror of Body Trapping",
+"items": [
+"Mirror of Body Trapping"
+],
+"all": false
+},
+{
+"lo": 695,
+"hi": 697,
+"label": "Mistletoe",
+"items": [
+"Mistletoe"
+],
+"all": false
+},
+{
+"lo": 698,
+"hi": 698,
+"label": "Mjollnir",
+"items": [
+"Mjolnir"
+],
+"all": false
+},
+{
+"lo": 699,
+"hi": 702,
+"label": "Moly",
+"items": [
+"Moly"
+],
+"all": false
+},
+{
+"lo": 703,
+"hi": 704,
+"label": "Moonstone",
+"items": [
+"Moonstone of Power"
+],
+"all": false
+},
+{
+"lo": 705,
+"hi": 705,
+"label": "Moon Tree and Sun Tree",
+"items": [
+"Moon Tree and Sun Tree"
+],
+"all": false
+},
+{
+"lo": 706,
+"hi": 707,
+"label": "Mordred's Pendant of Persuasiveness",
+"items": [
+"Mordred's Pendant of Persuasiveness"
+],
+"all": false
+},
+{
+"lo": 708,
+"hi": 709,
+"label": "Morgan le Fay's Ring",
+"items": [
+"Morgan le Fay's Ring"
+],
+"all": false
+},
+{
+"lo": 710,
+"hi": 711,
+"label": "Morgan le Fay's Crystal Orb",
+"items": [
+"Morgan le Fay's Crystal Orb"
+],
+"all": false
+},
+{
+"lo": 712,
+"hi": 713,
+"label": "Mriganka",
+"items": [
+"Mriganka"
+],
+"all": false
+},
+{
+"lo": 714,
+"hi": 716,
+"label": "Mustard Seeds",
+"items": [
+"Mustard Seed Potion"
+],
+"all": false
+},
+{
+"lo": 717,
+"hi": 717,
+"label": "Naga's Elixir",
+"items": [
+"Elixir of the Nagas"
+],
+"all": false
+},
+{
+"lo": 718,
+"hi": 718,
+"label": "Naga's Image",
+"items": [
+"Naga Image"
+],
+"all": false
+},
+{
+"lo": 719,
+"hi": 720,
+"label": "Nag-pa's Armor of Demon Resistance",
+"items": [
+"Nag-pa's Hat of Demon Resistance",
+"Nag-pa's Breastplate of Demon Resistance"
+],
+"all": false
+},
+{
+"lo": 721,
+"hi": 721,
+"label": "Naglfar",
+"items": [
+"Naglfar"
+],
+"all": false
+},
+{
+"lo": 722,
+"hi": 723,
+"label": "Nakali Charm",
+"items": [
+"Nakali Charm"
+],
+"all": false
+},
+{
+"lo": 724,
+"hi": 725,
+"label": "Nala's Chariot",
+"items": [
+"Nala's Chariot"
+],
+"all": false
+},
+{
+"lo": 726,
+"hi": 727,
+"label": "Narmada River Water",
+"items": [
+"Narmada River Water"
+],
+"all": false
+},
+{
+"lo": 728,
+"hi": 730,
+"label": "Nettle",
+"items": [
+"Nettle Potion"
+],
+"all": false
+},
+{
+"lo": 731,
+"hi": 732,
+"label": "Ngona Horn",
+"items": [
+"Ngona Horn"
+],
+"all": false
+},
+{
+"lo": 733,
+"hi": 734,
+"label": "Nguneme",
+"items": [
+"Nguneme"
+],
+"all": false
+},
+{
+"lo": 735,
+"hi": 735,
+"label": "Nibelungen Treasure",
+"items": [
+"Nibelungen Treasure"
+],
+"all": false
+},
+{
+"lo": 736,
+"hi": 738,
+"label": "Nightingale Poison",
+"items": [
+"Nightingale Poison"
+],
+"all": false
+},
+{
+"lo": 739,
+"hi": 740,
+"label": "Nimrod's Robe",
+"items": [
+"Nimrod's Robe"
+],
+"all": false
+},
+{
+"lo": 741,
+"hi": 742,
+"label": "Niord's Glove",
+"items": [
+"Niord's Glove"
+],
+"all": false
+},
+{
+"lo": 743,
+"hi": 744,
+"label": "No-Cha's Trousers",
+"items": [
+"No-Cha's Trousers"
+],
+"all": false
+},
+{
+"lo": 745,
+"hi": 746,
+"label": "No-Cha's Bracelet",
+"items": [
+"No-Cha's Bracelet"
+],
+"all": false
+},
+{
+"lo": 747,
+"hi": 747,
+"label": "No-Cha's Bow",
+"items": [
+"No-Cha's Bow of Demon Slaying"
+],
+"all": false
+},
+{
+"lo": 748,
+"hi": 749,
+"label": "Nuts of Knowledge",
+"items": [
+"Nut of Knowledge"
+],
+"all": false
+},
+{
+"lo": 750,
+"hi": 751,
+"label": "Ob",
+"items": [
+"Ob"
+],
+"all": false
+},
+{
+"lo": 752,
+"hi": 754,
+"label": "Obstacle Brush",
+"items": [
+"Obstacle Hair Brush"
+],
+"all": false
+},
+{
+"lo": 755,
+"hi": 757,
+"label": "Obstacle Thorn",
+"items": [
+"Obstacle Thorn"
+],
+"all": false
+},
+{
+"lo": 758,
+"hi": 759,
+"label": "Obstacle Mirror",
+"items": [
+"Obstacle Mirror"
+],
+"all": false
+},
+{
+"lo": 760,
+"hi": 760,
+"label": "Odin's Auger",
+"items": [
+"Odin's Auger"
+],
+"all": false
+},
+{
+"lo": 761,
+"hi": 761,
+"label": "Odin's Whetstone",
+"items": [
+"Odin's Whetstone"
+],
+"all": false
+},
+{
+"lo": 762,
+"hi": 762,
+"label": "Odin's Gungnir",
+"items": [
+"Odin's Spear Gungnir"
+],
+"all": false
+},
+{
+"lo": 763,
+"hi": 763,
+"label": "Charm (any one)",
+"items": [
+"Odin's Charm: Healing",
+"Odin's Charm: Blunt Blade and Soften Staff",
+"Odin's Charm: Freeing Prisoners",
+"Odin's Charm: Stopping Missiles",
+"Odin's Charm: Reversing Effect",
+"Odin's Charm: Extinguishing Fires",
+"Odin's Charm: Storms",
+"Odin's Charm: Magician Trapping",
+"Odin's Charm: Invulnerable Allies",
+"Odin's Charm: Speaking with Dead",
+"Odin's Charm: Seduction",
+"Odin's Charm: Faithfulness",
+"Odin's Charm: Foreknowledge"
+],
+"all": false
+},
+{
+"lo": 764,
+"hi": 765,
+"label": "(roll again)",
+"items": [],
+"all": false
+},
+{
+"lo": 766,
+"hi": 769,
+"label": "Oenone's Unguents",
+"items": [
+"Oenone's Unguent"
+],
+"all": false
+},
+{
+"lo": 770,
+"hi": 771,
+"label": "Old Man of the Mountain's Belt",
+"items": [
+"Old Man of the Mountain's Belt"
+],
+"all": false
+},
+{
+"lo": 772,
+"hi": 773,
+"label": "Opal of Power",
+"items": [
+"Opal of Power"
+],
+"all": false
+},
+{
+"lo": 774,
+"hi": 775,
+"label": "Ophir",
+"items": [
+"Ophir"
+],
+"all": false
+},
+{
+"lo": 776,
+"hi": 777,
+"label": "Orpheus' Lyre",
+"items": [
+"Orpheus' Lyre"
+],
+"all": false
+},
+{
+"lo": 778,
+"hi": 778,
+"label": "Osiris' Scale of Truth",
+"items": [
+"Osiris' Scale of Truth"
+],
+"all": false
+},
+{
+"lo": 779,
+"hi": 780,
+"label": "Pan's Pipes",
+"items": [
+"Pan's Pipes"
+],
+"all": false
+},
+{
+"lo": 781,
+"hi": 784,
+"label": "Pande Weapons",
+"items": [
+"Pande Weapon"
+],
+"all": false
+},
+{
+"lo": 785,
+"hi": 785,
+"label": "Parasurama's Axe",
+"items": [
+"Parasurama's Axe"
+],
+"all": false
+},
+{
+"lo": 786,
+"hi": 787,
+"label": "Parijata",
+"items": [
+"Parijata"
+],
+"all": false
+},
+{
+"lo": 788,
+"hi": 788,
+"label": "Peaches of Immortality",
+"items": [
+"Peach of Immortality (Hsi Wang Mu)"
+],
+"all": false
+},
+{
+"lo": 789,
+"hi": 791,
+"label": "Pearl",
+"items": [
+"Pearl of Protection"
+],
+"all": false
+},
+{
+"lo": 792,
+"hi": 793,
+"label": "Periclymenus' Girdle",
+"items": [
+"Periclymenus' Girdle"
+],
+"all": false
+},
+{
+"lo": 794,
+"hi": 795,
+"label": "Perkunas' Bullets",
+"items": [
+"Perkunas' Bullet"
+],
+"all": false
+},
+{
+"lo": 796,
+"hi": 797,
+"label": "Perseus' Sickle",
+"items": [
+"Sickle of Perseus"
+],
+"all": false
+},
+{
+"lo": 798,
+"hi": 799,
+"label": "Perseus' Kibisis",
+"items": [
+"Kibisis"
+],
+"all": false
+},
+{
+"lo": 800,
+"hi": 801,
+"label": "Philosophers' Stone",
+"items": [
+"Philosophers' Stone"
+],
+"all": false
+},
+{
+"lo": 802,
+"hi": 804,
+"label": "Philtre of Stamina & Endurance",
+"items": [
+"Philtre of Stamina and Endurance"
+],
+"all": false
+},
+{
+"lo": 805,
+"hi": 806,
+"label": "Phurbu",
+"items": [
+"Phurbu"
+],
+"all": false
+},
+{
+"lo": 807,
+"hi": 808,
+"label": "Pleiadic Rain Charm",
+"items": [
+"Pleiadic Rain Charm"
+],
+"all": false
+},
+{
+"lo": 809,
+"hi": 810,
+"label": "Polyidus' Herb of Resurrection",
+"items": [
+"Polyidus' Herb of Resurrection"
+],
+"all": false
+},
+{
+"lo": 811,
+"hi": 812,
+"label": "Pot of Capturing",
+"items": [
+"Pot of Capturing"
+],
+"all": false
+},
+{
+"lo": 813,
+"hi": 815,
+"label": "Potion of Curing",
+"items": [
+"Potion of Curing"
+],
+"all": false
+},
+{
+"lo": 816,
+"hi": 818,
+"label": "Potion of Healing",
+"items": [
+"Potion of Healing (Arabian Nights)"
+],
+"all": false
+},
+{
+"lo": 819,
+"hi": 822,
+"label": "Potion of Aging",
+"items": [
+"Potion of Aging"
+],
+"all": false
+},
+{
+"lo": 823,
+"hi": 825,
+"label": "Potion of Dispelling",
+"items": [
+"Potion of Dispelling"
+],
+"all": false
+},
+{
+"lo": 826,
+"hi": 826,
+"label": "Prester John's Emerald Scepter",
+"items": [
+"Prester John's Emerald Scepter"
+],
+"all": false
+},
+{
+"lo": 827,
+"hi": 828,
+"label": "Prince Kobo's Brush",
+"items": [
+"Prince Kobo's Brush"
+],
+"all": false
+},
+{
+"lo": 829,
+"hi": 830,
+"label": "(roll again)",
+"items": [],
+"all": false
+},
+{
+"lo": 831,
+"hi": 832,
+"label": "Puca",
+"items": [
+"Puca"
+],
+"all": false
+},
+{
+"lo": 833,
+"hi": 833,
+"label": "Qaf",
+"items": [
+"Qaf"
+],
+"all": false
+},
+{
+"lo": 834,
+"hi": 835,
+"label": "Quirin Stone",
+"items": [
+"Quirin Stone"
+],
+"all": false
+},
+{
+"lo": 836,
+"hi": 838,
+"label": "Ragnar Lodbrok's Armor",
+"items": [
+"Ragnar Lodbrok's Armor"
+],
+"all": false
+},
+{
+"lo": 839,
+"hi": 840,
+"label": "Rahab's Amulet",
+"items": [
+"Rahab's Amulet"
+],
+"all": false
+},
+{
+"lo": 841,
+"hi": 842,
+"label": "Ran's Net",
+"items": [
+"Ran's Net"
+],
+"all": false
+},
+{
+"lo": 843,
+"hi": 843,
+"label": "Raphael's Sword",
+"items": [
+"Raphael's Sword"
+],
+"all": false
+},
+{
+"lo": 844,
+"hi": 845,
+"label": "Ravana's Phylactery",
+"items": [
+"Ravana's Phylactery"
+],
+"all": false
+},
+{
+"lo": 846,
+"hi": 848,
+"label": "Rip van Winkle Potion",
+"items": [
+"Rip van Winkle Potion"
+],
+"all": false
+},
+{
+"lo": 849,
+"hi": 850,
+"label": "Rishi's Ring",
+"items": [
+"Rishi's Ring of Transference"
+],
+"all": false
+},
+{
+"lo": 851,
+"hi": 852,
+"label": "Rising Rock",
+"items": [
+"Rising Rock"
+],
+"all": false
+},
+{
+"lo": 853,
+"hi": 854,
+"label": "Robin Hood's Longbow",
+"items": [
+"Robin Hood's Longbow"
+],
+"all": false
+},
+{
+"lo": 855,
+"hi": 856,
+"label": "Robin Hood's Longsword",
+"items": [
+"Robin Hood's Longsword"
+],
+"all": false
+},
+{
+"lo": 857,
+"hi": 858,
+"label": "Robin Hood's Cloak",
+"items": [
+"Robin Hood's Cloak"
+],
+"all": false
+},
+{
+"lo": 859,
+"hi": 860,
+"label": "Roland's Horn & Sword",
+"items": [
+"Roland's Horn",
+"Durendal"
+],
+"all": true
+},
+{
+"lo": 861,
+"hi": 863,
+"label": "Rosemary",
+"items": [
+"Rosemary Tea"
+],
+"all": false
+},
+{
+"lo": 864,
+"hi": 864,
+"label": "Round Table",
+"items": [
+"The Round Table"
+],
+"all": false
+},
+{
+"lo": 865,
+"hi": 866,
+"label": "Ruby of Foretelling",
+"items": [
+"Ruby of Foretelling"
+],
+"all": false
+},
+{
+"lo": 867,
+"hi": 869,
+"label": "Rue & Vervain",
+"items": [
+"Rue and Vervain"
+],
+"all": false
+},
+{
+"lo": 870,
+"hi": 870,
+"label": "Rumplestiltskin's Spinning Wheel",
+"items": [
+"Rumplestiltskin's Spinning Wheel"
+],
+"all": false
+},
+{
+"lo": 871,
+"hi": 872,
+"label": "Sabdabhedi Bolt",
+"items": [
+"Sabdabhedi Bolt"
+],
+"all": false
+},
+{
+"lo": 873,
+"hi": 874,
+"label": "Saga's Charm",
+"items": [
+"Saga's Charm"
+],
+"all": false
+},
+{
+"lo": 875,
+"hi": 875,
+"label": "Saint George's Lance",
+"items": [
+"Saint George's Lance"
+],
+"all": false
+},
+{
+"lo": 876,
+"hi": 877,
+"label": "Saint Nicholas' Sack",
+"items": [
+"Saint Nicholas' Sack"
+],
+"all": false
+},
+{
+"lo": 878,
+"hi": 879,
+"label": "Sampo",
+"items": [
+"Sampo"
+],
+"all": false
+},
+{
+"lo": 880,
+"hi": 880,
+"label": "Sani's Eye",
+"items": [
+"Sani's Eye"
+],
+"all": false
+},
+{
+"lo": 881,
+"hi": 881,
+"label": "(not printed)",
+"items": [],
+"all": false
+},
+{
+"lo": 882,
+"hi": 883,
+"label": "Sapphire",
+"items": [
+"Healing Sapphire"
+],
+"all": false
+},
+{
+"lo": 884,
+"hi": 885,
+"label": "(roll again)",
+"items": [],
+"all": false
+},
+{
+"lo": 886,
+"hi": 887,
+"label": "Scarab Ring",
+"items": [
+"Scarab Ring"
+],
+"all": false
+},
+{
+"lo": 888,
+"hi": 889,
+"label": "Scythes' Exercises",
+"items": [
+"Scythes' Exercises"
+],
+"all": false
+},
+{
+"lo": 890,
+"hi": 891,
+"label": "Seide",
+"items": [
+"Seide"
+],
+"all": false
+},
+{
+"lo": 892,
+"hi": 893,
+"label": "Seven-League Boots",
+"items": [
+"Seven-League Boots"
+],
+"all": false
+},
+{
+"lo": 894,
+"hi": 895,
+"label": "Sferra Cavallo",
+"items": [
+"Sferra Cavallo"
+],
+"all": false
+},
+{
+"lo": 896,
+"hi": 896,
+"label": "Shapeshifting Skin",
+"items": [
+"Shapeshifting Skin"
+],
+"all": false
+},
+{
+"lo": 897,
+"hi": 897,
+"label": "Shirt of Nessus",
+"items": [
+"Shirt of Nessus"
+],
+"all": false
+},
+{
+"lo": 898,
+"hi": 898,
+"label": "Shoes of Vidar",
+"items": [
+"Shoes of Vidar"
+],
+"all": false
+},
+{
+"lo": 899,
+"hi": 900,
+"label": "Shu",
+"items": [
+"Shu"
+],
+"all": false
+},
+{
+"lo": 901,
+"hi": 902,
+"label": "Silver Bullets",
+"items": [
+"Silver Bullet (or Weapon)"
+],
+"all": false
+},
+{
+"lo": 903,
+"hi": 903,
+"label": "Silver Nails",
+"items": [
+"Silver Nails"
+],
+"all": false
+},
+{
+"lo": 904,
+"hi": 905,
+"label": "Silver Branch",
+"items": [
+"Silver Branch"
+],
+"all": false
+},
+{
+"lo": 906,
+"hi": 906,
+"label": "Skanda's Javelin",
+"items": [
+"Skanda's Javelin"
+],
+"all": false
+},
+{
+"lo": 907,
+"hi": 907,
+"label": "Skofnung",
+"items": [
+"Skofnung"
+],
+"all": false
+},
+{
+"lo": 908,
+"hi": 908,
+"label": "Sleipnir",
+"items": [
+"Sleipnir"
+],
+"all": false
+},
+{
+"lo": 909,
+"hi": 910,
+"label": "Solomon's Seal",
+"items": [
+"Solomon's Seal"
+],
+"all": false
+},
+{
+"lo": 911,
+"hi": 911,
+"label": "Solomon's Mine",
+"items": [],
+"all": false
+},
+{
+"lo": 912,
+"hi": 912,
+"label": "Spear of Bishamon-ten",
+"items": [
+"Spear of Bishamon-ten"
+],
+"all": false
+},
+{
+"lo": 913,
+"hi": 914,
+"label": "Spear of Armor Piercing",
+"items": [
+"Goruba-Dike (Spear of Armor Piercing)"
+],
+"all": false
+},
+{
+"lo": 915,
+"hi": 915,
+"label": "Spike of Huang Tien Hua",
+"items": [
+"Spike of Huang T'ien Hua"
+],
+"all": false
+},
+{
+"lo": 916,
+"hi": 918,
+"label": "Spruce Cone",
+"items": [
+"Spruce Cone"
+],
+"all": false
+},
+{
+"lo": 919,
+"hi": 920,
+"label": "Staff of Multiple Striking",
+"items": [
+"Staff of Multiple Striking"
+],
+"all": false
+},
+{
+"lo": 921,
+"hi": 922,
+"label": "Stromkarl's Tunes",
+"items": [
+"Stromkarl's Eleventh Tune"
+],
+"all": false
+},
+{
+"lo": 923,
+"hi": 924,
+"label": "Sword of Distance Cutting",
+"items": [
+"Sword of Distance Cutting"
+],
+"all": false
+},
+{
+"lo": 925,
+"hi": 926,
+"label": "Sword of Light",
+"items": [
+"Sword of Light"
+],
+"all": false
+},
+{
+"lo": 927,
+"hi": 928,
+"label": "Sword of Sir Balin",
+"items": [
+"Sword of Sir Balin"
+],
+"all": false
+},
+{
+"lo": 929,
+"hi": 930,
+"label": "Tai-i-Chen-jen's Miraculous Sphere",
+"items": [
+"T'ai-i-Chen-jen's Miraculous Sphere"
+],
+"all": false
+},
+{
+"lo": 931,
+"hi": 933,
+"label": "Talisman of Mapping",
+"items": [
+"Talisman of Mapping (Type 1)",
+"Talisman of Mapping (Type 2)"
+],
+"all": false
+},
+{
+"lo": 934,
+"hi": 935,
+"label": "Thjalfi's Ring of Fleetness",
+"items": [
+"Thjalfi's Ring of Fleetness"
+],
+"all": false
+},
+{
+"lo": 936,
+"hi": 937,
+"label": "Thimble Boat",
+"items": [
+"Thimble Boat"
+],
+"all": false
+},
+{
+"lo": 938,
+"hi": 938,
+"label": "Thor's Iarn Greiper",
+"items": [
+"Iarn Greiper"
+],
+"all": false
+},
+{
+"lo": 939,
+"hi": 939,
+"label": "Thor's Megin-gjord",
+"items": [
+"Megin-gjord"
+],
+"all": false
+},
+{
+"lo": 940,
+"hi": 940,
+"label": "Thor's Staff",
+"items": [
+"Thor's Staff"
+],
+"all": false
+},
+{
+"lo": 941,
+"hi": 942,
+"label": "Thunder Boomerang",
+"items": [
+"Thunder Boomerang"
+],
+"all": false
+},
+{
+"lo": 943,
+"hi": 945,
+"label": "Thyme",
+"items": [
+"Thyme Potion"
+],
+"all": false
+},
+{
+"lo": 946,
+"hi": 947,
+"label": "Tiresias' Staff",
+"items": [
+"Tiresias' Staff"
+],
+"all": false
+},
+{
+"lo": 948,
+"hi": 949,
+"label": "Tobacco",
+"items": [
+"Tobacco Poultice"
+],
+"all": false
+},
+{
+"lo": 950,
+"hi": 950,
+"label": "Topaz",
+"items": [
+"Topaz of Thirst"
+],
+"all": false
+},
+{
+"lo": 951,
+"hi": 952,
+"label": "Trumpet of Demon Resistance",
+"items": [
+"Trumpet of Demon Resistance"
+],
+"all": false
+},
+{
+"lo": 953,
+"hi": 954,
+"label": "Trumpet of Fear",
+"items": [
+"Trumpet of Fear"
+],
+"all": false
+},
+{
+"lo": 955,
+"hi": 956,
+"label": "(T) of Warning",
+"items": [
+"Trumpet of Warning"
+],
+"all": false
+},
+{
+"lo": 957,
+"hi": 957,
+"label": "(T) of Wishes",
+"items": [
+"Trumpet of Wishes"
+],
+"all": false
+},
+{
+"lo": 958,
+"hi": 959,
+"label": "Turquoise",
+"items": [
+"Turquoise of Riding"
+],
+"all": false
+},
+{
+"lo": 960,
+"hi": 960,
+"label": "Tyrfing",
+"items": [
+"Tyrfing"
+],
+"all": false
+},
+{
+"lo": 961,
+"hi": 961,
+"label": "Ull's Bow",
+"items": [
+"Ull's Bow"
+],
+"all": false
+},
+{
+"lo": 962,
+"hi": 962,
+"label": "Ull's Skis",
+"items": [
+"Ull's Skis"
+],
+"all": false
+},
+{
+"lo": 963,
+"hi": 964,
+"label": "Unicorn's Horn",
+"items": [
+"Unicorn's Horn"
+],
+"all": false
+},
+{
+"lo": 965,
+"hi": 966,
+"label": "Vainamoinen's Unguents",
+"items": [
+"Vainamoinen's Unguent"
+],
+"all": false
+},
+{
+"lo": 967,
+"hi": 967,
+"label": "Vainamoinen's Scythe",
+"items": [
+"Vainamoinen's Scythe"
+],
+"all": false
+},
+{
+"lo": 968,
+"hi": 968,
+"label": "Valkyries' Arm Bracelet",
+"items": [
+"Valkyries' Arm Bracelet"
+],
+"all": false
+},
+{
+"lo": 969,
+"hi": 969,
+"label": "Varuna's Noose",
+"items": [
+"Varuna's Noose"
+],
+"all": false
+},
+{
+"lo": 970,
+"hi": 971,
+"label": "Vishnu's Mace",
+"items": [
+"Vishnu's Mace"
+],
+"all": false
+},
+{
+"lo": 972,
+"hi": 973,
+"label": "Water from Underworld Rivers",
+"items": [
+"Water of the Lethe",
+"Water of the Styx"
+],
+"all": false
+},
+{
+"lo": 974,
+"hi": 975,
+"label": "Well de D'yerree",
+"items": [
+"Water of the Well de D'yerree"
+],
+"all": false
+},
+{
+"lo": 976,
+"hi": 977,
+"label": "Were-Shifting Ointment",
+"items": [
+"Were-shifting Ointment"
+],
+"all": false
+},
+{
+"lo": 978,
+"hi": 979,
+"label": "Whetstone of Obstruction",
+"items": [
+"Whetstone of Obstruction"
+],
+"all": false
+},
+{
+"lo": 980,
+"hi": 980,
+"label": "White Staff of Meldorf",
+"items": [
+"White Staff of Meldorf"
+],
+"all": false
+},
+{
+"lo": 981,
+"hi": 982,
+"label": "William of Cloudesly's Bow",
+"items": [
+"William of Cloudesly's Bow"
+],
+"all": false
+},
+{
+"lo": 983,
+"hi": 983,
+"label": "William Tell's Crossbow",
+"items": [
+"William Tell's Crossbow"
+],
+"all": false
+},
+{
+"lo": 984,
+"hi": 985,
+"label": "Witch's Flying Broom/Staff/Pitchfork",
+"items": [
+"Witch's Broom of Flying"
+],
+"all": false
+},
+{
+"lo": 986,
+"hi": 987,
+"label": "Witch's Ring",
+"items": [
+"Witch's Ring of Protection"
+],
+"all": false
+},
+{
+"lo": 988,
+"hi": 989,
+"label": "Witch's Wand",
+"items": [
+"Witch's Wand"
+],
+"all": false
+},
+{
+"lo": 990,
+"hi": 991,
+"label": "Wooden Head of Warding",
+"items": [
+"Wooden Head of Warding"
+],
+"all": false
+},
+{
+"lo": 992,
+"hi": 993,
+"label": "Xanthos & Balios",
+"items": [
+"Xanthos",
+"Balios"
+],
+"all": false
+},
+{
+"lo": 994,
+"hi": 994,
+"label": "Yama's Noose",
+"items": [
+"Yama's Noose"
+],
+"all": false
+},
+{
+"lo": 995,
+"hi": 996,
+"label": "Yarrow",
+"items": [
+"Yarrow Poultice"
+],
+"all": false
+},
+{
+"lo": 997,
+"hi": 998,
+"label": "Yech's Cap",
+"items": [
+"Yech's Cap"
+],
+"all": false
+},
+{
+"lo": 999,
+"hi": 999,
+"label": "Yima's Ring",
+"items": [
+"Yima's Ring"
+],
+"all": false
+},
+{
+"lo": 1000,
+"hi": 1000,
+"label": "Zlotababa",
+"items": [
+"Zlotababa"
+],
+"all": false
+}
+],
+"fixes": [
+"007-022: the printed table has no lines here. The items between Abracadabra Amulet and Agaric (Achilles' Shield, Achilles' Spear, Aconite, Adam Bell's Bow, Aegir's Charm, Aegis and the Bag of the Winds) fill it, one picked at random.",
+"Ailric's Longbow is printed as 436-437; it belongs in the gap at 031-033.",
+"Wings of Flying is printed as 256-266; read as 265-266.",
+"Loaves of Satiation is printed as 313-313; read as 313-314 (314 is otherwise missing).",
+"346-355: the printed table has no lines here. Fenda Maria's Lamp, Fionn MacCumal's Mantle, Firbolg Bags, Flint and Flying Chariots fill it, one picked at random.",
+"Harpalyce's Sandals (436-437) and Harpoon of Horus (437-438) overlap; read Harpalyce as 436.",
+"These Book I items are not on the printed table, so they never come up on a roll: Bifrost Helm, Cap of Invisibility (Hades), Cloak of Darkness, Devil's Club, Discus of Perseus, Fakir's Rope, Horn of Farspeaking and Lamp of Detecting Lies.",
+"Excalibur (326) gives the sword and its scabbard together.",
+"Sword of Cutting is printed as 551-551; read as 551-552.",
+"Knotted Handkerchief is printed as 569-569; read as 568-569.",
+"Quirin Stone (834-837) and Ragnar Lodbrok's Armor (836-836) overlap and 838 is missing; read as Quirin 834-835, Ragnar 836-838.",
+"881 is not printed; it rolls again.",
+"Solomon's Mine (911) has no entry in either book; it rolls again.",
+"Topaz (950-951) overlaps the Trumpet of Demon Resistance (951-952); read Topaz as 950.",
+"Vishnu's Mace is printed as 979-971; read as 970-971.",
+"The two rows printed \"of Warning\" (955-956) and \"of Wishes\" (957) are the Trumpet of Warning and the Trumpet of Wishes.",
+"These Book II items are not on the printed table, so they never come up on a roll: Magic Canoe, Rope of Trickery, Siegfried's Sword (Balmung), Silver Bell of Lohengrin, Singing Harp, Surtr's Flaming Sword, Wood of Mimir's Forest and Yima's Goad (999 is printed as Yima's Ring only).",
+"Roland's Horn & Sword (859-860) gives both. Water from Underworld Rivers gives the Lethe or the Styx at random."
+]
+}

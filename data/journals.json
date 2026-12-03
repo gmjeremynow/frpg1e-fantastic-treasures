@@ -1,0 +1,46 @@
+[
+{
+"name": "Fantastic Treasures (plain words)",
+"pages": [
+{
+"name": "About this module",
+"type": "text",
+"title": {
+"show": true,
+"level": 1
+},
+"text": {
+"format": 1,
+"content": "<p>This module restates the magic items, beings and places of two Mayfair Games Role Aids books by Allen Hammack (1984), <em>Fantastic Treasures</em> (Role Aids 719, entries A to L) and <em>Fantastic Treasures II</em> (Role Aids 730, entries M to Z), in plain words for 1E Fantasy RPG.</p>\n<p>The books gather treasures from myth, legend, folklore and religion worldwide and give them game numbers. Each entry here keeps the book's numbers (bonuses, dice, chances, durations, values) and says what the item does; the long retellings of the myths are cut to a line. You need the books for their original text, art and full stories.</p>\n<h3>What is in the compendia</h3>\n<ul>\n<li><strong>Fantastic Treasures (items)</strong>: every entry as an item, in folders by book and kind. Weapons and armor are built on the system's own weapon and armor records with the book's bonus, so the sheet rolls them. Arrows and bullets are ammunition with their bonus. Everything else is a magic item with its description, the book's value as the sale value, and roll buttons for its dice and tables.</li>\n<li><strong>Fantastic Treasures (tables)</strong>: the book's Random Treasure Determination Table (d1000) as a roll table, with sub-tables where a line names a group.</li>\n<li>This journal.</li>\n</ul>\n<h3>Treasure roller</h3>\n<p>The system's Roll Treasure window gains a line, \"Fantastic Treasures (% of magic items)\". Each magic item the roller makes first rolls d%: at or under that number, the item comes from the d1000 table instead of the DMG or UA tables. The default comes from the world setting (Configure Settings, Fantastic Treasures); the window lets you change it for one roll. 0 turns it off. When a treasure type asks for a kind (potions, scrolls, \"no swords\"), only Fantastic Treasures items of that kind are used; if none fits, the normal tables are used.</p>\n<p>Items rolled this way go into the chat card like any other, and \"Give to selected token\" hands them over.</p>"
+},
+"sort": 100000
+},
+{
+"name": "Reading the entries",
+"type": "text",
+"title": {
+"show": true,
+"level": 1
+},
+"text": {
+"format": 1,
+"content": "<p>The books were written for any fantasy game, so a few of their terms are put into 1E Fantasy RPG words here:</p>\n<ul>\n<li><strong>HTK</strong> (hits to kill) is hit points. <strong>THACO</strong> is \"to-hit AC 0\". <strong>Skill level</strong> is level.</li>\n<li><strong>Intellect</strong> is intelligence, <strong>Insight</strong> is wisdom, <strong>Stamina</strong> is constitution and <strong>Appeal</strong> is charisma.</li>\n<li>The books give most bonuses twice, as +1 and as +5%. Only the plus is kept; on d% each +1 is 5%.</li>\n<li>\"Save vs. magic\" is given as save vs. spells. \"Save vs. turning to stone\" is petrification. Other saves the books name that have no column of their own (vs. dexterity, fear, crushing, disintegration, lightning, magical fire) are kept in the book's words; the DM picks the roll.</li>\n<li>Movement is in inches as in the PHB. Metric distances are kept, with the rough mile or acre in parentheses.</li>\n<li>Monster statistics in an entry are given in one line: armor class, hit dice, move, alignment, intelligence, attacks and damage, to-hit AC 0, specials and magic resistance.</li>\n<li>The books give a sale value for most items and no experience points, so the items here have no experience value.</li>\n</ul>\n<h3>Choices made here</h3>\n<ul>\n<li>Where the book gives a weapon's bonus but not its exact kind (\"a +4 sword\"), a long sword is used, and the description says so. Change the base weapon on the item if you like. Likewise a shield of unstated size is a small shield.</li>\n<li>Where an item does damage the system's weapon record cannot show (Fragarach's 1d10/2d10, a branding iron's fire), the description says so and the item has a roll button with the book's dice.</li>\n<li>Some entries cover several items (Aladdin's Treasures, Thor's Items); each is a separate item here, named for its owner.</li>\n<li>Where the summary box and the text of an entry disagree, the text is followed and the difference noted.</li>\n<li>Places and beings (Avalon, Kor, Sleipnir, the Puca) are kept as reference entries in their own folder, so the DM can drop them into play.</li>\n</ul>\n<h3>The author's advice</h3>\n<ul>\n<li>Many of these items are very powerful. Each DM decides whether to allow them, and whether to keep or weaken their powers.</li>\n<li>The books assume player characters of about 3rd to 7th level, though many items are far stronger or weaker than that.</li>\n<li>A god or famous hero will not be happy to find a personal treasure missing, and may come looking for it. Decide the consequences before the item is found. Gods rarely gave their things away; more often they lent them for a dangerous quest.</li>\n<li>Something that feeds an army may be worth more than something that kills one.</li>\n</ul>"
+},
+"sort": 200000
+},
+{
+"name": "The random treasure table",
+"type": "text",
+"title": {
+"show": true,
+"level": 1
+},
+"text": {
+"format": 1,
+"content": "<p>Fantastic Treasures II ends with a Random Treasure Determination Table for both books: roll d1000 (three d10 read as hundreds, tens and units; 000 is 1000). Each item has about 2 chances in 1,000; unique or very strong items only 1.</p><p>The author's advice: roll for magic in the treasure first, then use this table. Don't be a slave to the dice: a scouting party of half a dozen orcs will not be carrying the Aegis. The DM has the right, and the duty, to roll again or choose another item.</p><p>Where a line names a group (\"Ayar Magic Items\", \"Jade\"), one item of the group is picked at random. The printed table has some errors; they are read this way:</p><ul><li>007-022: the printed table has no lines here. The items between Abracadabra Amulet and Agaric (Achilles&#x27; Shield, Achilles&#x27; Spear, Aconite, Adam Bell&#x27;s Bow, Aegir&#x27;s Charm, Aegis and the Bag of the Winds) fill it, one picked at random.</li><li>Ailric&#x27;s Longbow is printed as 436-437; it belongs in the gap at 031-033.</li><li>Wings of Flying is printed as 256-266; read as 265-266.</li><li>Loaves of Satiation is printed as 313-313; read as 313-314 (314 is otherwise missing).</li><li>346-355: the printed table has no lines here. Fenda Maria&#x27;s Lamp, Fionn MacCumal&#x27;s Mantle, Firbolg Bags, Flint and Flying Chariots fill it, one picked at random.</li><li>Harpalyce&#x27;s Sandals (436-437) and Harpoon of Horus (437-438) overlap; read Harpalyce as 436.</li><li>These Book I items are not on the printed table, so they never come up on a roll: Bifrost Helm, Cap of Invisibility (Hades), Cloak of Darkness, Devil&#x27;s Club, Discus of Perseus, Fakir&#x27;s Rope, Horn of Farspeaking and Lamp of Detecting Lies.</li><li>Excalibur (326) gives the sword and its scabbard together.</li><li>Sword of Cutting is printed as 551-551; read as 551-552.</li><li>Knotted Handkerchief is printed as 569-569; read as 568-569.</li><li>Quirin Stone (834-837) and Ragnar Lodbrok&#x27;s Armor (836-836) overlap and 838 is missing; read as Quirin 834-835, Ragnar 836-838.</li><li>881 is not printed; it rolls again.</li><li>Solomon&#x27;s Mine (911) has no entry in either book; it rolls again.</li><li>Topaz (950-951) overlaps the Trumpet of Demon Resistance (951-952); read Topaz as 950.</li><li>Vishnu&#x27;s Mace is printed as 979-971; read as 970-971.</li><li>The two rows printed &quot;of Warning&quot; (955-956) and &quot;of Wishes&quot; (957) are the Trumpet of Warning and the Trumpet of Wishes.</li><li>These Book II items are not on the printed table, so they never come up on a roll: Magic Canoe, Rope of Trickery, Siegfried&#x27;s Sword (Balmung), Silver Bell of Lohengrin, Singing Harp, Surtr&#x27;s Flaming Sword, Wood of Mimir&#x27;s Forest and Yima&#x27;s Goad (999 is printed as Yima&#x27;s Ring only).</li><li>Roland&#x27;s Horn &amp; Sword (859-860) gives both. Water from Underworld Rivers gives the Lethe or the Styx at random.</li></ul>"
+},
+"sort": 300000
+}
+]
+}
+]

@@ -1,0 +1,34 @@
+{
+  "id": "frpg1e-fantastic-treasures",
+  "title": "Fantastic Treasures for 1e FRPG",
+  "description": "The magic items, beings and places of Allen Hammack's Fantastic Treasures and Fantastic Treasures II (Mayfair Games Role Aids 719 and 730, 1984) restated in plain words for 1E Fantasy RPG: 582 items built on the system's own weapon, armor and magic item records, the books' d1000 random treasure table as a roll table, and a setting that draws a share of the system treasure roller's magic items from that table. Turn it on or off in Manage Modules.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Jeremy Clifford"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "frpg1e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.50.0"
+        },
+        "manifest": "https://github.com/gmjeremynow/frpg1e/releases/latest/download/system.json"
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/ft.mjs"
+  ],
+  "library": false,
+  "url": "https://github.com/gmjeremynow/frpg1e-fantastic-treasures",
+  "manifest": "https://github.com/gmjeremynow/frpg1e-fantastic-treasures/releases/latest/download/module.json",
+  "download": "https://github.com/gmjeremynow/frpg1e-fantastic-treasures/releases/download/v0.1.0/frpg1e-fantastic-treasures.zip"
+}
